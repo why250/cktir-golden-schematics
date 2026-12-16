@@ -7,13 +7,25 @@ on:
 
 permissions:
   contents: write
+  issues: write
+
+concurrency:
+  group: corpus-sync
+  cancel-in-progress: false
 
 jobs:
   sync-and-calibrate:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout corpus
+      - name: Checkout golden corpus
         uses: actions/checkout@v4
+
+      - name: Shallow-clone cktir-flow scripts
+        uses: actions/checkout@v4
+        with:
+          repository: why250/cktir-flow
+          path: .cktir-flow-tools
+          fetch-depth: 1
 
       - name: Set up Python 3.11
         uses: actions/setup-python@v5
@@ -23,27 +35,65 @@ jobs:
       - name: Incremental CC0-1.0 sync from Community Gallery
         run: python3 scripts/sync_cc0_gallery.py --out .
 
-      - name: Commit newly synced CC0 circuits (if any)
-        run: |
-          if [ -n "$(git status --porcelain circuits manifest.json)" ]; then
-            git config user.name "github-actions[bot]"
-            git config user.email "github-actions[bot]@users.noreply.github.com"
-            git add circuits manifest.json
-            git commit -m "chore(corpus): weekly CC0-1.0 verified schematic sync"
-            git push
-          else
-            echo "No new CC0 circuits to commit."
-          fi
-
-      - name: Install latest cktir + cktir-flow & run calibration smoke
+      - name: Install latest cktir + cktir-flow
         run: |
           python3 -m pip install --upgrade pip
           pip install cktir cktir-flow
+
+      - name: Run continuous calibration loop (calibration + 30% held-out)
+        run: |
+          mkdir -p reports/latest
+          python3 .cktir-flow-tools/scripts/publish_calibration_loop.py \
+            --manifest manifest.json \
+            --history reports/metrics_history.jsonl \
+            --out /tmp/cal-loop-out \
+            --render-top-k 5
+          cp /tmp/cal-loop-out/dashboard.md reports/latest/dashboard.md
+          cp /tmp/cal-loop-out/trigger_status.json reports/latest/trigger_status.json
+          cat reports/latest/dashboard.md >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Upload Top-5 visual-diff PNGs as ephemeral artifact (never committed to Git)
+        uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: weekly-calibration-diffs-${{ github.run_number }}
+          path: /tmp/cal-loop-out
+          retention-days: 30
+
+      - name: Commit newly synced CC0 circuits & trend ledger (text only, zero PNGs)
+        run: |
+          if [ -n "$(git status --porcelain circuits manifest.json reports/metrics_history.jsonl reports/latest/dashboard.md reports/latest/trigger_status.json)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "github-actions[bot]@users.noreply.github.com"
+            git add circuits manifest.json reports/metrics_history.jsonl reports/latest/dashboard.md reports/latest/trigger_status.json
+            git commit -m "chore(calibration): weekly CC0 sync & trend ledger update"
+            git push
+          else
+            echo "No corpus or ledger changes to commit."
+          fi
+
+      - name: Update pinned Calibration Dashboard Issue on alert
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
           python3 - << 'EOF'
-          import json
+          import json, subprocess
           from pathlib import Path
-          import cktir_flow
-          m = json.loads(Path("manifest.json").read_text(encoding="utf-8"))
-          s = m["summary"]
-          print(f"cktir-flow={cktir_flow.__version__} | corpus_cc0={s['accepted']} (cal={s['calibration']}, heldout={s['heldout']})")
+          status = json.loads(Path("reports/latest/trigger_status.json").read_text(encoding="utf-8"))
+          if not status.get("any_alert"):
+              print("Calibration loop healthy; no Dashboard Issue update required.")
+              raise SystemExit(0)
+          title = "Continuous Golden Calibration Dashboard"
+          body = Path("reports/latest/dashboard.md").read_text(encoding="utf-8")
+          existing = json.loads(subprocess.check_output(
+              ["gh", "issue", "list", "--state", "open", "--search", f'"{title}" in:title', "--json", "number,title"],
+              text=True,
+          ))
+          matched = [i["number"] for i in existing if i["title"] == title]
+          if matched:
+              subprocess.check_call(["gh", "issue", "edit", str(matched[0]), "--body", body])
+              subprocess.check_call(["gh", "issue", "comment", str(matched[0]), "--body", "Alert triggered: " + "; ".join(status.get("reasons", []))])
+          else:
+              subprocess.check_call(["gh", "issue", "create", "--title", title, "--body", body])
           EOF

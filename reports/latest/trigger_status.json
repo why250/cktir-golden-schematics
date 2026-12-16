@@ -1,0 +1,13 @@
+{
+  "timestamp": "2026-12-16T08:01:25Z",
+  "cktir_flow_version": "0.18.3",
+  "corpus_sha": "5e6a6f0",
+  "corpus_growth": false,
+  "inversion_alert": false,
+  "regression_alert": false,
+  "any_alert": false,
+  "delta_accepted_circuits": 0,
+  "heldout_acc_drop": 0.0,
+  "heldout_gap_worsen": 0.0,
+  "reasons": []
+}
