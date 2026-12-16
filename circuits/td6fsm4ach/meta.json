@@ -1,0 +1,60 @@
+{
+  "id": "td6fsm4ach",
+  "name": "Fully differential op amp for a switched-capacitor gain stage",
+  "author": "Zhishuai Zhang",
+  "tags": [
+    "op-amp",
+    "fully differential",
+    "folded cascode",
+    "two-stage",
+    "miller compensation",
+    "cmfb",
+    "switched capacitor",
+    "fast settling"
+  ],
+  "componentCount": 45,
+  "verified": true,
+  "netlistable": true,
+  "simVerified": true,
+  "publicationRevision": "19977",
+  "previewRevision": "0e7bf70af57805b3a0aa996b7c8da6cee091b56bfafde95d8efd04d1f1382c90",
+  "svg": "schematic.svg",
+  "netlist": "source.sp",
+  "rights": {
+    "originalAuthor": "Zhishuai Zhang",
+    "contributions": [
+      {
+        "revision": "0d49c682-c957-484e-aa69-777cf8366896",
+        "author": "Zhishuai Zhang",
+        "scope": [
+          "drawing",
+          "details",
+          "testbenches"
+        ],
+        "content": "2734491e576223294ed232536f32e0359baec61126b604a4c74bf80aecede978",
+        "terms": "open-circuit-v1",
+        "license": "CC0-1.0",
+        "date": "2026-12-14T12:39:50.847Z"
+      }
+    ],
+    "revision": "0d49c682-c957-484e-aa69-777cf8366896",
+    "author": "Zhishuai Zhang",
+    "scope": [
+      "drawing",
+      "details",
+      "testbenches"
+    ],
+    "content": "2734491e576223294ed232536f32e0359baec61126b604a4c74bf80aecede978",
+    "terms": "open-circuit-v1",
+    "license": "CC0-1.0",
+    "date": "2026-12-14T12:39:50.847Z",
+    "mode": "open-circuit",
+    "citation": "Citation is appreciated, but not required under CC0.",
+    "exclusions": [
+      "third-party rights",
+      "models",
+      "attachments",
+      "prior grants"
+    ]
+  }
+}

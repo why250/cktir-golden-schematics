@@ -1,0 +1,70 @@
+{
+  "id": "999hff22kk",
+  "name": "Gain-Boosted Multiple-Input-Pair Rail-to-Rail Amplifier",
+  "author": "boboIC",
+  "tags": [
+    "analog",
+    "operational amplifier",
+    "rail-to-rail",
+    "gain boosting",
+    "sky130"
+  ],
+  "componentCount": 68,
+  "verified": true,
+  "netlistable": true,
+  "simVerified": true,
+  "publicationRevision": "20267",
+  "previewRevision": "05b7553d363db4700d1e3d16efa3f089644703ee3342f8f5730db6fbcb050435",
+  "svg": "schematic.svg",
+  "netlist": "source.sp",
+  "rights": {
+    "originalAuthor": "boboIC",
+    "contributions": [
+      {
+        "revision": "311e88c6-9725-4259-a6cc-be88c98134e0",
+        "author": "Zhishuai Zhang",
+        "scope": [
+          "drawing",
+          "details",
+          "testbenches"
+        ],
+        "content": "60ae410e2c9088d618290fb28f06196dac70feb36601272d86d87a235ba2129d",
+        "terms": "open-circuit-v1",
+        "license": "CC0-1.0",
+        "date": "2026-12-14T12:40:09.618Z"
+      },
+      {
+        "revision": "99355d65-54e3-4d18-8000-9f3d61f26414",
+        "author": "Zhishuai Zhang",
+        "scope": [
+          "drawing",
+          "details",
+          "testbenches"
+        ],
+        "content": "dc8f7039ff960bfb004ae8a6fccb1683b87b010aa1c31c12924d0b3f40370634",
+        "terms": "open-circuit-v1",
+        "license": "CC0-1.0",
+        "date": "2026-12-14T22:38:11.043Z"
+      }
+    ],
+    "revision": "99355d65-54e3-4d18-8000-9f3d61f26414",
+    "author": "Zhishuai Zhang",
+    "scope": [
+      "drawing",
+      "details",
+      "testbenches"
+    ],
+    "content": "dc8f7039ff960bfb004ae8a6fccb1683b87b010aa1c31c12924d0b3f40370634",
+    "terms": "open-circuit-v1",
+    "license": "CC0-1.0",
+    "date": "2026-12-14T22:38:11.043Z",
+    "mode": "open-circuit",
+    "citation": "Citation is appreciated, but not required under CC0.",
+    "exclusions": [
+      "third-party rights",
+      "models",
+      "attachments",
+      "prior grants"
+    ]
+  }
+}

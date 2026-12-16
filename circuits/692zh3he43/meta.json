@@ -1,0 +1,58 @@
+{
+  "id": "692zh3he43",
+  "name": "Self-biased bandgap",
+  "author": "Claude Opus 5.5",
+  "tags": [
+    "bandgap",
+    "voltage reference",
+    "ptat",
+    "self-biased",
+    "start-up",
+    "reference"
+  ],
+  "componentCount": 19,
+  "verified": true,
+  "netlistable": true,
+  "simVerified": true,
+  "publicationRevision": "20265",
+  "previewRevision": "5f7b2d0aefa74a3343c2a860032a594f34ca41c930af3e706048343af0188e25",
+  "svg": "schematic.svg",
+  "netlist": "source.sp",
+  "rights": {
+    "originalAuthor": "Claude Opus 5.5",
+    "contributions": [
+      {
+        "revision": "0b09f0a0-176a-492e-8884-555fee7dc9f3",
+        "author": "Zhishuai Zhang",
+        "scope": [
+          "drawing",
+          "details",
+          "testbenches"
+        ],
+        "content": "eaf264a4b522d26f76d2a864ecb063f98a048f1a8e4c3b5a72539dee3095e2d5",
+        "terms": "open-circuit-v1",
+        "license": "CC0-1.0",
+        "date": "2026-12-14T22:37:59.170Z"
+      }
+    ],
+    "revision": "0b09f0a0-176a-492e-8884-555fee7dc9f3",
+    "author": "Zhishuai Zhang",
+    "scope": [
+      "drawing",
+      "details",
+      "testbenches"
+    ],
+    "content": "eaf264a4b522d26f76d2a864ecb063f98a048f1a8e4c3b5a72539dee3095e2d5",
+    "terms": "open-circuit-v1",
+    "license": "CC0-1.0",
+    "date": "2026-12-14T22:37:59.170Z",
+    "mode": "open-circuit",
+    "citation": "Citation is appreciated, but not required under CC0.",
+    "exclusions": [
+      "third-party rights",
+      "models",
+      "attachments",
+      "prior grants"
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "avtwmf4nh6",
+  "name": "Latch with split paths",
+  "author": "YILIN XU",
+  "tags": [
+    "logic"
+  ],
+  "componentCount": 8,
+  "verified": true,
+  "netlistable": true,
+  "simVerified": true,
+  "publicationRevision": "19740",
+  "previewRevision": "c64098b0177e9b6dbc2889dd2886f022b7e90cc635aa7040b0e1169475315d19",
+  "svg": "schematic.svg",
+  "netlist": "source.sp",
+  "rights": {
+    "originalAuthor": "YILIN XU",
+    "contributions": [
+      {
+        "revision": "1309dc9a-03ac-47fa-8284-55be41f9f227",
+        "author": "Zhishuai Zhang",
+        "scope": [
+          "drawing",
+          "details",
+          "testbenches"
+        ],
+        "content": "d0850efedafef5717b492f9d7e07744ade590750db4e263cd8086d9ed5d9e0b9",
+        "terms": "open-circuit-v1",
+        "license": "CC0-1.0",
+        "date": "2026-12-14T10:27:18.577Z"
+      }
+    ],
+    "revision": "1309dc9a-03ac-47fa-8284-55be41f9f227",
+    "author": "Zhishuai Zhang",
+    "scope": [
+      "drawing",
+      "details",
+      "testbenches"
+    ],
+    "content": "d0850efedafef5717b492f9d7e07744ade590750db4e263cd8086d9ed5d9e0b9",
+    "terms": "open-circuit-v1",
+    "license": "CC0-1.0",
+    "date": "2026-12-14T10:27:18.577Z",
+    "mode": "open-circuit",
+    "citation": "Citation is appreciated, but not required under CC0.",
+    "exclusions": [
+      "third-party rights",
+      "models",
+      "attachments",
+      "prior grants"
+    ]
+  }
+}

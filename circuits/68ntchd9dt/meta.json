@@ -1,0 +1,64 @@
+{
+  "id": "68ntchd9dt",
+  "name": "Rail to Rail OP AMP",
+  "author": "Zengchun Chen",
+  "tags": [],
+  "componentCount": 33,
+  "verified": true,
+  "netlistable": true,
+  "simVerified": true,
+  "publicationRevision": "19973",
+  "previewRevision": "ea77bbce142bf368a003cad564662151881041fc27a373af455c08a2eaf548c7",
+  "svg": "schematic.svg",
+  "netlist": "source.sp",
+  "rights": {
+    "originalAuthor": "Zengchun Chen",
+    "contributions": [
+      {
+        "revision": "a8ee33c4-be7f-4470-9d40-552c9a4514eb",
+        "author": "Zhishuai Zhang",
+        "scope": [
+          "drawing",
+          "details",
+          "testbenches"
+        ],
+        "content": "969f18bd3b9c0ec278fc335e41245f3cfa78a41c38f9ac42fbeecb94e5e175ec",
+        "terms": "open-circuit-v1",
+        "license": "CC0-1.0",
+        "date": "2026-12-14T10:27:16.472Z"
+      },
+      {
+        "revision": "a51571af-6b0d-49a6-b74f-7c0103dc9ca8",
+        "author": "Zhishuai Zhang",
+        "scope": [
+          "drawing",
+          "details",
+          "testbenches"
+        ],
+        "content": "705064908e9668e36f7f0c87d4e1a3faef3160a28bb9d376158ba5c5d7479538",
+        "terms": "open-circuit-v1",
+        "license": "CC0-1.0",
+        "date": "2026-12-14T12:39:45.571Z"
+      }
+    ],
+    "revision": "a51571af-6b0d-49a6-b74f-7c0103dc9ca8",
+    "author": "Zhishuai Zhang",
+    "scope": [
+      "drawing",
+      "details",
+      "testbenches"
+    ],
+    "content": "705064908e9668e36f7f0c87d4e1a3faef3160a28bb9d376158ba5c5d7479538",
+    "terms": "open-circuit-v1",
+    "license": "CC0-1.0",
+    "date": "2026-12-14T12:39:45.571Z",
+    "mode": "open-circuit",
+    "citation": "Citation is appreciated, but not required under CC0.",
+    "exclusions": [
+      "third-party rights",
+      "models",
+      "attachments",
+      "prior grants"
+    ]
+  }
+}

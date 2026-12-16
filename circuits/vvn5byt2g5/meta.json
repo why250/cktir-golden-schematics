@@ -1,0 +1,51 @@
+{
+  "id": "vvn5byt2g5",
+  "name": "Modification to suppress error due to channel-length modulation",
+  "author": "Rgeph",
+  "tags": [],
+  "componentCount": 20,
+  "verified": true,
+  "netlistable": true,
+  "simVerified": true,
+  "publicationRevision": "19978",
+  "previewRevision": "0f48f8bafb5ca962684d30a76cbd09a84cebe61a93687d3d028fe2235ef05f9b",
+  "svg": "schematic.svg",
+  "netlist": "source.sp",
+  "rights": {
+    "originalAuthor": "Rgeph",
+    "contributions": [
+      {
+        "revision": "55398fa8-88b9-438a-a7e4-5eaaa6ba2f25",
+        "author": "Zhishuai Zhang",
+        "scope": [
+          "drawing",
+          "details",
+          "testbenches"
+        ],
+        "content": "d61c7be8b9830cee8e9c6624edd65b60bed52e98a45d29fd6daf28342fa7e321",
+        "terms": "open-circuit-v1",
+        "license": "CC0-1.0",
+        "date": "2026-12-14T12:39:52.588Z"
+      }
+    ],
+    "revision": "55398fa8-88b9-438a-a7e4-5eaaa6ba2f25",
+    "author": "Zhishuai Zhang",
+    "scope": [
+      "drawing",
+      "details",
+      "testbenches"
+    ],
+    "content": "d61c7be8b9830cee8e9c6624edd65b60bed52e98a45d29fd6daf28342fa7e321",
+    "terms": "open-circuit-v1",
+    "license": "CC0-1.0",
+    "date": "2026-12-14T12:39:52.588Z",
+    "mode": "open-circuit",
+    "citation": "Citation is appreciated, but not required under CC0.",
+    "exclusions": [
+      "third-party rights",
+      "models",
+      "attachments",
+      "prior grants"
+    ]
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "nbsbj8q4sx",
+  "name": "Fully differential single-stage amplifier with gain boosting and common-mode feedforward control.",
+  "author": "Magic Li",
+  "tags": [],
+  "componentCount": 40,
+  "verified": true,
+  "netlistable": true,
+  "simVerified": true,
+  "publicationRevision": "20110",
+  "previewRevision": "3f8b7cc6fda23cd49bd35f2987144968c77e37f79dfa1f99edf79be94a249f7c",
+  "svg": "schematic.svg",
+  "netlist": "source.sp",
+  "rights": {
+    "originalAuthor": "Magic Li",
+    "contributions": [
+      {
+        "revision": "fcaba228-8bfa-40e7-9bef-75a121fa0fb8",
+        "author": "Zhishuai Zhang",
+        "scope": [
+          "drawing",
+          "details",
+          "testbenches"
+        ],
+        "content": "fdbecd88f4d45d33b4b61505158d4a43719f4de0c62f27bbf9b3fc47b64280d4",
+        "terms": "open-circuit-v1",
+        "license": "CC0-1.0",
+        "date": "2026-12-14T17:07:35.879Z"
+      }
+    ],
+    "revision": "fcaba228-8bfa-40e7-9bef-75a121fa0fb8",
+    "author": "Zhishuai Zhang",
+    "scope": [
+      "drawing",
+      "details",
+      "testbenches"
+    ],
+    "content": "fdbecd88f4d45d33b4b61505158d4a43719f4de0c62f27bbf9b3fc47b64280d4",
+    "terms": "open-circuit-v1",
+    "license": "CC0-1.0",
+    "date": "2026-12-14T17:07:35.879Z",
+    "mode": "open-circuit",
+    "citation": "Citation is appreciated, but not required under CC0.",
+    "exclusions": [
+      "third-party rights",
+      "models",
+      "attachments",
+      "prior grants"
+    ]
+  }
+}

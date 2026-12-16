@@ -1,0 +1,51 @@
+{
+  "id": "66fgy9aetr",
+  "name": "LDO",
+  "author": "Magic Li",
+  "tags": [],
+  "componentCount": 48,
+  "verified": true,
+  "netlistable": true,
+  "simVerified": true,
+  "publicationRevision": "20077",
+  "previewRevision": "b1d7d28949ec2694392c94aa715d1483e28fc28f30b5e4005323513e1fe4fcb5",
+  "svg": "schematic.svg",
+  "netlist": "source.sp",
+  "rights": {
+    "originalAuthor": "Magic Li",
+    "contributions": [
+      {
+        "revision": "7d652761-5321-4837-9822-93795a5ab90d",
+        "author": "Zhishuai Zhang",
+        "scope": [
+          "drawing",
+          "details",
+          "testbenches"
+        ],
+        "content": "e32b0cdd62906eec241d954a32c7cbf26fa244b8752d577be4943de97fc5d754",
+        "terms": "open-circuit-v1",
+        "license": "CC0-1.0",
+        "date": "2026-12-14T13:55:29.280Z"
+      }
+    ],
+    "revision": "7d652761-5321-4837-9822-93795a5ab90d",
+    "author": "Zhishuai Zhang",
+    "scope": [
+      "drawing",
+      "details",
+      "testbenches"
+    ],
+    "content": "e32b0cdd62906eec241d954a32c7cbf26fa244b8752d577be4943de97fc5d754",
+    "terms": "open-circuit-v1",
+    "license": "CC0-1.0",
+    "date": "2026-12-14T13:55:29.280Z",
+    "mode": "open-circuit",
+    "citation": "Citation is appreciated, but not required under CC0.",
+    "exclusions": [
+      "third-party rights",
+      "models",
+      "attachments",
+      "prior grants"
+    ]
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "es22ayzew3",
+  "name": "Approx Sum Circuit1",
+  "author": "Magic Li",
+  "tags": [],
+  "componentCount": 35,
+  "verified": true,
+  "netlistable": true,
+  "simVerified": true,
+  "publicationRevision": "20153",
+  "previewRevision": "668de587b647377802d64de8e01401045dd8a957fb6a7df447ae9d2bf6de7783",
+  "svg": "schematic.svg",
+  "netlist": "source.sp",
+  "rights": {
+    "originalAuthor": "Magic Li",
+    "contributions": [
+      {
+        "revision": "8247c40c-bfde-4a52-b87a-5ce9bda29d9a",
+        "author": "Zhishuai Zhang",
+        "scope": [
+          "drawing",
+          "details",
+          "testbenches"
+        ],
+        "content": "aace32dec2cc3f339411a049dce01161261a1fa756b2084a11d0c2de3b8d53db",
+        "terms": "open-circuit-v1",
+        "license": "CC0-1.0",
+        "date": "2026-12-14T18:14:11.948Z"
+      }
+    ],
+    "revision": "8247c40c-bfde-4a52-b87a-5ce9bda29d9a",
+    "author": "Zhishuai Zhang",
+    "scope": [
+      "drawing",
+      "details",
+      "testbenches"
+    ],
+    "content": "aace32dec2cc3f339411a049dce01161261a1fa756b2084a11d0c2de3b8d53db",
+    "terms": "open-circuit-v1",
+    "license": "CC0-1.0",
+    "date": "2026-12-14T18:14:11.948Z",
+    "mode": "open-circuit",
+    "citation": "Citation is appreciated, but not required under CC0.",
+    "exclusions": [
+      "third-party rights",
+      "models",
+      "attachments",
+      "prior grants"
+    ]
+  }
+}

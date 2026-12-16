@@ -1,0 +1,64 @@
+{
+  "id": "qcrn79g3p6",
+  "name": "Complementary Rail-to-Rail Input Stage",
+  "author": "Elara",
+  "tags": [],
+  "componentCount": 14,
+  "verified": true,
+  "netlistable": true,
+  "simVerified": true,
+  "publicationRevision": "19981",
+  "previewRevision": "5f20a4cbbb3208dde69ac9566795011cb4e6080098012b5aa55e39cfa157441b",
+  "svg": "schematic.svg",
+  "netlist": "source.sp",
+  "rights": {
+    "originalAuthor": "Elara",
+    "contributions": [
+      {
+        "revision": "432380db-db56-414f-bfd8-978bebd33b4e",
+        "author": "Zhishuai Zhang",
+        "scope": [
+          "drawing",
+          "details",
+          "testbenches"
+        ],
+        "content": "fcf37458d051655c039420d2366313393471e47f8700e9f86fb4d35fc220e697",
+        "terms": "open-circuit-v1",
+        "license": "CC0-1.0",
+        "date": "2026-12-14T10:48:47.734Z"
+      },
+      {
+        "revision": "bc384db8-fbf6-47ac-bf76-dcbc3f3eb624",
+        "author": "Zhishuai Zhang",
+        "scope": [
+          "drawing",
+          "details",
+          "testbenches"
+        ],
+        "content": "8aa7b67ffa958fece21d7ce2f9956540a0ea566a537ef607adfb459044762457",
+        "terms": "open-circuit-v1",
+        "license": "CC0-1.0",
+        "date": "2026-12-14T12:39:56.288Z"
+      }
+    ],
+    "revision": "bc384db8-fbf6-47ac-bf76-dcbc3f3eb624",
+    "author": "Zhishuai Zhang",
+    "scope": [
+      "drawing",
+      "details",
+      "testbenches"
+    ],
+    "content": "8aa7b67ffa958fece21d7ce2f9956540a0ea566a537ef607adfb459044762457",
+    "terms": "open-circuit-v1",
+    "license": "CC0-1.0",
+    "date": "2026-12-14T12:39:56.288Z",
+    "mode": "open-circuit",
+    "citation": "Citation is appreciated, but not required under CC0.",
+    "exclusions": [
+      "third-party rights",
+      "models",
+      "attachments",
+      "prior grants"
+    ]
+  }
+}

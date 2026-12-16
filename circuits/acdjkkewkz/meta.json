@@ -1,0 +1,54 @@
+{
+  "id": "acdjkkewkz",
+  "name": "Bootstrap switch",
+  "author": "Zengchun Chen",
+  "tags": [
+    "bootstrap",
+    "switch"
+  ],
+  "componentCount": 13,
+  "verified": true,
+  "netlistable": true,
+  "simVerified": true,
+  "publicationRevision": "20022",
+  "previewRevision": "970d1cb653f7d2748d493b57cfc660edbf997b8fa40dfaa3ab4e89862be6b949",
+  "svg": "schematic.svg",
+  "netlist": "source.sp",
+  "rights": {
+    "originalAuthor": "Zengchun Chen",
+    "contributions": [
+      {
+        "revision": "c2f18c5f-a865-4679-bc00-16fc93c81aa2",
+        "author": "Zhishuai Zhang",
+        "scope": [
+          "drawing",
+          "details",
+          "testbenches"
+        ],
+        "content": "7f4b38d5e9bbf62d2327ff9c0a1a1ab2fc50d5de9dc5e7db2f55fc35b09608b4",
+        "terms": "open-circuit-v1",
+        "license": "CC0-1.0",
+        "date": "2026-12-14T12:40:49.098Z"
+      }
+    ],
+    "revision": "c2f18c5f-a865-4679-bc00-16fc93c81aa2",
+    "author": "Zhishuai Zhang",
+    "scope": [
+      "drawing",
+      "details",
+      "testbenches"
+    ],
+    "content": "7f4b38d5e9bbf62d2327ff9c0a1a1ab2fc50d5de9dc5e7db2f55fc35b09608b4",
+    "terms": "open-circuit-v1",
+    "license": "CC0-1.0",
+    "date": "2026-12-14T12:40:49.098Z",
+    "mode": "open-circuit",
+    "citation": "Citation is appreciated, but not required under CC0.",
+    "exclusions": [
+      "third-party rights",
+      "models",
+      "attachments",
+      "prior grants"
+    ]
+  }
+}

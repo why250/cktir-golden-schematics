@@ -1,0 +1,51 @@
+{
+  "id": "bxf9mf7gd2",
+  "name": "First-order bandgap reference with NPN ΔVBE core2",
+  "author": "yuki15532233",
+  "tags": [],
+  "componentCount": 30,
+  "verified": true,
+  "netlistable": true,
+  "simVerified": true,
+  "publicationRevision": "20192",
+  "previewRevision": "d5c57119afb735d496bc9bc0357963bd3d1eff2f3e68fd9b64295505f0494e44",
+  "svg": "schematic.svg",
+  "netlist": "source.sp",
+  "rights": {
+    "originalAuthor": "yuki15532233",
+    "contributions": [
+      {
+        "revision": "288d1635-4aa2-48c2-9158-f531045b7b66",
+        "author": "Zhishuai Zhang",
+        "scope": [
+          "drawing",
+          "details",
+          "testbenches"
+        ],
+        "content": "49023f55a9deed33f6e754fa797d908ba85b618576fb95cbe4a35b7a37201c2d",
+        "terms": "open-circuit-v1",
+        "license": "CC0-1.0",
+        "date": "2026-12-14T22:31:50.747Z"
+      }
+    ],
+    "revision": "288d1635-4aa2-48c2-9158-f531045b7b66",
+    "author": "Zhishuai Zhang",
+    "scope": [
+      "drawing",
+      "details",
+      "testbenches"
+    ],
+    "content": "49023f55a9deed33f6e754fa797d908ba85b618576fb95cbe4a35b7a37201c2d",
+    "terms": "open-circuit-v1",
+    "license": "CC0-1.0",
+    "date": "2026-12-14T22:31:50.747Z",
+    "mode": "open-circuit",
+    "citation": "Citation is appreciated, but not required under CC0.",
+    "exclusions": [
+      "third-party rights",
+      "models",
+      "attachments",
+      "prior grants"
+    ]
+  }
+}

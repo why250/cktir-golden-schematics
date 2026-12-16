@@ -1,0 +1,60 @@
+{
+  "id": "y79rxtyrc6",
+  "name": "Widlar bandgap reference with cascoded self-bias",
+  "author": "Zhishuai Zhang",
+  "tags": [
+    "bandgap",
+    "voltage reference",
+    "bjt",
+    "ptat",
+    "widlar",
+    "cascode",
+    "self-biased",
+    "start-up"
+  ],
+  "componentCount": 15,
+  "verified": true,
+  "netlistable": true,
+  "simVerified": true,
+  "publicationRevision": "20264",
+  "previewRevision": "f4e45ee3b3a6a9e147c2ee0e08b4b2f43b3eb7d0895b0964ccb8c8836740daf9",
+  "svg": "schematic.svg",
+  "netlist": "source.sp",
+  "rights": {
+    "originalAuthor": "Zhishuai Zhang",
+    "contributions": [
+      {
+        "revision": "09ffb1e1-7eda-44bc-bce9-60d4f67853e3",
+        "author": "Zhishuai Zhang",
+        "scope": [
+          "drawing",
+          "details",
+          "testbenches"
+        ],
+        "content": "591ceceb12c4e981772ca52707abb323fa026d2c067c5c9a20a7ce35802bd262",
+        "terms": "open-circuit-v1",
+        "license": "CC0-1.0",
+        "date": "2026-12-14T22:37:53.722Z"
+      }
+    ],
+    "revision": "09ffb1e1-7eda-44bc-bce9-60d4f67853e3",
+    "author": "Zhishuai Zhang",
+    "scope": [
+      "drawing",
+      "details",
+      "testbenches"
+    ],
+    "content": "591ceceb12c4e981772ca52707abb323fa026d2c067c5c9a20a7ce35802bd262",
+    "terms": "open-circuit-v1",
+    "license": "CC0-1.0",
+    "date": "2026-12-14T22:37:53.722Z",
+    "mode": "open-circuit",
+    "citation": "Citation is appreciated, but not required under CC0.",
+    "exclusions": [
+      "third-party rights",
+      "models",
+      "attachments",
+      "prior grants"
+    ]
+  }
+}

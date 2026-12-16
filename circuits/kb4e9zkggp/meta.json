@@ -1,0 +1,57 @@
+{
+  "id": "kb4e9zkggp",
+  "name": "CMOS 2-Input NAND RC Coincidence Glitch-Rejection Filter",
+  "author": "Zhishuai Zhang",
+  "tags": [
+    "cmos",
+    "nand",
+    "logic",
+    "filter",
+    "low pass"
+  ],
+  "componentCount": 6,
+  "verified": true,
+  "netlistable": true,
+  "simVerified": true,
+  "publicationRevision": "19739",
+  "previewRevision": "3fd3f11d4b75442a3b719a8f6d6e51f9cfb1e2ca8b4f0d67768c495941938a6b",
+  "svg": "schematic.svg",
+  "netlist": "source.sp",
+  "rights": {
+    "originalAuthor": "Zhishuai Zhang",
+    "contributions": [
+      {
+        "revision": "5e7f3854-7fda-46ac-bc37-2681d520444a",
+        "author": "Zhishuai Zhang",
+        "scope": [
+          "drawing",
+          "details",
+          "testbenches"
+        ],
+        "content": "6ed361fa36d83e9ea8dd912865211a755005b04a8a92d8ff6306f64ac4c25476",
+        "terms": "open-circuit-v1",
+        "license": "CC0-1.0",
+        "date": "2026-12-14T10:27:18.404Z"
+      }
+    ],
+    "revision": "5e7f3854-7fda-46ac-bc37-2681d520444a",
+    "author": "Zhishuai Zhang",
+    "scope": [
+      "drawing",
+      "details",
+      "testbenches"
+    ],
+    "content": "6ed361fa36d83e9ea8dd912865211a755005b04a8a92d8ff6306f64ac4c25476",
+    "terms": "open-circuit-v1",
+    "license": "CC0-1.0",
+    "date": "2026-12-14T10:27:18.404Z",
+    "mode": "open-circuit",
+    "citation": "Citation is appreciated, but not required under CC0.",
+    "exclusions": [
+      "third-party rights",
+      "models",
+      "attachments",
+      "prior grants"
+    ]
+  }
+}

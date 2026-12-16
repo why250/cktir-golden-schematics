@@ -1,0 +1,58 @@
+{
+  "id": "r7vkzn6fsw",
+  "name": "VGA",
+  "author": "Sajib Bain",
+  "tags": [
+    "variable gain amplifier",
+    "differential pair",
+    "current mirror",
+    "bias",
+    "common source",
+    "cmos"
+  ],
+  "componentCount": 12,
+  "verified": true,
+  "netlistable": true,
+  "simVerified": true,
+  "publicationRevision": "20263",
+  "previewRevision": "e0caae4ff659a5f6a8cfe768ac8feddd62239bf2107411d201dde6e258d9f3a3",
+  "svg": "schematic.svg",
+  "netlist": "source.sp",
+  "rights": {
+    "originalAuthor": "Sajib Bain",
+    "contributions": [
+      {
+        "revision": "fbd18942-f8df-49ae-8d1f-7ddd2d415090",
+        "author": "Zhishuai Zhang",
+        "scope": [
+          "drawing",
+          "details",
+          "testbenches"
+        ],
+        "content": "f3d4f6a6d1ff278365773f14c87862e852b293bc3a58ccaeb6d30ecaf7debfd9",
+        "terms": "open-circuit-v1",
+        "license": "CC0-1.0",
+        "date": "2026-12-14T22:37:48.400Z"
+      }
+    ],
+    "revision": "fbd18942-f8df-49ae-8d1f-7ddd2d415090",
+    "author": "Zhishuai Zhang",
+    "scope": [
+      "drawing",
+      "details",
+      "testbenches"
+    ],
+    "content": "f3d4f6a6d1ff278365773f14c87862e852b293bc3a58ccaeb6d30ecaf7debfd9",
+    "terms": "open-circuit-v1",
+    "license": "CC0-1.0",
+    "date": "2026-12-14T22:37:48.400Z",
+    "mode": "open-circuit",
+    "citation": "Citation is appreciated, but not required under CC0.",
+    "exclusions": [
+      "third-party rights",
+      "models",
+      "attachments",
+      "prior grants"
+    ]
+  }
+}

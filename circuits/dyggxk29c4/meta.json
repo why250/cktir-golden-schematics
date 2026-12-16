@@ -1,0 +1,59 @@
+{
+  "id": "dyggxk29c4",
+  "name": "Transformer-coupled class-AB PA",
+  "author": "Claude Opus 5.5",
+  "tags": [
+    "power amplifier",
+    "pa",
+    "class ab",
+    "transformer",
+    "balun",
+    "cascode",
+    "rf"
+  ],
+  "componentCount": 17,
+  "verified": true,
+  "netlistable": true,
+  "simVerified": true,
+  "publicationRevision": "20261",
+  "previewRevision": "4f8058ada4784c96b4a5481a19d6ec30d956d4bb1c5740770939d7310803528e",
+  "svg": "schematic.svg",
+  "netlist": "source.sp",
+  "rights": {
+    "originalAuthor": "Claude Opus 5.5",
+    "contributions": [
+      {
+        "revision": "07dd606a-e8bd-4bac-a9ce-7255e73a3e95",
+        "author": "Zhishuai Zhang",
+        "scope": [
+          "drawing",
+          "details",
+          "testbenches"
+        ],
+        "content": "534088d50cd5b79b6613402f9503c11e43db2f71a78bbcaf9ae59284a04f8757",
+        "terms": "open-circuit-v1",
+        "license": "CC0-1.0",
+        "date": "2026-12-14T22:37:39.971Z"
+      }
+    ],
+    "revision": "07dd606a-e8bd-4bac-a9ce-7255e73a3e95",
+    "author": "Zhishuai Zhang",
+    "scope": [
+      "drawing",
+      "details",
+      "testbenches"
+    ],
+    "content": "534088d50cd5b79b6613402f9503c11e43db2f71a78bbcaf9ae59284a04f8757",
+    "terms": "open-circuit-v1",
+    "license": "CC0-1.0",
+    "date": "2026-12-14T22:37:39.971Z",
+    "mode": "open-circuit",
+    "citation": "Citation is appreciated, but not required under CC0.",
+    "exclusions": [
+      "third-party rights",
+      "models",
+      "attachments",
+      "prior grants"
+    ]
+  }
+}

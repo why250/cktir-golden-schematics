@@ -1,0 +1,53 @@
+{
+  "id": "va2326fmq3",
+  "name": "Immediate-Reset Dynamic Delay Cell",
+  "author": "YILIN XU",
+  "tags": [
+    "delay cell"
+  ],
+  "componentCount": 5,
+  "verified": true,
+  "netlistable": true,
+  "simVerified": true,
+  "publicationRevision": "20025",
+  "previewRevision": "323c9ce0f3c01362de3258e86e03a47065e7c1b30ecd4f94562f4dc1065ed3d1",
+  "svg": "schematic.svg",
+  "netlist": "source.sp",
+  "rights": {
+    "originalAuthor": "YILIN XU",
+    "contributions": [
+      {
+        "revision": "3c87c004-2af9-463e-ad1f-5999f481a745",
+        "author": "Zhishuai Zhang",
+        "scope": [
+          "drawing",
+          "details",
+          "testbenches"
+        ],
+        "content": "5e9f3078f6e512184b049229f0ef5de646e35fca5e9032cc46b18ec9b275b898",
+        "terms": "open-circuit-v1",
+        "license": "CC0-1.0",
+        "date": "2026-12-14T12:40:52.761Z"
+      }
+    ],
+    "revision": "3c87c004-2af9-463e-ad1f-5999f481a745",
+    "author": "Zhishuai Zhang",
+    "scope": [
+      "drawing",
+      "details",
+      "testbenches"
+    ],
+    "content": "5e9f3078f6e512184b049229f0ef5de646e35fca5e9032cc46b18ec9b275b898",
+    "terms": "open-circuit-v1",
+    "license": "CC0-1.0",
+    "date": "2026-12-14T12:40:52.761Z",
+    "mode": "open-circuit",
+    "citation": "Citation is appreciated, but not required under CC0.",
+    "exclusions": [
+      "third-party rights",
+      "models",
+      "attachments",
+      "prior grants"
+    ]
+  }
+}

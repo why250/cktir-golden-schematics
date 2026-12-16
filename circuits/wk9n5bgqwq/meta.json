@@ -1,0 +1,55 @@
+{
+  "id": "wk9n5bgqwq",
+  "name": "DIV 7 Cicuit",
+  "author": "Ethan Zhong",
+  "tags": [
+    "frequency divider",
+    "flip flop",
+    "logic"
+  ],
+  "componentCount": 9,
+  "verified": true,
+  "netlistable": true,
+  "simVerified": true,
+  "publicationRevision": "20030",
+  "previewRevision": "ce8e4f6687a9c632a61f7e786a23ecba7496c7439637a7a52557db8bdf0f4337",
+  "svg": "schematic.svg",
+  "netlist": "source.sp",
+  "rights": {
+    "originalAuthor": "Ethan Zhong",
+    "contributions": [
+      {
+        "revision": "2d558720-d1f1-4b85-b10b-8d421552d801",
+        "author": "Zhishuai Zhang",
+        "scope": [
+          "drawing",
+          "details",
+          "testbenches"
+        ],
+        "content": "7d573d6c0641c5abf41c90f4d79b461db94ee9992c68139d76c106126beb93ed",
+        "terms": "open-circuit-v1",
+        "license": "CC0-1.0",
+        "date": "2026-12-14T12:40:58.907Z"
+      }
+    ],
+    "revision": "2d558720-d1f1-4b85-b10b-8d421552d801",
+    "author": "Zhishuai Zhang",
+    "scope": [
+      "drawing",
+      "details",
+      "testbenches"
+    ],
+    "content": "7d573d6c0641c5abf41c90f4d79b461db94ee9992c68139d76c106126beb93ed",
+    "terms": "open-circuit-v1",
+    "license": "CC0-1.0",
+    "date": "2026-12-14T12:40:58.907Z",
+    "mode": "open-circuit",
+    "citation": "Citation is appreciated, but not required under CC0.",
+    "exclusions": [
+      "third-party rights",
+      "models",
+      "attachments",
+      "prior grants"
+    ]
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "p9bz9wztf9",
+  "name": "LDO regulator",
+  "author": "Magic Li",
+  "tags": [],
+  "componentCount": 31,
+  "verified": true,
+  "netlistable": true,
+  "simVerified": true,
+  "publicationRevision": "19776",
+  "previewRevision": "9b3e227fd13058660941a1717c58aa3815bc393fa3fc0f153afc25c85b84bba2",
+  "svg": "schematic.svg",
+  "netlist": "source.sp",
+  "rights": {
+    "originalAuthor": "Magic Li",
+    "contributions": [
+      {
+        "revision": "328d4ddb-3f6a-4d0b-8baf-984b86cff4b7",
+        "author": "Zhishuai Zhang",
+        "scope": [
+          "drawing",
+          "details",
+          "testbenches"
+        ],
+        "content": "17f61322acd1fafc43cb4345af64960f35348d3bc669b06e1a8b61e61b68c90e",
+        "terms": "open-circuit-v1",
+        "license": "CC0-1.0",
+        "date": "2026-12-14T10:43:40.549Z"
+      }
+    ],
+    "revision": "328d4ddb-3f6a-4d0b-8baf-984b86cff4b7",
+    "author": "Zhishuai Zhang",
+    "scope": [
+      "drawing",
+      "details",
+      "testbenches"
+    ],
+    "content": "17f61322acd1fafc43cb4345af64960f35348d3bc669b06e1a8b61e61b68c90e",
+    "terms": "open-circuit-v1",
+    "license": "CC0-1.0",
+    "date": "2026-12-14T10:43:40.549Z",
+    "mode": "open-circuit",
+    "citation": "Citation is appreciated, but not required under CC0.",
+    "exclusions": [
+      "third-party rights",
+      "models",
+      "attachments",
+      "prior grants"
+    ]
+  }
+}

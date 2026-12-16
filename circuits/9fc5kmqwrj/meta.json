@@ -1,0 +1,51 @@
+{
+  "id": "9fc5kmqwrj",
+  "name": "Schematic of the two-stage Miller amplifier with class AB output stage (OTA2).",
+  "author": "Magic Li",
+  "tags": [],
+  "componentCount": 23,
+  "verified": true,
+  "netlistable": true,
+  "simVerified": true,
+  "publicationRevision": "19974",
+  "previewRevision": "397de1604cb83ca44eda6bb487f742ba85998811f86400bd75ade98e7dd62872",
+  "svg": "schematic.svg",
+  "netlist": "source.sp",
+  "rights": {
+    "originalAuthor": "Magic Li",
+    "contributions": [
+      {
+        "revision": "f5b4e3e3-c6f1-4fb4-a4c7-ba6383e077d1",
+        "author": "Zhishuai Zhang",
+        "scope": [
+          "drawing",
+          "details",
+          "testbenches"
+        ],
+        "content": "3bc59751792650b984d48da738431090e40eb2ed0fdaad9b31c0f97820da55ec",
+        "terms": "open-circuit-v1",
+        "license": "CC0-1.0",
+        "date": "2026-12-14T12:39:46.884Z"
+      }
+    ],
+    "revision": "f5b4e3e3-c6f1-4fb4-a4c7-ba6383e077d1",
+    "author": "Zhishuai Zhang",
+    "scope": [
+      "drawing",
+      "details",
+      "testbenches"
+    ],
+    "content": "3bc59751792650b984d48da738431090e40eb2ed0fdaad9b31c0f97820da55ec",
+    "terms": "open-circuit-v1",
+    "license": "CC0-1.0",
+    "date": "2026-12-14T12:39:46.884Z",
+    "mode": "open-circuit",
+    "citation": "Citation is appreciated, but not required under CC0.",
+    "exclusions": [
+      "third-party rights",
+      "models",
+      "attachments",
+      "prior grants"
+    ]
+  }
+}

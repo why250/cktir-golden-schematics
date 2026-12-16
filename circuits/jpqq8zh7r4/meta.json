@@ -1,0 +1,53 @@
+{
+  "id": "jpqq8zh7r4",
+  "name": "Strongarm Comparator",
+  "author": "Zengchun Chen",
+  "tags": [
+    "comparator"
+  ],
+  "componentCount": 15,
+  "verified": true,
+  "netlistable": true,
+  "simVerified": true,
+  "publicationRevision": "20247",
+  "previewRevision": "b05c43cddfaf3138352801ac90aa6849fc284ec947fcee80b0216e35ca4d1bbf",
+  "svg": "schematic.svg",
+  "netlist": "source.sp",
+  "rights": {
+    "originalAuthor": "Zengchun Chen",
+    "contributions": [
+      {
+        "revision": "ce2cd467-6a96-4237-90ee-36acefaf4056",
+        "author": "Zhishuai Zhang",
+        "scope": [
+          "drawing",
+          "details",
+          "testbenches"
+        ],
+        "content": "128c01bc3e16b58025bc9beb07ee9c8b0c74e9b37c934f3071a9b51cb4507ddc",
+        "terms": "open-circuit-v1",
+        "license": "CC0-1.0",
+        "date": "2026-12-14T22:35:22.086Z"
+      }
+    ],
+    "revision": "ce2cd467-6a96-4237-90ee-36acefaf4056",
+    "author": "Zhishuai Zhang",
+    "scope": [
+      "drawing",
+      "details",
+      "testbenches"
+    ],
+    "content": "128c01bc3e16b58025bc9beb07ee9c8b0c74e9b37c934f3071a9b51cb4507ddc",
+    "terms": "open-circuit-v1",
+    "license": "CC0-1.0",
+    "date": "2026-12-14T22:35:22.086Z",
+    "mode": "open-circuit",
+    "citation": "Citation is appreciated, but not required under CC0.",
+    "exclusions": [
+      "third-party rights",
+      "models",
+      "attachments",
+      "prior grants"
+    ]
+  }
+}

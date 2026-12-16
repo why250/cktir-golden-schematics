@@ -1,0 +1,57 @@
+{
+  "id": "c6da49wpwt",
+  "name": "Electronic-Zener gm-Control Rail-to-Rail Amplifier",
+  "author": "boboIC",
+  "tags": [
+    "analog",
+    "operational amplifier",
+    "rail-to-rail",
+    "electronic zener",
+    "sky130"
+  ],
+  "componentCount": 49,
+  "verified": true,
+  "netlistable": true,
+  "simVerified": true,
+  "publicationRevision": "19988",
+  "previewRevision": "0b82c6c635436faa0ef3d667b2f046a37519803e5d56971a0c976ed222cd138a",
+  "svg": "schematic.svg",
+  "netlist": "source.sp",
+  "rights": {
+    "originalAuthor": "boboIC",
+    "contributions": [
+      {
+        "revision": "09fe09cb-f8a3-4c66-b3da-25c9cb1403b6",
+        "author": "Zhishuai Zhang",
+        "scope": [
+          "drawing",
+          "details",
+          "testbenches"
+        ],
+        "content": "bde71a108cb910eb056bf9d4d5e7bb8cc32dcbb41299b3ffc66dcf4ba5d8d538",
+        "terms": "open-circuit-v1",
+        "license": "CC0-1.0",
+        "date": "2026-12-14T12:40:06.035Z"
+      }
+    ],
+    "revision": "09fe09cb-f8a3-4c66-b3da-25c9cb1403b6",
+    "author": "Zhishuai Zhang",
+    "scope": [
+      "drawing",
+      "details",
+      "testbenches"
+    ],
+    "content": "bde71a108cb910eb056bf9d4d5e7bb8cc32dcbb41299b3ffc66dcf4ba5d8d538",
+    "terms": "open-circuit-v1",
+    "license": "CC0-1.0",
+    "date": "2026-12-14T12:40:06.035Z",
+    "mode": "open-circuit",
+    "citation": "Citation is appreciated, but not required under CC0.",
+    "exclusions": [
+      "third-party rights",
+      "models",
+      "attachments",
+      "prior grants"
+    ]
+  }
+}

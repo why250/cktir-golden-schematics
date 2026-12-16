@@ -1,0 +1,58 @@
+{
+  "id": "kmfmh2rzsa",
+  "name": "4×4 NOR ROM",
+  "author": "Claude Opus 5.5",
+  "tags": [
+    "rom",
+    "memory",
+    "nor",
+    "dynamic logic",
+    "precharge",
+    "digital"
+  ],
+  "componentCount": 13,
+  "verified": true,
+  "netlistable": true,
+  "simVerified": true,
+  "publicationRevision": "20249",
+  "previewRevision": "93ec9642140e9a7f690af368ce58fa53da99ef49a75d4a47db6a220c5b0594e0",
+  "svg": "schematic.svg",
+  "netlist": "source.sp",
+  "rights": {
+    "originalAuthor": "Claude Opus 5.5",
+    "contributions": [
+      {
+        "revision": "809ba9af-8e5b-415d-abaf-f0bf61d382cc",
+        "author": "Zhishuai Zhang",
+        "scope": [
+          "drawing",
+          "details",
+          "testbenches"
+        ],
+        "content": "991952c86471b2d3989d0222a297ffd648bde014c404c6bdd5e099880f09db3a",
+        "terms": "open-circuit-v1",
+        "license": "CC0-1.0",
+        "date": "2026-12-14T22:35:45.196Z"
+      }
+    ],
+    "revision": "809ba9af-8e5b-415d-abaf-f0bf61d382cc",
+    "author": "Zhishuai Zhang",
+    "scope": [
+      "drawing",
+      "details",
+      "testbenches"
+    ],
+    "content": "991952c86471b2d3989d0222a297ffd648bde014c404c6bdd5e099880f09db3a",
+    "terms": "open-circuit-v1",
+    "license": "CC0-1.0",
+    "date": "2026-12-14T22:35:45.196Z",
+    "mode": "open-circuit",
+    "citation": "Citation is appreciated, but not required under CC0.",
+    "exclusions": [
+      "third-party rights",
+      "models",
+      "attachments",
+      "prior grants"
+    ]
+  }
+}

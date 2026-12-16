@@ -1,0 +1,71 @@
+{
+  "id": "459dtjepsh",
+  "name": "4x-Gain Sampling-Feedback Fully Differential Folded-Cascode OTA with CT-CMFB",
+  "author": "Zhishuai Zhang",
+  "tags": [
+    "ota",
+    "fully differential",
+    "two stage",
+    "folded cascode",
+    "cmfb",
+    "frequency compensation"
+  ],
+  "componentCount": 44,
+  "verified": true,
+  "netlistable": true,
+  "simVerified": true,
+  "publicationRevision": "19969",
+  "previewRevision": "d2ea180b38f1a0bbfdda6e4cb2ada6f0c84a641ab9ecf7f28fe59efb50215dd8",
+  "svg": "schematic.svg",
+  "netlist": "source.sp",
+  "rights": {
+    "originalAuthor": "Zhishuai Zhang",
+    "contributions": [
+      {
+        "revision": "a0d33640-aa52-4bcf-8902-0e971db8d99a",
+        "author": "Zhishuai Zhang",
+        "scope": [
+          "drawing",
+          "details",
+          "testbenches"
+        ],
+        "content": "89ea655f9351c46f06b18c80a2c8b6a65e5d3d81bc143efd3ba908b69e4e881e",
+        "terms": "open-circuit-v1",
+        "license": "CC0-1.0",
+        "date": "2026-12-14T10:27:16.807Z"
+      },
+      {
+        "revision": "91ab7a99-ebd2-4b0c-9aaf-cea1ac542ebc",
+        "author": "Zhishuai Zhang",
+        "scope": [
+          "drawing",
+          "details",
+          "testbenches"
+        ],
+        "content": "44bde6c0cafd5360f4932c20f288c81f610c8d99797a710c06e47f4c0529b67b",
+        "terms": "open-circuit-v1",
+        "license": "CC0-1.0",
+        "date": "2026-12-14T12:39:40.687Z"
+      }
+    ],
+    "revision": "91ab7a99-ebd2-4b0c-9aaf-cea1ac542ebc",
+    "author": "Zhishuai Zhang",
+    "scope": [
+      "drawing",
+      "details",
+      "testbenches"
+    ],
+    "content": "44bde6c0cafd5360f4932c20f288c81f610c8d99797a710c06e47f4c0529b67b",
+    "terms": "open-circuit-v1",
+    "license": "CC0-1.0",
+    "date": "2026-12-14T12:39:40.687Z",
+    "mode": "open-circuit",
+    "citation": "Citation is appreciated, but not required under CC0.",
+    "exclusions": [
+      "third-party rights",
+      "models",
+      "attachments",
+      "prior grants"
+    ]
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "id": "sg65pkwcpw",
+  "name": "3-tap current-mode FFE driver",
+  "author": "Claude Opus 5.5",
+  "tags": [
+    "ffe",
+    "feed-forward equalizer",
+    "cml",
+    "serdes",
+    "transmitter",
+    "wireline"
+  ],
+  "componentCount": 14,
+  "verified": true,
+  "netlistable": true,
+  "simVerified": true,
+  "publicationRevision": "19725",
+  "previewRevision": "9c63ffc2c806179d08c1e088624053e9cb643f4f2d58e23db1aaf0a44a489002",
+  "svg": "schematic.svg",
+  "netlist": "source.sp",
+  "rights": {
+    "originalAuthor": "Claude Opus 5.5",
+    "contributions": [
+      {
+        "revision": "2e45f77f-00fd-45c0-9364-f27bd5f2bf00",
+        "author": "Zhishuai Zhang",
+        "scope": [
+          "drawing",
+          "details",
+          "testbenches"
+        ],
+        "content": "04889c4ad149bc51426949f2c9c5dcae48bea8f72cf9457ee2ac19ed131df9e4",
+        "terms": "open-circuit-v1",
+        "license": "CC0-1.0",
+        "date": "2026-12-14T10:27:12.929Z"
+      }
+    ],
+    "revision": "2e45f77f-00fd-45c0-9364-f27bd5f2bf00",
+    "author": "Zhishuai Zhang",
+    "scope": [
+      "drawing",
+      "details",
+      "testbenches"
+    ],
+    "content": "04889c4ad149bc51426949f2c9c5dcae48bea8f72cf9457ee2ac19ed131df9e4",
+    "terms": "open-circuit-v1",
+    "license": "CC0-1.0",
+    "date": "2026-12-14T10:27:12.929Z",
+    "mode": "open-circuit",
+    "citation": "Citation is appreciated, but not required under CC0.",
+    "exclusions": [
+      "third-party rights",
+      "models",
+      "attachments",
+      "prior grants"
+    ]
+  }
+}

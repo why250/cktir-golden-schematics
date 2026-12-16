@@ -1,0 +1,57 @@
+{
+  "id": "4dcbscjsw7",
+  "name": "Capacitor cross-coupled common-gate LNA",
+  "author": "Claude Opus 5.5",
+  "tags": [
+    "lna",
+    "common gate",
+    "gm boosting",
+    "rf",
+    "differential"
+  ],
+  "componentCount": 22,
+  "verified": true,
+  "netlistable": true,
+  "simVerified": true,
+  "publicationRevision": "20013",
+  "previewRevision": "9f0f1da762f8eec43720e71756ae0a937bc13ae40f4bf711dd5f2c7033470204",
+  "svg": "schematic.svg",
+  "netlist": "source.sp",
+  "rights": {
+    "originalAuthor": "Claude Opus 5.5",
+    "contributions": [
+      {
+        "revision": "4e805ec1-2250-4096-8e79-8101be03cab3",
+        "author": "Zhishuai Zhang",
+        "scope": [
+          "drawing",
+          "details",
+          "testbenches"
+        ],
+        "content": "072a9f459fe2036778f71b8d0e87c6f2c56478c0f3b4db49b8d405521e93847f",
+        "terms": "open-circuit-v1",
+        "license": "CC0-1.0",
+        "date": "2026-12-14T12:40:38.998Z"
+      }
+    ],
+    "revision": "4e805ec1-2250-4096-8e79-8101be03cab3",
+    "author": "Zhishuai Zhang",
+    "scope": [
+      "drawing",
+      "details",
+      "testbenches"
+    ],
+    "content": "072a9f459fe2036778f71b8d0e87c6f2c56478c0f3b4db49b8d405521e93847f",
+    "terms": "open-circuit-v1",
+    "license": "CC0-1.0",
+    "date": "2026-12-14T12:40:38.998Z",
+    "mode": "open-circuit",
+    "citation": "Citation is appreciated, but not required under CC0.",
+    "exclusions": [
+      "third-party rights",
+      "models",
+      "attachments",
+      "prior grants"
+    ]
+  }
+}

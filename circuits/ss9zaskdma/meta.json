@@ -1,0 +1,64 @@
+{
+  "id": "ss9zaskdma",
+  "name": "Unfolded-cascode op amp with differential outputs.",
+  "author": "Magic Li",
+  "tags": [],
+  "componentCount": 25,
+  "verified": true,
+  "netlistable": true,
+  "simVerified": true,
+  "publicationRevision": "19967",
+  "previewRevision": "7ff720cd8f297f1672c36645c273c213b72ebc01ac40f28f6a5a017b42e0a7a7",
+  "svg": "schematic.svg",
+  "netlist": "source.sp",
+  "rights": {
+    "originalAuthor": "Magic Li",
+    "contributions": [
+      {
+        "revision": "8f2b94af-88d0-4d80-ba6f-57aec9a3b911",
+        "author": "Zhishuai Zhang",
+        "scope": [
+          "drawing",
+          "details",
+          "testbenches"
+        ],
+        "content": "cf3e06d5fc977bdb7448e3d522b0215d105f1e59ad6dc8e04926bd0b597797c0",
+        "terms": "open-circuit-v1",
+        "license": "CC0-1.0",
+        "date": "2026-12-14T10:48:50.082Z"
+      },
+      {
+        "revision": "c04b710a-10fb-4ab8-8167-63204946c56d",
+        "author": "Zhishuai Zhang",
+        "scope": [
+          "drawing",
+          "details",
+          "testbenches"
+        ],
+        "content": "5e494f5e39515b86ab3c4de8f82aed233f2f6ac04fc51b90f6a3e0daa0ffacc4",
+        "terms": "open-circuit-v1",
+        "license": "CC0-1.0",
+        "date": "2026-12-14T12:39:36.021Z"
+      }
+    ],
+    "revision": "c04b710a-10fb-4ab8-8167-63204946c56d",
+    "author": "Zhishuai Zhang",
+    "scope": [
+      "drawing",
+      "details",
+      "testbenches"
+    ],
+    "content": "5e494f5e39515b86ab3c4de8f82aed233f2f6ac04fc51b90f6a3e0daa0ffacc4",
+    "terms": "open-circuit-v1",
+    "license": "CC0-1.0",
+    "date": "2026-12-14T12:39:36.021Z",
+    "mode": "open-circuit",
+    "citation": "Citation is appreciated, but not required under CC0.",
+    "exclusions": [
+      "third-party rights",
+      "models",
+      "attachments",
+      "prior grants"
+    ]
+  }
+}

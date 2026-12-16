@@ -1,0 +1,60 @@
+{
+  "id": "4r87ywy7v8",
+  "name": "Single-ended three-stage nested Miller op amp",
+  "author": "Zhishuai Zhang",
+  "tags": [
+    "op-amp",
+    "three-stage",
+    "nested-miller",
+    "miller-compensation",
+    "single-ended",
+    "current-mirror",
+    "cmos",
+    "amplifier"
+  ],
+  "componentCount": 18,
+  "verified": true,
+  "netlistable": true,
+  "simVerified": true,
+  "publicationRevision": "19992",
+  "previewRevision": "e839841c7ae686d2397fd0726ccbe9f2f1a0339501e84a989165b1de769f32a7",
+  "svg": "schematic.svg",
+  "netlist": "source.sp",
+  "rights": {
+    "originalAuthor": "Zhishuai Zhang",
+    "contributions": [
+      {
+        "revision": "6634eb6f-3368-4ce2-af3b-5b5d7036282c",
+        "author": "Zhishuai Zhang",
+        "scope": [
+          "drawing",
+          "details",
+          "testbenches"
+        ],
+        "content": "e19c3a14384f95c64cfa623ea253d20bec116a0188062ba8830b54284cc0f530",
+        "terms": "open-circuit-v1",
+        "license": "CC0-1.0",
+        "date": "2026-12-14T12:40:13.153Z"
+      }
+    ],
+    "revision": "6634eb6f-3368-4ce2-af3b-5b5d7036282c",
+    "author": "Zhishuai Zhang",
+    "scope": [
+      "drawing",
+      "details",
+      "testbenches"
+    ],
+    "content": "e19c3a14384f95c64cfa623ea253d20bec116a0188062ba8830b54284cc0f530",
+    "terms": "open-circuit-v1",
+    "license": "CC0-1.0",
+    "date": "2026-12-14T12:40:13.153Z",
+    "mode": "open-circuit",
+    "citation": "Citation is appreciated, but not required under CC0.",
+    "exclusions": [
+      "third-party rights",
+      "models",
+      "attachments",
+      "prior grants"
+    ]
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "mqqfbj7x4j",
+  "name": "ringamp",
+  "author": "Magic Li",
+  "tags": [],
+  "componentCount": 29,
+  "verified": true,
+  "netlistable": true,
+  "simVerified": true,
+  "publicationRevision": "20047",
+  "previewRevision": "0b4e2d951e5aaa986f108631597841ff1c34d1e4f738f551eff361a6aa58d5eb",
+  "svg": "schematic.svg",
+  "netlist": "source.sp",
+  "rights": {
+    "originalAuthor": "Magic Li",
+    "contributions": [
+      {
+        "revision": "bb2574ca-0abb-4730-9e05-0bac6e26033d",
+        "author": "Zhishuai Zhang",
+        "scope": [
+          "drawing",
+          "details",
+          "testbenches"
+        ],
+        "content": "70b3af678c3125e71caaaa8bc4c7331eacc0ea1d077261369430521189bd0c64",
+        "terms": "open-circuit-v1",
+        "license": "CC0-1.0",
+        "date": "2026-12-14T13:11:33.050Z"
+      }
+    ],
+    "revision": "bb2574ca-0abb-4730-9e05-0bac6e26033d",
+    "author": "Zhishuai Zhang",
+    "scope": [
+      "drawing",
+      "details",
+      "testbenches"
+    ],
+    "content": "70b3af678c3125e71caaaa8bc4c7331eacc0ea1d077261369430521189bd0c64",
+    "terms": "open-circuit-v1",
+    "license": "CC0-1.0",
+    "date": "2026-12-14T13:11:33.050Z",
+    "mode": "open-circuit",
+    "citation": "Citation is appreciated, but not required under CC0.",
+    "exclusions": [
+      "third-party rights",
+      "models",
+      "attachments",
+      "prior grants"
+    ]
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": "csjkb64ptc",
+  "name": "Multipath Miller Zero-Cancellation CMOS Amplifier",
+  "author": "boboIC",
+  "tags": [
+    "analog",
+    "operational amplifier",
+    "multipath",
+    "miller compensation",
+    "sky130"
+  ],
+  "componentCount": 34,
+  "verified": true,
+  "netlistable": true,
+  "simVerified": true,
+  "publicationRevision": "19989",
+  "previewRevision": "49e348873281737570cab408112ae7fe9cf90b6f9a4108146746127717e047bb",
+  "svg": "schematic.svg",
+  "netlist": "source.sp",
+  "rights": {
+    "originalAuthor": "boboIC",
+    "contributions": [
+      {
+        "revision": "a9413d03-72f4-44c5-9f34-564108df2676",
+        "author": "Zhishuai Zhang",
+        "scope": [
+          "drawing",
+          "details",
+          "testbenches"
+        ],
+        "content": "cfde61eba886780cf84f4e1272704205f19f069da67ab67c5c458f67eccbe7fe",
+        "terms": "open-circuit-v1",
+        "license": "CC0-1.0",
+        "date": "2026-12-14T12:40:07.444Z"
+      }
+    ],
+    "revision": "a9413d03-72f4-44c5-9f34-564108df2676",
+    "author": "Zhishuai Zhang",
+    "scope": [
+      "drawing",
+      "details",
+      "testbenches"
+    ],
+    "content": "cfde61eba886780cf84f4e1272704205f19f069da67ab67c5c458f67eccbe7fe",
+    "terms": "open-circuit-v1",
+    "license": "CC0-1.0",
+    "date": "2026-12-14T12:40:07.444Z",
+    "mode": "open-circuit",
+    "citation": "Citation is appreciated, but not required under CC0.",
+    "exclusions": [
+      "third-party rights",
+      "models",
+      "attachments",
+      "prior grants"
+    ]
+  }
+}

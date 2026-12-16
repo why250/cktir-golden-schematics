@@ -1,0 +1,57 @@
+{
+  "id": "hxakhrwq8b",
+  "name": "Rectifier_CCP",
+  "author": "dkhoatrang",
+  "tags": [
+    "rectifier",
+    "voltage multiplier",
+    "charge transfer switch",
+    "capacitor network",
+    "cmos"
+  ],
+  "componentCount": 16,
+  "verified": true,
+  "netlistable": true,
+  "simVerified": true,
+  "publicationRevision": "20046",
+  "previewRevision": "8315a13c9a8829b6e8c6e383bfa6c2bb37161966ed69e0c0c03438c192d71b8a",
+  "svg": "schematic.svg",
+  "netlist": "source.sp",
+  "rights": {
+    "originalAuthor": "dkhoatrang",
+    "contributions": [
+      {
+        "revision": "e78d7bc2-2ece-4eae-9e86-98cac5628000",
+        "author": "Zhishuai Zhang",
+        "scope": [
+          "drawing",
+          "details",
+          "testbenches"
+        ],
+        "content": "6920eeb8d30a95dd725e2ce867796e38ad3fde04d6d3b49bd7451c6afe4f0b0c",
+        "terms": "open-circuit-v1",
+        "license": "CC0-1.0",
+        "date": "2026-12-14T13:11:32.376Z"
+      }
+    ],
+    "revision": "e78d7bc2-2ece-4eae-9e86-98cac5628000",
+    "author": "Zhishuai Zhang",
+    "scope": [
+      "drawing",
+      "details",
+      "testbenches"
+    ],
+    "content": "6920eeb8d30a95dd725e2ce867796e38ad3fde04d6d3b49bd7451c6afe4f0b0c",
+    "terms": "open-circuit-v1",
+    "license": "CC0-1.0",
+    "date": "2026-12-14T13:11:32.376Z",
+    "mode": "open-circuit",
+    "citation": "Citation is appreciated, but not required under CC0.",
+    "exclusions": [
+      "third-party rights",
+      "models",
+      "attachments",
+      "prior grants"
+    ]
+  }
+}

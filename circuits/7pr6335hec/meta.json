@@ -1,0 +1,71 @@
+{
+  "id": "7pr6335hec",
+  "name": "Feedforward-Compensated Three-Stage Operational Transconductance Amplifier",
+  "author": "Zhishuai Zhang",
+  "tags": [
+    "ota",
+    "operational amplifier",
+    "feedforward",
+    "frequency compensation",
+    "single ended",
+    "cmos"
+  ],
+  "componentCount": 23,
+  "verified": true,
+  "netlistable": true,
+  "simVerified": true,
+  "publicationRevision": "19979",
+  "previewRevision": "8f592c342eeea17becb486c9dcd2e3d7b349c0c2b4d4a951c35fb126c797cf12",
+  "svg": "schematic.svg",
+  "netlist": "source.sp",
+  "rights": {
+    "originalAuthor": "Zhishuai Zhang",
+    "contributions": [
+      {
+        "revision": "48fcd3a3-7876-4aac-8165-244979e31f0c",
+        "author": "Zhishuai Zhang",
+        "scope": [
+          "drawing",
+          "details",
+          "testbenches"
+        ],
+        "content": "66452b5b28f9f40a984fb45cbb1787e8269b682c4a3c27bcdb48a3fc4b638d21",
+        "terms": "open-circuit-v1",
+        "license": "CC0-1.0",
+        "date": "2026-12-14T10:27:13.884Z"
+      },
+      {
+        "revision": "60de3430-a8cc-4eac-b425-661cc458add8",
+        "author": "Zhishuai Zhang",
+        "scope": [
+          "drawing",
+          "details",
+          "testbenches"
+        ],
+        "content": "785cd155f5a7c2d799a261d79f01e2b933b6f8f58acf2b052086125688058c32",
+        "terms": "open-circuit-v1",
+        "license": "CC0-1.0",
+        "date": "2026-12-14T12:39:53.709Z"
+      }
+    ],
+    "revision": "60de3430-a8cc-4eac-b425-661cc458add8",
+    "author": "Zhishuai Zhang",
+    "scope": [
+      "drawing",
+      "details",
+      "testbenches"
+    ],
+    "content": "785cd155f5a7c2d799a261d79f01e2b933b6f8f58acf2b052086125688058c32",
+    "terms": "open-circuit-v1",
+    "license": "CC0-1.0",
+    "date": "2026-12-14T12:39:53.709Z",
+    "mode": "open-circuit",
+    "citation": "Citation is appreciated, but not required under CC0.",
+    "exclusions": [
+      "third-party rights",
+      "models",
+      "attachments",
+      "prior grants"
+    ]
+  }
+}

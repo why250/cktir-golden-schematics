@@ -1,0 +1,64 @@
+{
+  "id": "mtchec4xdp",
+  "name": "Ron Hogervorst Driver",
+  "author": "Zengchun Chen",
+  "tags": [],
+  "componentCount": 14,
+  "verified": true,
+  "netlistable": true,
+  "simVerified": true,
+  "publicationRevision": "20066",
+  "previewRevision": "f5fe3aa9551c79d5c0df7d22fcc3ed106db88bcb8287e560fb09a9bebc62cb4f",
+  "svg": "schematic.svg",
+  "netlist": "source.sp",
+  "rights": {
+    "originalAuthor": "Zengchun Chen",
+    "contributions": [
+      {
+        "revision": "5ed1429f-c49d-4ee1-8f88-8e0c7fa6fc4c",
+        "author": "Zhishuai Zhang",
+        "scope": [
+          "drawing",
+          "details",
+          "testbenches"
+        ],
+        "content": "35e159c17af16a4f0b9de74180fa1d1d3f950755caf75d72b1f914f836450cbb",
+        "terms": "open-circuit-v1",
+        "license": "CC0-1.0",
+        "date": "2026-12-14T13:34:02.347Z"
+      },
+      {
+        "revision": "31420aaa-81e0-4e8e-bb09-8f22c3bfe1f2",
+        "author": "Zhishuai Zhang",
+        "scope": [
+          "drawing",
+          "details",
+          "testbenches"
+        ],
+        "content": "2c748104517b5e67603768150ee765c6b4a6c92231aa331f587071039656cbe5",
+        "terms": "open-circuit-v1",
+        "license": "CC0-1.0",
+        "date": "2026-12-14T13:36:24.176Z"
+      }
+    ],
+    "revision": "31420aaa-81e0-4e8e-bb09-8f22c3bfe1f2",
+    "author": "Zhishuai Zhang",
+    "scope": [
+      "drawing",
+      "details",
+      "testbenches"
+    ],
+    "content": "2c748104517b5e67603768150ee765c6b4a6c92231aa331f587071039656cbe5",
+    "terms": "open-circuit-v1",
+    "license": "CC0-1.0",
+    "date": "2026-12-14T13:36:24.176Z",
+    "mode": "open-circuit",
+    "citation": "Citation is appreciated, but not required under CC0.",
+    "exclusions": [
+      "third-party rights",
+      "models",
+      "attachments",
+      "prior grants"
+    ]
+  }
+}

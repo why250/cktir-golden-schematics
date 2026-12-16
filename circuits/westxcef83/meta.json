@@ -1,0 +1,51 @@
+{
+  "id": "westxcef83",
+  "name": "cross-coupled LC oscillator",
+  "author": "Elara",
+  "tags": [],
+  "componentCount": 9,
+  "verified": true,
+  "netlistable": true,
+  "simVerified": true,
+  "publicationRevision": "20020",
+  "previewRevision": "eaf7d9dc369d340530c6c75f04166cbef2ea63e1d5679782a95295d5e3af5534",
+  "svg": "schematic.svg",
+  "netlist": "source.sp",
+  "rights": {
+    "originalAuthor": "Elara",
+    "contributions": [
+      {
+        "revision": "5af08ab2-0496-4dea-b09f-e602b166ca4b",
+        "author": "Zhishuai Zhang",
+        "scope": [
+          "drawing",
+          "details",
+          "testbenches"
+        ],
+        "content": "1351f4dc2cd09e7ccb7b519c6f6182aad8acdf72ecfffa4ac08728596fee3800",
+        "terms": "open-circuit-v1",
+        "license": "CC0-1.0",
+        "date": "2026-12-14T12:40:47.564Z"
+      }
+    ],
+    "revision": "5af08ab2-0496-4dea-b09f-e602b166ca4b",
+    "author": "Zhishuai Zhang",
+    "scope": [
+      "drawing",
+      "details",
+      "testbenches"
+    ],
+    "content": "1351f4dc2cd09e7ccb7b519c6f6182aad8acdf72ecfffa4ac08728596fee3800",
+    "terms": "open-circuit-v1",
+    "license": "CC0-1.0",
+    "date": "2026-12-14T12:40:47.564Z",
+    "mode": "open-circuit",
+    "citation": "Citation is appreciated, but not required under CC0.",
+    "exclusions": [
+      "third-party rights",
+      "models",
+      "attachments",
+      "prior grants"
+    ]
+  }
+}

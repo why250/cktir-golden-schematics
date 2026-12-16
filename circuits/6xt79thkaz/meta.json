@@ -1,0 +1,53 @@
+{
+  "id": "6xt79thkaz",
+  "name": "Type-III compensator",
+  "author": "zhuang",
+  "tags": [
+    "power management"
+  ],
+  "componentCount": 9,
+  "verified": true,
+  "netlistable": true,
+  "simVerified": true,
+  "publicationRevision": "20005",
+  "previewRevision": "320ba4f63d31232ee9dd884db30fd8b062dcf496a18d153c3f5b24e046940dc0",
+  "svg": "schematic.svg",
+  "netlist": "source.sp",
+  "rights": {
+    "originalAuthor": "zhuang",
+    "contributions": [
+      {
+        "revision": "9b3d6488-02d7-4215-9b55-9d334199da84",
+        "author": "Zhishuai Zhang",
+        "scope": [
+          "drawing",
+          "details",
+          "testbenches"
+        ],
+        "content": "eedf1d212d161560ef2f3338331f7782009caeefbbba12752289d3b5c5ba245c",
+        "terms": "open-circuit-v1",
+        "license": "CC0-1.0",
+        "date": "2026-12-14T12:40:29.396Z"
+      }
+    ],
+    "revision": "9b3d6488-02d7-4215-9b55-9d334199da84",
+    "author": "Zhishuai Zhang",
+    "scope": [
+      "drawing",
+      "details",
+      "testbenches"
+    ],
+    "content": "eedf1d212d161560ef2f3338331f7782009caeefbbba12752289d3b5c5ba245c",
+    "terms": "open-circuit-v1",
+    "license": "CC0-1.0",
+    "date": "2026-12-14T12:40:29.396Z",
+    "mode": "open-circuit",
+    "citation": "Citation is appreciated, but not required under CC0.",
+    "exclusions": [
+      "third-party rights",
+      "models",
+      "attachments",
+      "prior grants"
+    ]
+  }
+}

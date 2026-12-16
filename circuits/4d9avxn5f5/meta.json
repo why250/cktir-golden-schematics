@@ -1,0 +1,53 @@
+{
+  "id": "4d9avxn5f5",
+  "name": "Self-biased Inverter using pseudo resistor",
+  "author": "KIBA",
+  "tags": [
+    "transimpedance amplifier"
+  ],
+  "componentCount": 6,
+  "verified": true,
+  "netlistable": true,
+  "simVerified": true,
+  "publicationRevision": "20010",
+  "previewRevision": "8a8ca4411c0686f2112f49cbb0de9bd6efe29c4007a3c846b64fd305e0ddb975",
+  "svg": "schematic.svg",
+  "netlist": "source.sp",
+  "rights": {
+    "originalAuthor": "KIBA",
+    "contributions": [
+      {
+        "revision": "fb7d1b89-1018-429b-84fc-9aa1432bedaf",
+        "author": "Zhishuai Zhang",
+        "scope": [
+          "drawing",
+          "details",
+          "testbenches"
+        ],
+        "content": "1a1aa9406bcaae707d62fe5946a5b4f79f0519e9abf78f0fed86a068d22b85e2",
+        "terms": "open-circuit-v1",
+        "license": "CC0-1.0",
+        "date": "2026-12-14T12:40:35.377Z"
+      }
+    ],
+    "revision": "fb7d1b89-1018-429b-84fc-9aa1432bedaf",
+    "author": "Zhishuai Zhang",
+    "scope": [
+      "drawing",
+      "details",
+      "testbenches"
+    ],
+    "content": "1a1aa9406bcaae707d62fe5946a5b4f79f0519e9abf78f0fed86a068d22b85e2",
+    "terms": "open-circuit-v1",
+    "license": "CC0-1.0",
+    "date": "2026-12-14T12:40:35.377Z",
+    "mode": "open-circuit",
+    "citation": "Citation is appreciated, but not required under CC0.",
+    "exclusions": [
+      "third-party rights",
+      "models",
+      "attachments",
+      "prior grants"
+    ]
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "id": "as4bctx4hh",
+  "name": "bootstrap",
+  "author": "Magic Li",
+  "tags": [
+    "bootstrap",
+    "switch",
+    "charge transfer switch",
+    "dynamic"
+  ],
+  "componentCount": 11,
+  "verified": true,
+  "netlistable": true,
+  "simVerified": true,
+  "publicationRevision": "20180",
+  "previewRevision": "dc0d19f5528448fd09a2c10449e49cac3bcd8542af8c17ab47a1847274581c05",
+  "svg": "schematic.svg",
+  "netlist": "source.sp",
+  "rights": {
+    "originalAuthor": "Magic Li",
+    "contributions": [
+      {
+        "revision": "bf50baf9-122a-4567-ab42-ce5ee2d0f879",
+        "author": "Zhishuai Zhang",
+        "scope": [
+          "drawing",
+          "details",
+          "testbenches"
+        ],
+        "content": "0daa4788d7c632a0092a736080351454c309efe4d2a0844a37226244c146cb4a",
+        "terms": "open-circuit-v1",
+        "license": "CC0-1.0",
+        "date": "2026-12-14T18:14:08.801Z"
+      },
+      {
+        "revision": "6ba68dc2-c4a6-48e5-8015-c9b2fbe3cfec",
+        "author": "Zhishuai Zhang",
+        "scope": [
+          "drawing",
+          "details",
+          "testbenches"
+        ],
+        "content": "88884a1df6f10e95e67ba5c11a8ecdef071ec5c606ece8dbed9181722ed9729e",
+        "terms": "open-circuit-v1",
+        "license": "CC0-1.0",
+        "date": "2026-12-14T20:40:02.364Z"
+      }
+    ],
+    "revision": "6ba68dc2-c4a6-48e5-8015-c9b2fbe3cfec",
+    "author": "Zhishuai Zhang",
+    "scope": [
+      "drawing",
+      "details",
+      "testbenches"
+    ],
+    "content": "88884a1df6f10e95e67ba5c11a8ecdef071ec5c606ece8dbed9181722ed9729e",
+    "terms": "open-circuit-v1",
+    "license": "CC0-1.0",
+    "date": "2026-12-14T20:40:02.364Z",
+    "mode": "open-circuit",
+    "citation": "Citation is appreciated, but not required under CC0.",
+    "exclusions": [
+      "third-party rights",
+      "models",
+      "attachments",
+      "prior grants"
+    ]
+  }
+}

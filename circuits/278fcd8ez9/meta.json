@@ -1,0 +1,60 @@
+{
+  "id": "278fcd8ez9",
+  "name": "Charge-sensitive preamplifier with folded-cascode core",
+  "author": "Zhishuai Zhang",
+  "tags": [
+    "charge-sensitive amplifier",
+    "csa",
+    "preamplifier",
+    "radiation detector",
+    "detector front-end",
+    "folded cascode",
+    "low noise",
+    "replica bias"
+  ],
+  "componentCount": 13,
+  "verified": true,
+  "netlistable": true,
+  "simVerified": true,
+  "publicationRevision": "20248",
+  "previewRevision": "a4af3d9843e41e533e1b1136077a350990d3a7db42b0b228a5ec9d6f4e984ef6",
+  "svg": "schematic.svg",
+  "netlist": "source.sp",
+  "rights": {
+    "originalAuthor": "Zhishuai Zhang",
+    "contributions": [
+      {
+        "revision": "0d5dd4b7-d109-487a-85ec-8937ea80032c",
+        "author": "Zhishuai Zhang",
+        "scope": [
+          "drawing",
+          "details",
+          "testbenches"
+        ],
+        "content": "b31e6536c56dea44a943fefdf2ccb1f37570ef7c83d03171a93decdcd447c14e",
+        "terms": "open-circuit-v1",
+        "license": "CC0-1.0",
+        "date": "2026-12-14T22:35:30.734Z"
+      }
+    ],
+    "revision": "0d5dd4b7-d109-487a-85ec-8937ea80032c",
+    "author": "Zhishuai Zhang",
+    "scope": [
+      "drawing",
+      "details",
+      "testbenches"
+    ],
+    "content": "b31e6536c56dea44a943fefdf2ccb1f37570ef7c83d03171a93decdcd447c14e",
+    "terms": "open-circuit-v1",
+    "license": "CC0-1.0",
+    "date": "2026-12-14T22:35:30.734Z",
+    "mode": "open-circuit",
+    "citation": "Citation is appreciated, but not required under CC0.",
+    "exclusions": [
+      "third-party rights",
+      "models",
+      "attachments",
+      "prior grants"
+    ]
+  }
+}

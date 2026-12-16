@@ -1,0 +1,71 @@
+{
+  "id": "4x2vh9tsey",
+  "name": "Level-Shifted Regulated-Cascode Photodiode Transimpedance Amplifier",
+  "author": "Zhishuai Zhang",
+  "tags": [
+    "transimpedance amplifier",
+    "tia",
+    "regulated cascode",
+    "gain boosting",
+    "photodiode",
+    "cmos"
+  ],
+  "componentCount": 24,
+  "verified": true,
+  "netlistable": true,
+  "simVerified": true,
+  "publicationRevision": "20004",
+  "previewRevision": "ac3a7db757fe1ab5bac4fade981244457b8e527ce4a17f22ced0a4805c3dfc1e",
+  "svg": "schematic.svg",
+  "netlist": "source.sp",
+  "rights": {
+    "originalAuthor": "Zhishuai Zhang",
+    "contributions": [
+      {
+        "revision": "eabedd70-40af-4bbb-b6f1-843b6a57427a",
+        "author": "Zhishuai Zhang",
+        "scope": [
+          "drawing",
+          "details",
+          "testbenches"
+        ],
+        "content": "cd331eb2e09613ad316a940e226b7c6ebeaaf980fb480bb70342fd6bd92de775",
+        "terms": "open-circuit-v1",
+        "license": "CC0-1.0",
+        "date": "2026-12-14T10:27:14.813Z"
+      },
+      {
+        "revision": "d7416651-52f2-45d5-8216-c8b81f6690a8",
+        "author": "Zhishuai Zhang",
+        "scope": [
+          "drawing",
+          "details",
+          "testbenches"
+        ],
+        "content": "3b620d8da01e8f81db492a65ad1c38b487ca6c10ffafbc798406c74c52a98706",
+        "terms": "open-circuit-v1",
+        "license": "CC0-1.0",
+        "date": "2026-12-14T12:40:29.152Z"
+      }
+    ],
+    "revision": "d7416651-52f2-45d5-8216-c8b81f6690a8",
+    "author": "Zhishuai Zhang",
+    "scope": [
+      "drawing",
+      "details",
+      "testbenches"
+    ],
+    "content": "3b620d8da01e8f81db492a65ad1c38b487ca6c10ffafbc798406c74c52a98706",
+    "terms": "open-circuit-v1",
+    "license": "CC0-1.0",
+    "date": "2026-12-14T12:40:29.152Z",
+    "mode": "open-circuit",
+    "citation": "Citation is appreciated, but not required under CC0.",
+    "exclusions": [
+      "third-party rights",
+      "models",
+      "attachments",
+      "prior grants"
+    ]
+  }
+}

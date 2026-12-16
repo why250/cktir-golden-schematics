@@ -1,0 +1,51 @@
+{
+  "id": "fwh8wc37aj",
+  "name": "Three-Stage Pseudo-Differential Operational Transconductance Amplifier",
+  "author": "Magic Li",
+  "tags": [],
+  "componentCount": 48,
+  "verified": true,
+  "netlistable": true,
+  "simVerified": true,
+  "publicationRevision": "20048",
+  "previewRevision": "35c6ca8303cc390ef689452e6b13794486b28c75785558e6fd66b37d8132f090",
+  "svg": "schematic.svg",
+  "netlist": "source.sp",
+  "rights": {
+    "originalAuthor": "Magic Li",
+    "contributions": [
+      {
+        "revision": "a1bfba79-1d6f-43bd-b32a-76471031e918",
+        "author": "Zhishuai Zhang",
+        "scope": [
+          "drawing",
+          "details",
+          "testbenches"
+        ],
+        "content": "f322237ab4a8f91e7b52126703a9f126fd975b3e0079e0bfe19fc601371e7fb5",
+        "terms": "open-circuit-v1",
+        "license": "CC0-1.0",
+        "date": "2026-12-14T13:11:33.474Z"
+      }
+    ],
+    "revision": "a1bfba79-1d6f-43bd-b32a-76471031e918",
+    "author": "Zhishuai Zhang",
+    "scope": [
+      "drawing",
+      "details",
+      "testbenches"
+    ],
+    "content": "f322237ab4a8f91e7b52126703a9f126fd975b3e0079e0bfe19fc601371e7fb5",
+    "terms": "open-circuit-v1",
+    "license": "CC0-1.0",
+    "date": "2026-12-14T13:11:33.474Z",
+    "mode": "open-circuit",
+    "citation": "Citation is appreciated, but not required under CC0.",
+    "exclusions": [
+      "third-party rights",
+      "models",
+      "attachments",
+      "prior grants"
+    ]
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "9xztkm4qw2",
+  "name": "operational amplifier with switched capacitor based CMFB",
+  "author": "Magic Li",
+  "tags": [],
+  "componentCount": 49,
+  "verified": true,
+  "netlistable": true,
+  "simVerified": true,
+  "publicationRevision": "20112",
+  "previewRevision": "8121e6c17d7c4f23d51d06ad03ab3af5fe5ca6e267ada6dbf179684a6d2893bc",
+  "svg": "schematic.svg",
+  "netlist": "source.sp",
+  "rights": {
+    "originalAuthor": "Magic Li",
+    "contributions": [
+      {
+        "revision": "2d503c33-6451-41b0-a488-f5abfecd0820",
+        "author": "Zhishuai Zhang",
+        "scope": [
+          "drawing",
+          "details",
+          "testbenches"
+        ],
+        "content": "db7b89739f7d0b96353ef5ac766e312809a65296e380c310a1cf314f98cd006a",
+        "terms": "open-circuit-v1",
+        "license": "CC0-1.0",
+        "date": "2026-12-14T17:07:36.812Z"
+      }
+    ],
+    "revision": "2d503c33-6451-41b0-a488-f5abfecd0820",
+    "author": "Zhishuai Zhang",
+    "scope": [
+      "drawing",
+      "details",
+      "testbenches"
+    ],
+    "content": "db7b89739f7d0b96353ef5ac766e312809a65296e380c310a1cf314f98cd006a",
+    "terms": "open-circuit-v1",
+    "license": "CC0-1.0",
+    "date": "2026-12-14T17:07:36.812Z",
+    "mode": "open-circuit",
+    "citation": "Citation is appreciated, but not required under CC0.",
+    "exclusions": [
+      "third-party rights",
+      "models",
+      "attachments",
+      "prior grants"
+    ]
+  }
+}

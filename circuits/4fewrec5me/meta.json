@@ -1,0 +1,58 @@
+{
+  "id": "4fewrec5me",
+  "name": "Five-Stage Shunt-Peaked SiGe HBT Limiting Amplifier with Offset Cancellation",
+  "author": "Zhishuai Zhang",
+  "tags": [
+    "amplifier",
+    "fully differential",
+    "b icmos",
+    "bjt",
+    "cml",
+    "feedback"
+  ],
+  "componentCount": 47,
+  "verified": true,
+  "netlistable": true,
+  "simVerified": true,
+  "publicationRevision": "20147",
+  "previewRevision": "b4de7a9da4ea5571edfc14da997bd0cc61ceef2da0ae73bdfeae0bf6b3e65ba3",
+  "svg": "schematic.svg",
+  "netlist": "source.sp",
+  "rights": {
+    "originalAuthor": "Zhishuai Zhang",
+    "contributions": [
+      {
+        "revision": "20ebc748-6ab4-4995-bb50-7e271eec6d56",
+        "author": "Zhishuai Zhang",
+        "scope": [
+          "drawing",
+          "details",
+          "testbenches"
+        ],
+        "content": "6bf6aaf0e6ecda68319570693381be644f6652ddcb587c18fc39a6052fa8bc0f",
+        "terms": "open-circuit-v1",
+        "license": "CC0-1.0",
+        "date": "2026-12-14T18:14:09.257Z"
+      }
+    ],
+    "revision": "20ebc748-6ab4-4995-bb50-7e271eec6d56",
+    "author": "Zhishuai Zhang",
+    "scope": [
+      "drawing",
+      "details",
+      "testbenches"
+    ],
+    "content": "6bf6aaf0e6ecda68319570693381be644f6652ddcb587c18fc39a6052fa8bc0f",
+    "terms": "open-circuit-v1",
+    "license": "CC0-1.0",
+    "date": "2026-12-14T18:14:09.257Z",
+    "mode": "open-circuit",
+    "citation": "Citation is appreciated, but not required under CC0.",
+    "exclusions": [
+      "third-party rights",
+      "models",
+      "attachments",
+      "prior grants"
+    ]
+  }
+}

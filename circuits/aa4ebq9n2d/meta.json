@@ -1,0 +1,66 @@
+{
+  "id": "aa4ebq9n2d",
+  "name": "Complementary FVF-based Gm cell",
+  "author": "Zhishuai Zhang",
+  "tags": [
+    "gm"
+  ],
+  "componentCount": 20,
+  "verified": true,
+  "netlistable": true,
+  "simVerified": true,
+  "publicationRevision": "20015",
+  "previewRevision": "d2fa2b889d9b9be8404d23da6a4145b16757ee2f59d8271f2ab7937ef3fe0f61",
+  "svg": "schematic.svg",
+  "netlist": "source.sp",
+  "rights": {
+    "originalAuthor": "Zhishuai Zhang",
+    "contributions": [
+      {
+        "revision": "fa07f950-2e2b-4760-b318-958650c4038a",
+        "author": "Zhishuai Zhang",
+        "scope": [
+          "drawing",
+          "details",
+          "testbenches"
+        ],
+        "content": "aafc8bf5f62d1352906cca6808d27fa66a7e7bc8b77ba7f0467232370841b736",
+        "terms": "open-circuit-v1",
+        "license": "CC0-1.0",
+        "date": "2026-12-14T10:43:42.225Z"
+      },
+      {
+        "revision": "00c3753d-e737-4a80-982b-654dde8dc154",
+        "author": "Zhishuai Zhang",
+        "scope": [
+          "drawing",
+          "details",
+          "testbenches"
+        ],
+        "content": "7307162637c62aa5b04ac8e5005091ab7e0fc316b4e93f31e33aa26310646503",
+        "terms": "open-circuit-v1",
+        "license": "CC0-1.0",
+        "date": "2026-12-14T12:40:41.577Z"
+      }
+    ],
+    "revision": "00c3753d-e737-4a80-982b-654dde8dc154",
+    "author": "Zhishuai Zhang",
+    "scope": [
+      "drawing",
+      "details",
+      "testbenches"
+    ],
+    "content": "7307162637c62aa5b04ac8e5005091ab7e0fc316b4e93f31e33aa26310646503",
+    "terms": "open-circuit-v1",
+    "license": "CC0-1.0",
+    "date": "2026-12-14T12:40:41.577Z",
+    "mode": "open-circuit",
+    "citation": "Citation is appreciated, but not required under CC0.",
+    "exclusions": [
+      "third-party rights",
+      "models",
+      "attachments",
+      "prior grants"
+    ]
+  }
+}

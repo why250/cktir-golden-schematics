@@ -1,0 +1,60 @@
+{
+  "id": "2xjve9w53b",
+  "name": "Fully differential three-stage nested Miller op amp",
+  "author": "Zhishuai Zhang",
+  "tags": [
+    "op-amp",
+    "three-stage",
+    "nested-miller",
+    "miller-compensation",
+    "fully-differential",
+    "cmfb",
+    "cmos",
+    "amplifier"
+  ],
+  "componentCount": 34,
+  "verified": true,
+  "netlistable": true,
+  "simVerified": true,
+  "publicationRevision": "19975",
+  "previewRevision": "3b7f2124a3e4066af00a33962229e79cf34944f902a01e3411b12c63b1fac146",
+  "svg": "schematic.svg",
+  "netlist": "source.sp",
+  "rights": {
+    "originalAuthor": "Zhishuai Zhang",
+    "contributions": [
+      {
+        "revision": "ee6d47eb-6235-41b1-a8d4-1567cd0f9a81",
+        "author": "Zhishuai Zhang",
+        "scope": [
+          "drawing",
+          "details",
+          "testbenches"
+        ],
+        "content": "354681c50315ef26d945292d54412c8c1a6d440aae2b5456397d225254c46d86",
+        "terms": "open-circuit-v1",
+        "license": "CC0-1.0",
+        "date": "2026-12-14T12:39:48.100Z"
+      }
+    ],
+    "revision": "ee6d47eb-6235-41b1-a8d4-1567cd0f9a81",
+    "author": "Zhishuai Zhang",
+    "scope": [
+      "drawing",
+      "details",
+      "testbenches"
+    ],
+    "content": "354681c50315ef26d945292d54412c8c1a6d440aae2b5456397d225254c46d86",
+    "terms": "open-circuit-v1",
+    "license": "CC0-1.0",
+    "date": "2026-12-14T12:39:48.100Z",
+    "mode": "open-circuit",
+    "citation": "Citation is appreciated, but not required under CC0.",
+    "exclusions": [
+      "third-party rights",
+      "models",
+      "attachments",
+      "prior grants"
+    ]
+  }
+}

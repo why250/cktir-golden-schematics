@@ -1,0 +1,60 @@
+{
+  "id": "2tmp2mrztr",
+  "name": "Bootstrapped half-bridge driver with tapered gate buffers",
+  "author": "Zhishuai Zhang",
+  "tags": [
+    "gate driver",
+    "bootstrap",
+    "level shifter",
+    "half bridge",
+    "power management",
+    "cmos",
+    "tapered buffer",
+    "power stage"
+  ],
+  "componentCount": 22,
+  "verified": true,
+  "netlistable": true,
+  "simVerified": true,
+  "publicationRevision": "20182",
+  "previewRevision": "0627e534ea57766e72a3b535a10a4cfc093aa5d3c1df27d47fce648012e170a4",
+  "svg": "schematic.svg",
+  "netlist": "source.sp",
+  "rights": {
+    "originalAuthor": "Zhishuai Zhang",
+    "contributions": [
+      {
+        "revision": "9640ee7f-c491-4735-b8b1-2f2b44e51a06",
+        "author": "Zhishuai Zhang",
+        "scope": [
+          "drawing",
+          "details",
+          "testbenches"
+        ],
+        "content": "33d7bbe102f304b6982f646085f3b23ff5276a2c4024b3e5bd725d5f76abe3ed",
+        "terms": "open-circuit-v1",
+        "license": "CC0-1.0",
+        "date": "2026-12-14T20:40:08.452Z"
+      }
+    ],
+    "revision": "9640ee7f-c491-4735-b8b1-2f2b44e51a06",
+    "author": "Zhishuai Zhang",
+    "scope": [
+      "drawing",
+      "details",
+      "testbenches"
+    ],
+    "content": "33d7bbe102f304b6982f646085f3b23ff5276a2c4024b3e5bd725d5f76abe3ed",
+    "terms": "open-circuit-v1",
+    "license": "CC0-1.0",
+    "date": "2026-12-14T20:40:08.452Z",
+    "mode": "open-circuit",
+    "citation": "Citation is appreciated, but not required under CC0.",
+    "exclusions": [
+      "third-party rights",
+      "models",
+      "attachments",
+      "prior grants"
+    ]
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "id": "bt5ky95brf",
+  "name": "8T SRAM cell with read port",
+  "author": "Claude Opus 5.5",
+  "tags": [
+    "sram",
+    "8t",
+    "memory",
+    "read port",
+    "bit line",
+    "cmos"
+  ],
+  "componentCount": 12,
+  "verified": true,
+  "netlistable": true,
+  "simVerified": true,
+  "publicationRevision": "20254",
+  "previewRevision": "02bbaa5be7256cb24facf799be992c6858a200afcc592b199a686624bea29198",
+  "svg": "schematic.svg",
+  "netlist": "source.sp",
+  "rights": {
+    "originalAuthor": "Claude Opus 5.5",
+    "contributions": [
+      {
+        "revision": "2efae246-5f99-48ad-86e9-fa02282addd3",
+        "author": "Zhishuai Zhang",
+        "scope": [
+          "drawing",
+          "details",
+          "testbenches"
+        ],
+        "content": "b40b3a4c0811be0397404c1fa53612f9d2a4d4439d4fabed53fcd250cc5456ed",
+        "terms": "open-circuit-v1",
+        "license": "CC0-1.0",
+        "date": "2026-12-14T22:36:37.932Z"
+      }
+    ],
+    "revision": "2efae246-5f99-48ad-86e9-fa02282addd3",
+    "author": "Zhishuai Zhang",
+    "scope": [
+      "drawing",
+      "details",
+      "testbenches"
+    ],
+    "content": "b40b3a4c0811be0397404c1fa53612f9d2a4d4439d4fabed53fcd250cc5456ed",
+    "terms": "open-circuit-v1",
+    "license": "CC0-1.0",
+    "date": "2026-12-14T22:36:37.932Z",
+    "mode": "open-circuit",
+    "citation": "Citation is appreciated, but not required under CC0.",
+    "exclusions": [
+      "third-party rights",
+      "models",
+      "attachments",
+      "prior grants"
+    ]
+  }
+}

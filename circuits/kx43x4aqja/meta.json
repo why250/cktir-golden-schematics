@@ -1,0 +1,58 @@
+{
+  "id": "kx43x4aqja",
+  "name": "Interpolating delay stage",
+  "author": "Rgeph",
+  "tags": [
+    "delay cell",
+    "clock buffer",
+    "differential pair",
+    "current source",
+    "cmos",
+    "feedback"
+  ],
+  "componentCount": 14,
+  "verified": true,
+  "netlistable": true,
+  "simVerified": true,
+  "publicationRevision": "19783",
+  "previewRevision": "f7f355630aeb20b3618dfcf1dfaa17d0ef651ac7f6636de6a47588e1b9cbbac0",
+  "svg": "schematic.svg",
+  "netlist": "source.sp",
+  "rights": {
+    "originalAuthor": "Rgeph",
+    "contributions": [
+      {
+        "revision": "4ec9d341-8f8a-43b4-a2b9-67964adad37f",
+        "author": "Zhishuai Zhang",
+        "scope": [
+          "drawing",
+          "details",
+          "testbenches"
+        ],
+        "content": "cb9b4feaf3f06d2c7a4bfc6a26b7124a3a6aa3ed11d259e975afe16ea69e607a",
+        "terms": "open-circuit-v1",
+        "license": "CC0-1.0",
+        "date": "2026-12-14T10:43:42.492Z"
+      }
+    ],
+    "revision": "4ec9d341-8f8a-43b4-a2b9-67964adad37f",
+    "author": "Zhishuai Zhang",
+    "scope": [
+      "drawing",
+      "details",
+      "testbenches"
+    ],
+    "content": "cb9b4feaf3f06d2c7a4bfc6a26b7124a3a6aa3ed11d259e975afe16ea69e607a",
+    "terms": "open-circuit-v1",
+    "license": "CC0-1.0",
+    "date": "2026-12-14T10:43:42.492Z",
+    "mode": "open-circuit",
+    "citation": "Citation is appreciated, but not required under CC0.",
+    "exclusions": [
+      "third-party rights",
+      "models",
+      "attachments",
+      "prior grants"
+    ]
+  }
+}

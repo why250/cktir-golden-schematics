@@ -1,0 +1,51 @@
+{
+  "id": "2t2hsbbt9e",
+  "name": "Fully differential single-stage amplifier with gain boosting and common-mode feedback control",
+  "author": "Magic Li",
+  "tags": [],
+  "componentCount": 46,
+  "verified": true,
+  "netlistable": true,
+  "simVerified": true,
+  "publicationRevision": "20109",
+  "previewRevision": "383d983c730c11c387e54b781f3596633e001260213942a3ab9de9f6a82b8307",
+  "svg": "schematic.svg",
+  "netlist": "source.sp",
+  "rights": {
+    "originalAuthor": "Magic Li",
+    "contributions": [
+      {
+        "revision": "fdcfb3e1-4a3b-4363-8d36-f524e47fc427",
+        "author": "Zhishuai Zhang",
+        "scope": [
+          "drawing",
+          "details",
+          "testbenches"
+        ],
+        "content": "6f967c14c4bd9800a20807a3435f46975c7783b29e195aef59d58807bde9c0a3",
+        "terms": "open-circuit-v1",
+        "license": "CC0-1.0",
+        "date": "2026-12-14T17:07:35.466Z"
+      }
+    ],
+    "revision": "fdcfb3e1-4a3b-4363-8d36-f524e47fc427",
+    "author": "Zhishuai Zhang",
+    "scope": [
+      "drawing",
+      "details",
+      "testbenches"
+    ],
+    "content": "6f967c14c4bd9800a20807a3435f46975c7783b29e195aef59d58807bde9c0a3",
+    "terms": "open-circuit-v1",
+    "license": "CC0-1.0",
+    "date": "2026-12-14T17:07:35.466Z",
+    "mode": "open-circuit",
+    "citation": "Citation is appreciated, but not required under CC0.",
+    "exclusions": [
+      "third-party rights",
+      "models",
+      "attachments",
+      "prior grants"
+    ]
+  }
+}

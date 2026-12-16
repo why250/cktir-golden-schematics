@@ -1,0 +1,76 @@
+{
+  "id": "kphd35kje3",
+  "name": "Simple CMFB loops around each stage.",
+  "author": "Rgeph",
+  "tags": [],
+  "componentCount": 13,
+  "verified": true,
+  "netlistable": true,
+  "simVerified": true,
+  "publicationRevision": "20191",
+  "previewRevision": "5f23786f85c4c08114ac7c01961fbeb384186cc031fae936f19197c3c1858646",
+  "svg": "schematic.svg",
+  "netlist": "source.sp",
+  "rights": {
+    "originalAuthor": "Rgeph",
+    "contributions": [
+      {
+        "revision": "b4bf963c-1bfe-4e1b-a551-ce21df9d0974",
+        "author": "Zhishuai Zhang",
+        "scope": [
+          "drawing",
+          "details"
+        ],
+        "content": "9e63bc10df4ba61363fd74c34f1736de50b044adb070c973cea16be7e142c24e",
+        "terms": "open-circuit-v1",
+        "license": "CC0-1.0",
+        "date": "2026-12-14T09:53:29.541Z"
+      },
+      {
+        "revision": "fe0cc45b-cf10-46fe-9cd1-9eb3309e12ff",
+        "author": "Zhishuai Zhang",
+        "scope": [
+          "drawing",
+          "details",
+          "testbenches"
+        ],
+        "content": "2d7a86fc56f58626d6e8243028982589e4a9e49e019e4f1723ebffba037df286",
+        "terms": "open-circuit-v1",
+        "license": "CC0-1.0",
+        "date": "2026-12-14T09:56:45.993Z"
+      },
+      {
+        "revision": "9e033de9-ec7f-4148-93ae-e4527f1d589a",
+        "author": "Zhishuai Zhang",
+        "scope": [
+          "drawing",
+          "details",
+          "testbenches"
+        ],
+        "content": "1797bb9f9a7cf99b8ceec9ebfba6190ed94f17343a5d3e0a676ffd3be81d0c6f",
+        "terms": "open-circuit-v1",
+        "license": "CC0-1.0",
+        "date": "2026-12-14T22:31:43.733Z"
+      }
+    ],
+    "revision": "9e033de9-ec7f-4148-93ae-e4527f1d589a",
+    "author": "Zhishuai Zhang",
+    "scope": [
+      "drawing",
+      "details",
+      "testbenches"
+    ],
+    "content": "1797bb9f9a7cf99b8ceec9ebfba6190ed94f17343a5d3e0a676ffd3be81d0c6f",
+    "terms": "open-circuit-v1",
+    "license": "CC0-1.0",
+    "date": "2026-12-14T22:31:43.733Z",
+    "mode": "open-circuit",
+    "citation": "Citation is appreciated, but not required under CC0.",
+    "exclusions": [
+      "third-party rights",
+      "models",
+      "attachments",
+      "prior grants"
+    ]
+  }
+}

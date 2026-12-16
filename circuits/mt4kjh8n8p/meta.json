@@ -1,0 +1,57 @@
+{
+  "id": "mt4kjh8n8p",
+  "name": "Two-Phase Switched-Capacitor High-Pass Filter with CMOS Transmission Gates",
+  "author": "Zhishuai Zhang",
+  "tags": [
+    "switched capacitor",
+    "high pass",
+    "filter",
+    "transmission gate",
+    "cmos"
+  ],
+  "componentCount": 10,
+  "verified": true,
+  "netlistable": true,
+  "simVerified": true,
+  "publicationRevision": "19771",
+  "previewRevision": "401c736216fdf83b2a8697aa3ec80ced214ed9b693495cbf06558a01ae9f2dff",
+  "svg": "schematic.svg",
+  "netlist": "source.sp",
+  "rights": {
+    "originalAuthor": "Zhishuai Zhang",
+    "contributions": [
+      {
+        "revision": "0f98db5e-46e7-47dc-8e23-f8c3b856d076",
+        "author": "Zhishuai Zhang",
+        "scope": [
+          "drawing",
+          "details",
+          "testbenches"
+        ],
+        "content": "efd3f276d3a3942d967e6dc5c1d92332912df18b31bf107b8485a8d6e5531b25",
+        "terms": "open-circuit-v1",
+        "license": "CC0-1.0",
+        "date": "2026-12-14T10:43:38.354Z"
+      }
+    ],
+    "revision": "0f98db5e-46e7-47dc-8e23-f8c3b856d076",
+    "author": "Zhishuai Zhang",
+    "scope": [
+      "drawing",
+      "details",
+      "testbenches"
+    ],
+    "content": "efd3f276d3a3942d967e6dc5c1d92332912df18b31bf107b8485a8d6e5531b25",
+    "terms": "open-circuit-v1",
+    "license": "CC0-1.0",
+    "date": "2026-12-14T10:43:38.354Z",
+    "mode": "open-circuit",
+    "citation": "Citation is appreciated, but not required under CC0.",
+    "exclusions": [
+      "third-party rights",
+      "models",
+      "attachments",
+      "prior grants"
+    ]
+  }
+}

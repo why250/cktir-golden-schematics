@@ -1,0 +1,57 @@
+{
+  "id": "99ff9f3gd8",
+  "name": "Triple-Mirror gm-Control Miller-Compensated Amplifier",
+  "author": "boboIC",
+  "tags": [
+    "analog",
+    "operational amplifier",
+    "rail-to-rail",
+    "miller compensation",
+    "sky130"
+  ],
+  "componentCount": 43,
+  "verified": true,
+  "netlistable": true,
+  "simVerified": true,
+  "publicationRevision": "19987",
+  "previewRevision": "e5f586f4fa771572ccf83a75603d389d32590000c55040ef16b94f9a8db5719b",
+  "svg": "schematic.svg",
+  "netlist": "source.sp",
+  "rights": {
+    "originalAuthor": "boboIC",
+    "contributions": [
+      {
+        "revision": "5032ab39-817d-40fc-a3fe-0c31c79ef505",
+        "author": "Zhishuai Zhang",
+        "scope": [
+          "drawing",
+          "details",
+          "testbenches"
+        ],
+        "content": "a7ed9d9c5f98bc9843601b6748bf0ebf2312ddd860da48a84c0572e084756dcc",
+        "terms": "open-circuit-v1",
+        "license": "CC0-1.0",
+        "date": "2026-12-14T12:40:04.517Z"
+      }
+    ],
+    "revision": "5032ab39-817d-40fc-a3fe-0c31c79ef505",
+    "author": "Zhishuai Zhang",
+    "scope": [
+      "drawing",
+      "details",
+      "testbenches"
+    ],
+    "content": "a7ed9d9c5f98bc9843601b6748bf0ebf2312ddd860da48a84c0572e084756dcc",
+    "terms": "open-circuit-v1",
+    "license": "CC0-1.0",
+    "date": "2026-12-14T12:40:04.517Z",
+    "mode": "open-circuit",
+    "citation": "Citation is appreciated, but not required under CC0.",
+    "exclusions": [
+      "third-party rights",
+      "models",
+      "attachments",
+      "prior grants"
+    ]
+  }
+}

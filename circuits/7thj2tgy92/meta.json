@@ -1,0 +1,53 @@
+{
+  "id": "7thj2tgy92",
+  "name": "Gain-boosted two-stage folded-cascode OTA",
+  "author": "YILIN XU",
+  "tags": [
+    "ota"
+  ],
+  "componentCount": 60,
+  "verified": true,
+  "netlistable": true,
+  "simVerified": true,
+  "publicationRevision": "19994",
+  "previewRevision": "f0be9a98c74dccb7ac25e101ddcde9385f1e0c64af55276faa42909b0830734f",
+  "svg": "schematic.svg",
+  "netlist": "source.sp",
+  "rights": {
+    "originalAuthor": "YILIN XU",
+    "contributions": [
+      {
+        "revision": "935201a8-548a-40c6-851b-e7dda56c060e",
+        "author": "Zhishuai Zhang",
+        "scope": [
+          "drawing",
+          "details",
+          "testbenches"
+        ],
+        "content": "177ab2e630891a2fe2bf900c126a96bc9bac3db654e830bb3a747991be67af77",
+        "terms": "open-circuit-v1",
+        "license": "CC0-1.0",
+        "date": "2026-12-14T12:40:16.041Z"
+      }
+    ],
+    "revision": "935201a8-548a-40c6-851b-e7dda56c060e",
+    "author": "Zhishuai Zhang",
+    "scope": [
+      "drawing",
+      "details",
+      "testbenches"
+    ],
+    "content": "177ab2e630891a2fe2bf900c126a96bc9bac3db654e830bb3a747991be67af77",
+    "terms": "open-circuit-v1",
+    "license": "CC0-1.0",
+    "date": "2026-12-14T12:40:16.041Z",
+    "mode": "open-circuit",
+    "citation": "Citation is appreciated, but not required under CC0.",
+    "exclusions": [
+      "third-party rights",
+      "models",
+      "attachments",
+      "prior grants"
+    ]
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": "sehfgg32ds",
+  "name": "Flipped-voltage-follower LDO",
+  "author": "Claude Opus 5.5",
+  "tags": [
+    "ldo",
+    "flipped voltage follower",
+    "capacitor-less",
+    "power management",
+    "cmos"
+  ],
+  "componentCount": 14,
+  "verified": true,
+  "netlistable": true,
+  "simVerified": true,
+  "publicationRevision": "20028",
+  "previewRevision": "1724f93d6add4ab4131f075ffdc267599f8e457cbf73cb71834aa98ff1c913e0",
+  "svg": "schematic.svg",
+  "netlist": "source.sp",
+  "rights": {
+    "originalAuthor": "Claude Opus 5.5",
+    "contributions": [
+      {
+        "revision": "4b659a2c-b3cb-4238-88a0-993fcde8b4a5",
+        "author": "Zhishuai Zhang",
+        "scope": [
+          "drawing",
+          "details",
+          "testbenches"
+        ],
+        "content": "8f8cfd63ba9bc4b4cc11e4af6deaf398cc4df05ebcfad2a1e58afb753461aa69",
+        "terms": "open-circuit-v1",
+        "license": "CC0-1.0",
+        "date": "2026-12-14T12:40:56.240Z"
+      }
+    ],
+    "revision": "4b659a2c-b3cb-4238-88a0-993fcde8b4a5",
+    "author": "Zhishuai Zhang",
+    "scope": [
+      "drawing",
+      "details",
+      "testbenches"
+    ],
+    "content": "8f8cfd63ba9bc4b4cc11e4af6deaf398cc4df05ebcfad2a1e58afb753461aa69",
+    "terms": "open-circuit-v1",
+    "license": "CC0-1.0",
+    "date": "2026-12-14T12:40:56.240Z",
+    "mode": "open-circuit",
+    "citation": "Citation is appreciated, but not required under CC0.",
+    "exclusions": [
+      "third-party rights",
+      "models",
+      "attachments",
+      "prior grants"
+    ]
+  }
+}

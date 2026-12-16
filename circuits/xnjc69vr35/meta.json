@@ -1,0 +1,53 @@
+{
+  "id": "xnjc69vr35",
+  "name": "Symmetric/Diode-Clamped Pseudo-Differential Delay Cell",
+  "author": "索罗斯的猫",
+  "tags": [
+    "delay"
+  ],
+  "componentCount": 8,
+  "verified": true,
+  "netlistable": true,
+  "simVerified": true,
+  "publicationRevision": "19809",
+  "previewRevision": "d115cac675a9d4d2fc81d57ea57b00223fba781d841ba009548d730735c993c6",
+  "svg": "schematic.svg",
+  "netlist": "source.sp",
+  "rights": {
+    "originalAuthor": "索罗斯的猫",
+    "contributions": [
+      {
+        "revision": "01a304bb-354a-4755-852f-d915502f7395",
+        "author": "Zhishuai Zhang",
+        "scope": [
+          "drawing",
+          "details",
+          "testbenches"
+        ],
+        "content": "b226a7fe256b26baa1b1400602b656733a3930aeff180ecd1a78de4c211c9ea0",
+        "terms": "open-circuit-v1",
+        "license": "CC0-1.0",
+        "date": "2026-12-14T10:48:46.511Z"
+      }
+    ],
+    "revision": "01a304bb-354a-4755-852f-d915502f7395",
+    "author": "Zhishuai Zhang",
+    "scope": [
+      "drawing",
+      "details",
+      "testbenches"
+    ],
+    "content": "b226a7fe256b26baa1b1400602b656733a3930aeff180ecd1a78de4c211c9ea0",
+    "terms": "open-circuit-v1",
+    "license": "CC0-1.0",
+    "date": "2026-12-14T10:48:46.511Z",
+    "mode": "open-circuit",
+    "citation": "Citation is appreciated, but not required under CC0.",
+    "exclusions": [
+      "third-party rights",
+      "models",
+      "attachments",
+      "prior grants"
+    ]
+  }
+}

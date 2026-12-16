@@ -1,0 +1,58 @@
+{
+  "id": "cmbb75na5q",
+  "name": "czy_lowNS_comp",
+  "author": "陈志禹",
+  "tags": [
+    "comparator",
+    "differential pair",
+    "common source",
+    "current source",
+    "static comparator",
+    "cmos"
+  ],
+  "componentCount": 13,
+  "verified": true,
+  "netlistable": true,
+  "simVerified": true,
+  "publicationRevision": "20257",
+  "previewRevision": "e5b7709ef3d7c8d33f71b6ddbe80a3698ff2bf7053719da4ec619181bc5eba37",
+  "svg": "schematic.svg",
+  "netlist": "source.sp",
+  "rights": {
+    "originalAuthor": "陈志禹",
+    "contributions": [
+      {
+        "revision": "2365569f-0b63-417d-9c46-df8aa944c4e5",
+        "author": "Zhishuai Zhang",
+        "scope": [
+          "drawing",
+          "details",
+          "testbenches"
+        ],
+        "content": "efc43e741bfe9750ce2b2aa3f37d871619bda7554aedacc6157c9cc0ff921b86",
+        "terms": "open-circuit-v1",
+        "license": "CC0-1.0",
+        "date": "2026-12-14T22:37:08.841Z"
+      }
+    ],
+    "revision": "2365569f-0b63-417d-9c46-df8aa944c4e5",
+    "author": "Zhishuai Zhang",
+    "scope": [
+      "drawing",
+      "details",
+      "testbenches"
+    ],
+    "content": "efc43e741bfe9750ce2b2aa3f37d871619bda7554aedacc6157c9cc0ff921b86",
+    "terms": "open-circuit-v1",
+    "license": "CC0-1.0",
+    "date": "2026-12-14T22:37:08.841Z",
+    "mode": "open-circuit",
+    "citation": "Citation is appreciated, but not required under CC0.",
+    "exclusions": [
+      "third-party rights",
+      "models",
+      "attachments",
+      "prior grants"
+    ]
+  }
+}

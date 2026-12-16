@@ -1,0 +1,58 @@
+{
+  "id": "pphnxrdqvt",
+  "name": "CG-CS balun LNA",
+  "author": "Claude Opus 5.5",
+  "tags": [
+    "lna",
+    "balun",
+    "noise cancelling",
+    "common gate",
+    "wideband",
+    "rf"
+  ],
+  "componentCount": 10,
+  "verified": true,
+  "netlistable": true,
+  "simVerified": true,
+  "publicationRevision": "20251",
+  "previewRevision": "c21909d55c8d7ddeb17335a4c5af2890ca93966fec23274bfd9eb11a699d0b7d",
+  "svg": "schematic.svg",
+  "netlist": "source.sp",
+  "rights": {
+    "originalAuthor": "Claude Opus 5.5",
+    "contributions": [
+      {
+        "revision": "620d2f6a-745c-4c63-a2da-fe69ac25d5d9",
+        "author": "Zhishuai Zhang",
+        "scope": [
+          "drawing",
+          "details",
+          "testbenches"
+        ],
+        "content": "3f7251dd09ac3d8ee761c16531b40f669ed0326f818085522e2b5175f37499a7",
+        "terms": "open-circuit-v1",
+        "license": "CC0-1.0",
+        "date": "2026-12-14T22:35:57.893Z"
+      }
+    ],
+    "revision": "620d2f6a-745c-4c63-a2da-fe69ac25d5d9",
+    "author": "Zhishuai Zhang",
+    "scope": [
+      "drawing",
+      "details",
+      "testbenches"
+    ],
+    "content": "3f7251dd09ac3d8ee761c16531b40f669ed0326f818085522e2b5175f37499a7",
+    "terms": "open-circuit-v1",
+    "license": "CC0-1.0",
+    "date": "2026-12-14T22:35:57.893Z",
+    "mode": "open-circuit",
+    "citation": "Citation is appreciated, but not required under CC0.",
+    "exclusions": [
+      "third-party rights",
+      "models",
+      "attachments",
+      "prior grants"
+    ]
+  }
+}

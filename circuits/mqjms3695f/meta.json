@@ -1,0 +1,57 @@
+{
+  "id": "mqjms3695f",
+  "name": "Differential cascode LNA",
+  "author": "Claude Opus 5.5",
+  "tags": [
+    "lna",
+    "differential",
+    "inductive degeneration",
+    "cascode",
+    "rf"
+  ],
+  "componentCount": 23,
+  "verified": true,
+  "netlistable": true,
+  "simVerified": true,
+  "publicationRevision": "20014",
+  "previewRevision": "f8a8c6b73ad3ba00090aae470de1fd5fe9a70dc759aef28fedd1f9287ac42c01",
+  "svg": "schematic.svg",
+  "netlist": "source.sp",
+  "rights": {
+    "originalAuthor": "Claude Opus 5.5",
+    "contributions": [
+      {
+        "revision": "b5ea1866-9c0d-4a28-ae70-0867f15b6780",
+        "author": "Zhishuai Zhang",
+        "scope": [
+          "drawing",
+          "details",
+          "testbenches"
+        ],
+        "content": "78954b805b1a6494258fc4643fcf10ab4196cdc35932788269e629a076c328ba",
+        "terms": "open-circuit-v1",
+        "license": "CC0-1.0",
+        "date": "2026-12-14T12:40:40.152Z"
+      }
+    ],
+    "revision": "b5ea1866-9c0d-4a28-ae70-0867f15b6780",
+    "author": "Zhishuai Zhang",
+    "scope": [
+      "drawing",
+      "details",
+      "testbenches"
+    ],
+    "content": "78954b805b1a6494258fc4643fcf10ab4196cdc35932788269e629a076c328ba",
+    "terms": "open-circuit-v1",
+    "license": "CC0-1.0",
+    "date": "2026-12-14T12:40:40.152Z",
+    "mode": "open-circuit",
+    "citation": "Citation is appreciated, but not required under CC0.",
+    "exclusions": [
+      "third-party rights",
+      "models",
+      "attachments",
+      "prior grants"
+    ]
+  }
+}

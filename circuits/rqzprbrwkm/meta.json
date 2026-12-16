@@ -1,0 +1,57 @@
+{
+  "id": "rqzprbrwkm",
+  "name": "Double-Diode gm-Control Rail-to-Rail Amplifier",
+  "author": "boboIC",
+  "tags": [
+    "analog",
+    "operational amplifier",
+    "rail-to-rail",
+    "transconductance",
+    "sky130"
+  ],
+  "componentCount": 44,
+  "verified": true,
+  "netlistable": true,
+  "simVerified": true,
+  "publicationRevision": "20268",
+  "previewRevision": "7f3fd0f1163097093cc2cc503a508a880d2b06d45a098c86ccd31622741b265e",
+  "svg": "schematic.svg",
+  "netlist": "source.sp",
+  "rights": {
+    "originalAuthor": "boboIC",
+    "contributions": [
+      {
+        "revision": "a05967cc-dcdf-438d-a2f0-b9d166bb8536",
+        "author": "Zhishuai Zhang",
+        "scope": [
+          "drawing",
+          "details",
+          "testbenches"
+        ],
+        "content": "ddbb71e800335f8422426eeb27680ef2424dae7905d3b7eb7138838cc7ce39e4",
+        "terms": "open-circuit-v1",
+        "license": "CC0-1.0",
+        "date": "2026-12-14T22:38:17.913Z"
+      }
+    ],
+    "revision": "a05967cc-dcdf-438d-a2f0-b9d166bb8536",
+    "author": "Zhishuai Zhang",
+    "scope": [
+      "drawing",
+      "details",
+      "testbenches"
+    ],
+    "content": "ddbb71e800335f8422426eeb27680ef2424dae7905d3b7eb7138838cc7ce39e4",
+    "terms": "open-circuit-v1",
+    "license": "CC0-1.0",
+    "date": "2026-12-14T22:38:17.913Z",
+    "mode": "open-circuit",
+    "citation": "Citation is appreciated, but not required under CC0.",
+    "exclusions": [
+      "third-party rights",
+      "models",
+      "attachments",
+      "prior grants"
+    ]
+  }
+}

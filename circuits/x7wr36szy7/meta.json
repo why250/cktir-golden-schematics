@@ -1,0 +1,51 @@
+{
+  "id": "x7wr36szy7",
+  "name": "10-T full adder design",
+  "author": "Magic Li",
+  "tags": [],
+  "componentCount": 10,
+  "verified": true,
+  "netlistable": true,
+  "simVerified": true,
+  "publicationRevision": "19778",
+  "previewRevision": "a63e7e1316f6813e315afc127dda81bd882c005ecb069c23948c6110b24e958b",
+  "svg": "schematic.svg",
+  "netlist": "source.sp",
+  "rights": {
+    "originalAuthor": "Magic Li",
+    "contributions": [
+      {
+        "revision": "b99acd1c-ea58-4c0a-8658-68a2ffc4c73c",
+        "author": "Zhishuai Zhang",
+        "scope": [
+          "drawing",
+          "details",
+          "testbenches"
+        ],
+        "content": "b8c10da73dd60b3a1b1c4aa61dddeea7480a1b42ea7ea76a10f5d812909fbe3b",
+        "terms": "open-circuit-v1",
+        "license": "CC0-1.0",
+        "date": "2026-12-14T10:43:41.083Z"
+      }
+    ],
+    "revision": "b99acd1c-ea58-4c0a-8658-68a2ffc4c73c",
+    "author": "Zhishuai Zhang",
+    "scope": [
+      "drawing",
+      "details",
+      "testbenches"
+    ],
+    "content": "b8c10da73dd60b3a1b1c4aa61dddeea7480a1b42ea7ea76a10f5d812909fbe3b",
+    "terms": "open-circuit-v1",
+    "license": "CC0-1.0",
+    "date": "2026-12-14T10:43:41.083Z",
+    "mode": "open-circuit",
+    "citation": "Citation is appreciated, but not required under CC0.",
+    "exclusions": [
+      "third-party rights",
+      "models",
+      "attachments",
+      "prior grants"
+    ]
+  }
+}

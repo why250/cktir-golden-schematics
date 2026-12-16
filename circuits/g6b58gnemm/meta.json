@@ -1,0 +1,51 @@
+{
+  "id": "g6b58gnemm",
+  "name": "low-dropout regulator",
+  "author": "Magic Li",
+  "tags": [],
+  "componentCount": 40,
+  "verified": true,
+  "netlistable": true,
+  "simVerified": true,
+  "publicationRevision": "20166",
+  "previewRevision": "685c88bac4095044d682e57eb5bfa4a5f4bf0a97194f7db33ef1f0bad4264ccd",
+  "svg": "schematic.svg",
+  "netlist": "source.sp",
+  "rights": {
+    "originalAuthor": "Magic Li",
+    "contributions": [
+      {
+        "revision": "296b4666-a435-4766-94ac-a2e9b6845d11",
+        "author": "Zhishuai Zhang",
+        "scope": [
+          "drawing",
+          "details",
+          "testbenches"
+        ],
+        "content": "869ffbd80c66ea809d1fb897de28d33ffe0b0105dfbceefe85486fbc98fa7373",
+        "terms": "open-circuit-v1",
+        "license": "CC0-1.0",
+        "date": "2026-12-14T18:28:57.293Z"
+      }
+    ],
+    "revision": "296b4666-a435-4766-94ac-a2e9b6845d11",
+    "author": "Zhishuai Zhang",
+    "scope": [
+      "drawing",
+      "details",
+      "testbenches"
+    ],
+    "content": "869ffbd80c66ea809d1fb897de28d33ffe0b0105dfbceefe85486fbc98fa7373",
+    "terms": "open-circuit-v1",
+    "license": "CC0-1.0",
+    "date": "2026-12-14T18:28:57.293Z",
+    "mode": "open-circuit",
+    "citation": "Citation is appreciated, but not required under CC0.",
+    "exclusions": [
+      "third-party rights",
+      "models",
+      "attachments",
+      "prior grants"
+    ]
+  }
+}

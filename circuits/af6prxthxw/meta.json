@@ -1,0 +1,56 @@
+{
+  "id": "af6prxthxw",
+  "name": "CMBGR",
+  "author": "y529259298-ux",
+  "tags": [
+    "bandgap",
+    "voltage reference",
+    "bipolar",
+    "feedback"
+  ],
+  "componentCount": 34,
+  "verified": true,
+  "netlistable": true,
+  "simVerified": true,
+  "publicationRevision": "20049",
+  "previewRevision": "0d515388289d37424202bd99562e4f6851962cbc6cfed61fe88ce22193bdee21",
+  "svg": "schematic.svg",
+  "netlist": "source.sp",
+  "rights": {
+    "originalAuthor": "y529259298-ux",
+    "contributions": [
+      {
+        "revision": "aa9f83e8-5846-49db-99ea-fa94e94c9d53",
+        "author": "Zhishuai Zhang",
+        "scope": [
+          "drawing",
+          "details",
+          "testbenches"
+        ],
+        "content": "d38d7b82af91740e55cfe6f255e604173b8609ca5c1c66ad36f013991c431f83",
+        "terms": "open-circuit-v1",
+        "license": "CC0-1.0",
+        "date": "2026-12-14T13:11:33.950Z"
+      }
+    ],
+    "revision": "aa9f83e8-5846-49db-99ea-fa94e94c9d53",
+    "author": "Zhishuai Zhang",
+    "scope": [
+      "drawing",
+      "details",
+      "testbenches"
+    ],
+    "content": "d38d7b82af91740e55cfe6f255e604173b8609ca5c1c66ad36f013991c431f83",
+    "terms": "open-circuit-v1",
+    "license": "CC0-1.0",
+    "date": "2026-12-14T13:11:33.950Z",
+    "mode": "open-circuit",
+    "citation": "Citation is appreciated, but not required under CC0.",
+    "exclusions": [
+      "third-party rights",
+      "models",
+      "attachments",
+      "prior grants"
+    ]
+  }
+}

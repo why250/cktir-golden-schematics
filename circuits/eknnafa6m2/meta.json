@@ -1,0 +1,59 @@
+{
+  "id": "eknnafa6m2",
+  "name": "Class-AB line driver with floating Monticelli bias",
+  "author": "Zhishuai Zhang",
+  "tags": [
+    "line driver",
+    "class-ab",
+    "monticelli",
+    "two-stage",
+    "op-amp",
+    "miller compensation",
+    "low power"
+  ],
+  "componentCount": 27,
+  "verified": true,
+  "netlistable": true,
+  "simVerified": true,
+  "publicationRevision": "19996",
+  "previewRevision": "96691021860a281deacd07ce56ccfe3d834de3aaf0f43aeb0d0fe01839ef9f8a",
+  "svg": "schematic.svg",
+  "netlist": "source.sp",
+  "rights": {
+    "originalAuthor": "Zhishuai Zhang",
+    "contributions": [
+      {
+        "revision": "46f2a604-c61d-4204-8467-086d2ad39949",
+        "author": "Zhishuai Zhang",
+        "scope": [
+          "drawing",
+          "details",
+          "testbenches"
+        ],
+        "content": "ff10e37a9284037df3d9a91264b7ad6de68c3e48f87125ee877390bf852c53e8",
+        "terms": "open-circuit-v1",
+        "license": "CC0-1.0",
+        "date": "2026-12-14T12:40:18.667Z"
+      }
+    ],
+    "revision": "46f2a604-c61d-4204-8467-086d2ad39949",
+    "author": "Zhishuai Zhang",
+    "scope": [
+      "drawing",
+      "details",
+      "testbenches"
+    ],
+    "content": "ff10e37a9284037df3d9a91264b7ad6de68c3e48f87125ee877390bf852c53e8",
+    "terms": "open-circuit-v1",
+    "license": "CC0-1.0",
+    "date": "2026-12-14T12:40:18.667Z",
+    "mode": "open-circuit",
+    "citation": "Citation is appreciated, but not required under CC0.",
+    "exclusions": [
+      "third-party rights",
+      "models",
+      "attachments",
+      "prior grants"
+    ]
+  }
+}

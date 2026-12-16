@@ -1,0 +1,53 @@
+{
+  "id": "em6qz3ztgc",
+  "name": "Current-Steering DAC Cell",
+  "author": "YILIN XU",
+  "tags": [
+    "dac"
+  ],
+  "componentCount": 11,
+  "verified": true,
+  "netlistable": true,
+  "simVerified": true,
+  "publicationRevision": "19743",
+  "previewRevision": "632ed33e5ff958d3c83004c60ac51d1f3edec8e15190428bb41a859ad0ed1317",
+  "svg": "schematic.svg",
+  "netlist": "source.sp",
+  "rights": {
+    "originalAuthor": "YILIN XU",
+    "contributions": [
+      {
+        "revision": "a425cccb-f138-4bb5-b66b-b04743bb90cf",
+        "author": "Zhishuai Zhang",
+        "scope": [
+          "drawing",
+          "details",
+          "testbenches"
+        ],
+        "content": "135f85c2f1c33f1130e203b0579ff1baecfffafb31f02c4cdddc235e500d1bd1",
+        "terms": "open-circuit-v1",
+        "license": "CC0-1.0",
+        "date": "2026-12-14T10:27:19.197Z"
+      }
+    ],
+    "revision": "a425cccb-f138-4bb5-b66b-b04743bb90cf",
+    "author": "Zhishuai Zhang",
+    "scope": [
+      "drawing",
+      "details",
+      "testbenches"
+    ],
+    "content": "135f85c2f1c33f1130e203b0579ff1baecfffafb31f02c4cdddc235e500d1bd1",
+    "terms": "open-circuit-v1",
+    "license": "CC0-1.0",
+    "date": "2026-12-14T10:27:19.197Z",
+    "mode": "open-circuit",
+    "citation": "Citation is appreciated, but not required under CC0.",
+    "exclusions": [
+      "third-party rights",
+      "models",
+      "attachments",
+      "prior grants"
+    ]
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "id": "gv7amdyd6h",
+  "name": "Simplified core of the bandgap circuit reported in [7]",
+  "author": "Rgeph",
+  "tags": [
+    "bandgap",
+    "voltage reference",
+    "bipolar",
+    "current mirror"
+  ],
+  "componentCount": 11,
+  "verified": true,
+  "netlistable": true,
+  "simVerified": true,
+  "publicationRevision": "20194",
+  "previewRevision": "49f519fb109a2eead3791a8a1002015a50f0a0dc380fa538f00a050587bcaaa1",
+  "svg": "schematic.svg",
+  "netlist": "source.sp",
+  "rights": {
+    "originalAuthor": "Rgeph",
+    "contributions": [
+      {
+        "revision": "2286a73b-883d-4125-bec0-90585c00c638",
+        "author": "Zhishuai Zhang",
+        "scope": [
+          "drawing",
+          "details",
+          "testbenches"
+        ],
+        "content": "00bd69c7bacec5a06cc4faef4e47eddab311d0e6c16f3dc8fea6b706c0b2e0f5",
+        "terms": "open-circuit-v1",
+        "license": "CC0-1.0",
+        "date": "2026-12-14T13:36:25.237Z"
+      },
+      {
+        "revision": "a60c96b1-5f49-43ae-9a35-696b23e246fc",
+        "author": "Zhishuai Zhang",
+        "scope": [
+          "drawing",
+          "details",
+          "testbenches"
+        ],
+        "content": "bd7dd1dbd2dbeee56de5bbaac75c300a9bb60f190cc8ce40ce0d84502ab0f818",
+        "terms": "open-circuit-v1",
+        "license": "CC0-1.0",
+        "date": "2026-12-14T22:33:03.835Z"
+      }
+    ],
+    "revision": "a60c96b1-5f49-43ae-9a35-696b23e246fc",
+    "author": "Zhishuai Zhang",
+    "scope": [
+      "drawing",
+      "details",
+      "testbenches"
+    ],
+    "content": "bd7dd1dbd2dbeee56de5bbaac75c300a9bb60f190cc8ce40ce0d84502ab0f818",
+    "terms": "open-circuit-v1",
+    "license": "CC0-1.0",
+    "date": "2026-12-14T22:33:03.835Z",
+    "mode": "open-circuit",
+    "citation": "Citation is appreciated, but not required under CC0.",
+    "exclusions": [
+      "third-party rights",
+      "models",
+      "attachments",
+      "prior grants"
+    ]
+  }
+}

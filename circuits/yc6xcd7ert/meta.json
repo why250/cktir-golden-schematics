@@ -1,0 +1,70 @@
+{
+  "id": "yc6xcd7ert",
+  "name": "Compact Amplifier with Separate Bias-Summing Branches",
+  "author": "boboIC",
+  "tags": [
+    "analog",
+    "operational amplifier",
+    "class-ab",
+    "two-stage",
+    "sky130"
+  ],
+  "componentCount": 30,
+  "verified": true,
+  "netlistable": true,
+  "simVerified": true,
+  "publicationRevision": "20269",
+  "previewRevision": "afe792ab6d9d5f75dc1b459ea795be9088f5408d768a70b4ef15f76656bbb1ec",
+  "svg": "schematic.svg",
+  "netlist": "source.sp",
+  "rights": {
+    "originalAuthor": "boboIC",
+    "contributions": [
+      {
+        "revision": "45fc1e7f-b808-4859-a596-55a870dae0d4",
+        "author": "Zhishuai Zhang",
+        "scope": [
+          "drawing",
+          "details",
+          "testbenches"
+        ],
+        "content": "2b31b2ec2db144c1f79bf280c09d7752442d8a2d665b1873afec21cb2aaa60f9",
+        "terms": "open-circuit-v1",
+        "license": "CC0-1.0",
+        "date": "2026-12-14T12:40:01.559Z"
+      },
+      {
+        "revision": "8c8e7629-3761-467b-9f84-ff8ea799279b",
+        "author": "Zhishuai Zhang",
+        "scope": [
+          "drawing",
+          "details",
+          "testbenches"
+        ],
+        "content": "af550ac4f7b25be9e429471ff5a50266e16d2eb3f50af42b1c53d0e4430ef750",
+        "terms": "open-circuit-v1",
+        "license": "CC0-1.0",
+        "date": "2026-12-14T22:38:21.591Z"
+      }
+    ],
+    "revision": "8c8e7629-3761-467b-9f84-ff8ea799279b",
+    "author": "Zhishuai Zhang",
+    "scope": [
+      "drawing",
+      "details",
+      "testbenches"
+    ],
+    "content": "af550ac4f7b25be9e429471ff5a50266e16d2eb3f50af42b1c53d0e4430ef750",
+    "terms": "open-circuit-v1",
+    "license": "CC0-1.0",
+    "date": "2026-12-14T22:38:21.591Z",
+    "mode": "open-circuit",
+    "citation": "Citation is appreciated, but not required under CC0.",
+    "exclusions": [
+      "third-party rights",
+      "models",
+      "attachments",
+      "prior grants"
+    ]
+  }
+}

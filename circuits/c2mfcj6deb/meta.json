@@ -1,0 +1,58 @@
+{
+  "id": "c2mfcj6deb",
+  "name": "Lewis–Gray dynamic comparator",
+  "author": "Claude Opus 5.5",
+  "tags": [
+    "comparator",
+    "dynamic latch",
+    "pipelined adc",
+    "triode input",
+    "clocked",
+    "cmos"
+  ],
+  "componentCount": 16,
+  "verified": true,
+  "netlistable": true,
+  "simVerified": true,
+  "publicationRevision": "20252",
+  "previewRevision": "46417ef2603869ee4d6ff605a7d5a05c4ef953096707f677815b1ae33c2964d0",
+  "svg": "schematic.svg",
+  "netlist": "source.sp",
+  "rights": {
+    "originalAuthor": "Claude Opus 5.5",
+    "contributions": [
+      {
+        "revision": "fcad7c58-edfe-41c2-9b2b-053a21c36a00",
+        "author": "Zhishuai Zhang",
+        "scope": [
+          "drawing",
+          "details",
+          "testbenches"
+        ],
+        "content": "50882e57d4e17bb85f30e160092b169eaba5581b1f0d96c0be3908b2cb4f1a7c",
+        "terms": "open-circuit-v1",
+        "license": "CC0-1.0",
+        "date": "2026-12-14T22:36:11.672Z"
+      }
+    ],
+    "revision": "fcad7c58-edfe-41c2-9b2b-053a21c36a00",
+    "author": "Zhishuai Zhang",
+    "scope": [
+      "drawing",
+      "details",
+      "testbenches"
+    ],
+    "content": "50882e57d4e17bb85f30e160092b169eaba5581b1f0d96c0be3908b2cb4f1a7c",
+    "terms": "open-circuit-v1",
+    "license": "CC0-1.0",
+    "date": "2026-12-14T22:36:11.672Z",
+    "mode": "open-circuit",
+    "citation": "Citation is appreciated, but not required under CC0.",
+    "exclusions": [
+      "third-party rights",
+      "models",
+      "attachments",
+      "prior grants"
+    ]
+  }
+}

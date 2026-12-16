@@ -1,0 +1,76 @@
+{
+  "id": "95w865a6s6",
+  "name": "Sallen-Key HPF (the inverter biasing the positive terminal of the 5T-opamp is shared with the opposite phase kernel).",
+  "author": "Magic Li",
+  "tags": [],
+  "componentCount": 13,
+  "verified": true,
+  "netlistable": true,
+  "simVerified": true,
+  "publicationRevision": "20008",
+  "previewRevision": "35e946006044c00d93cb08ed8aa128898b652c40c1d0107ad6ed2adf9e24f88a",
+  "svg": "schematic.svg",
+  "netlist": "source.sp",
+  "rights": {
+    "originalAuthor": "Magic Li",
+    "contributions": [
+      {
+        "revision": "efe0fdda-f3f2-4470-b466-2e162f8b9854",
+        "author": "Zhishuai Zhang",
+        "scope": [
+          "drawing",
+          "details"
+        ],
+        "content": "ff5976f420b4066ec04343cdeb9675b0dbca610cc9ce2b78ffa1bb426693fdfb",
+        "terms": "open-circuit-v1",
+        "license": "CC0-1.0",
+        "date": "2026-12-14T09:53:31.992Z"
+      },
+      {
+        "revision": "44737cdf-572c-430b-b736-665a2b06a83e",
+        "author": "Zhishuai Zhang",
+        "scope": [
+          "drawing",
+          "details",
+          "testbenches"
+        ],
+        "content": "a0eab447591849bb9f0f0e38e60d2cf0fcdd82625302238193b1219bcf543c63",
+        "terms": "open-circuit-v1",
+        "license": "CC0-1.0",
+        "date": "2026-12-14T09:56:47.017Z"
+      },
+      {
+        "revision": "3463c16f-9c1b-4a2a-8a7b-ca4dc78a182f",
+        "author": "Zhishuai Zhang",
+        "scope": [
+          "drawing",
+          "details",
+          "testbenches"
+        ],
+        "content": "3e983fd1edae84430e77a9dc669cbafd42b5e96721c8d20b539e2d37c346d5e1",
+        "terms": "open-circuit-v1",
+        "license": "CC0-1.0",
+        "date": "2026-12-14T12:40:32.700Z"
+      }
+    ],
+    "revision": "3463c16f-9c1b-4a2a-8a7b-ca4dc78a182f",
+    "author": "Zhishuai Zhang",
+    "scope": [
+      "drawing",
+      "details",
+      "testbenches"
+    ],
+    "content": "3e983fd1edae84430e77a9dc669cbafd42b5e96721c8d20b539e2d37c346d5e1",
+    "terms": "open-circuit-v1",
+    "license": "CC0-1.0",
+    "date": "2026-12-14T12:40:32.700Z",
+    "mode": "open-circuit",
+    "citation": "Citation is appreciated, but not required under CC0.",
+    "exclusions": [
+      "third-party rights",
+      "models",
+      "attachments",
+      "prior grants"
+    ]
+  }
+}

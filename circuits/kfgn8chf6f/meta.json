@@ -1,0 +1,57 @@
+{
+  "id": "kfgn8chf6f",
+  "name": "Sample-and-hold with buffer",
+  "author": "Claude Opus 5.5",
+  "tags": [
+    "sample and hold",
+    "switch",
+    "buffer",
+    "operational amplifier",
+    "data converter"
+  ],
+  "componentCount": 16,
+  "verified": true,
+  "netlistable": true,
+  "simVerified": true,
+  "publicationRevision": "20029",
+  "previewRevision": "f297683be1aa29c61f990c3858b0ed171557004cd067ed114a60b72e652fd995",
+  "svg": "schematic.svg",
+  "netlist": "source.sp",
+  "rights": {
+    "originalAuthor": "Claude Opus 5.5",
+    "contributions": [
+      {
+        "revision": "61a6e2b0-a340-4319-b6d6-4871f2d8592e",
+        "author": "Zhishuai Zhang",
+        "scope": [
+          "drawing",
+          "details",
+          "testbenches"
+        ],
+        "content": "83102988ad7c3997157c9d4b449aa6ae60860e160839b0164a2446a860ee6412",
+        "terms": "open-circuit-v1",
+        "license": "CC0-1.0",
+        "date": "2026-12-14T12:40:57.403Z"
+      }
+    ],
+    "revision": "61a6e2b0-a340-4319-b6d6-4871f2d8592e",
+    "author": "Zhishuai Zhang",
+    "scope": [
+      "drawing",
+      "details",
+      "testbenches"
+    ],
+    "content": "83102988ad7c3997157c9d4b449aa6ae60860e160839b0164a2446a860ee6412",
+    "terms": "open-circuit-v1",
+    "license": "CC0-1.0",
+    "date": "2026-12-14T12:40:57.403Z",
+    "mode": "open-circuit",
+    "citation": "Citation is appreciated, but not required under CC0.",
+    "exclusions": [
+      "third-party rights",
+      "models",
+      "attachments",
+      "prior grants"
+    ]
+  }
+}

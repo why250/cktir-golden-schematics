@@ -1,0 +1,46 @@
+
+.subckt dut VDD VDD/2 VSS PTIC NTIC C CLK NTIB B PTIB NTIA A PTIA SUM CLK_bar
+XM1 net6 CLK_bar VDD VDD sky130_fd_pr__pfet_01v8 l=0.15 w=12 nf=2 m=1
+XM10 net13 CLK VSS VSS sky130_fd_pr__nfet_01v8 l=0.15 w=6 nf=2 m=1
+XM11 net2 NTIB net0 VSS sky130_fd_pr__nfet_01v8 l=0.15 w=6 nf=2 m=1
+XM12 net2 B net0 VDD sky130_fd_pr__pfet_g5v0d10v5 l=0.5 w=12 nf=2 m=1
+XM13 net10 PTIB net4 VSS sky130_fd_pr__nfet_01v8 l=0.15 w=6 nf=2 m=1
+XM14 net10 B net4 VDD sky130_fd_pr__pfet_01v8 l=0.15 w=12 nf=2 m=1
+XM15 net2 B net10 VSS sky130_fd_pr__nfet_01v8 l=0.15 w=6 nf=2 m=1
+XM16 net2 NTIB net10 VDD sky130_fd_pr__pfet_01v8 l=0.15 w=12 nf=2 m=1
+XM17 SUM NTIA net2 VSS sky130_fd_pr__nfet_01v8 l=0.15 w=6 nf=2 m=1
+XM18 SUM A net2 VDD sky130_fd_pr__pfet_g5v0d10v5 l=0.5 w=12 nf=2 m=1
+XM19 net2 B net1 VSS sky130_fd_pr__nfet_g5v0d10v5 l=0.5 w=6 nf=2 m=1
+XM2 net0 NTIC net13 VSS sky130_fd_pr__nfet_01v8 l=0.15 w=6 nf=2 m=1
+XM20 net2 PTIB net1 VDD sky130_fd_pr__pfet_01v8 l=0.15 w=12 nf=2 m=1
+XM21 net5 NTIB net4 VSS sky130_fd_pr__nfet_01v8 l=0.15 w=6 nf=2 m=1
+XM22 net5 B net4 VDD sky130_fd_pr__pfet_g5v0d10v5 l=0.5 w=12 nf=2 m=1
+XM23 net7 PTIB net1 VSS sky130_fd_pr__nfet_01v8 l=0.15 w=6 nf=2 m=1
+XM24 net7 B net1 VDD sky130_fd_pr__pfet_01v8 l=0.15 w=12 nf=2 m=1
+XM25 net5 B net7 VSS sky130_fd_pr__nfet_01v8 l=0.15 w=6 nf=2 m=1
+XM26 net5 NTIB net7 VDD sky130_fd_pr__pfet_01v8 l=0.15 w=12 nf=2 m=1
+XM27 net8 PTIA net5 VSS sky130_fd_pr__nfet_01v8 l=0.15 w=6 nf=2 m=1
+XM28 net8 A net5 VDD sky130_fd_pr__pfet_01v8 l=0.15 w=12 nf=2 m=1
+XM29 SUM A net8 VSS sky130_fd_pr__nfet_01v8 l=0.15 w=6 nf=2 m=1
+XM3 net6 PTIC net0 VDD sky130_fd_pr__pfet_01v8 l=0.15 w=12 nf=2 m=1
+XM30 SUM NTIA net8 VDD sky130_fd_pr__pfet_01v8 l=0.15 w=12 nf=2 m=1
+XM31 net5 B net0 VSS sky130_fd_pr__nfet_g5v0d10v5 l=0.5 w=6 nf=2 m=1
+XM32 net5 PTIB net0 VDD sky130_fd_pr__pfet_01v8 l=0.15 w=12 nf=2 m=1
+XM33 net3 NTIB net1 VSS sky130_fd_pr__nfet_01v8 l=0.15 w=6 nf=2 m=1
+XM34 net3 B net1 VDD sky130_fd_pr__pfet_g5v0d10v5 l=0.5 w=12 nf=2 m=1
+XM35 net9 PTIB net0 VSS sky130_fd_pr__nfet_01v8 l=0.15 w=6 nf=2 m=1
+XM36 net9 B net0 VDD sky130_fd_pr__pfet_01v8 l=0.15 w=12 nf=2 m=1
+XM37 net3 B net9 VSS sky130_fd_pr__nfet_01v8 l=0.15 w=6 nf=2 m=1
+XM38 net3 NTIB net9 VDD sky130_fd_pr__pfet_01v8 l=0.15 w=12 nf=2 m=1
+XM39 SUM A net3 VSS sky130_fd_pr__nfet_g5v0d10v5 l=0.5 w=6 nf=2 m=1
+XM4 net4 C net13 VSS sky130_fd_pr__nfet_g5v0d10v5 l=0.5 w=6 nf=2 m=1
+XM40 SUM PTIA net3 VDD sky130_fd_pr__pfet_01v8 l=0.15 w=12 nf=2 m=1
+XM41 net3 B net4 VSS sky130_fd_pr__nfet_g5v0d10v5 l=0.5 w=6 nf=2 m=1
+XM42 net3 PTIB net4 VDD sky130_fd_pr__pfet_01v8 l=0.15 w=12 nf=2 m=1
+XM43 SUM CLK VDD/2 VDD sky130_fd_pr__pfet_01v8 l=0.15 w=12 nf=2 m=1
+XM5 net6 C net11 VDD sky130_fd_pr__pfet_01v8 l=0.15 w=12 nf=2 m=1
+XM6 net11 NTIC net4 VDD sky130_fd_pr__pfet_01v8 l=0.15 w=12 nf=2 m=1
+XM7 net6 C net1 VDD sky130_fd_pr__pfet_g5v0d10v5 l=0.5 w=12 nf=2 m=1
+XM8 net12 C net13 VSS sky130_fd_pr__nfet_01v8 l=0.15 w=6 nf=2 m=1
+XM9 net1 PTIC net12 VSS sky130_fd_pr__nfet_01v8 l=0.15 w=6 nf=2 m=1
+.ends dut

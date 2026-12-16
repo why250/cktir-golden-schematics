@@ -1,0 +1,56 @@
+{
+  "id": "eas5ayethn",
+  "name": "3-Stage Bootstrap Charge Pump",
+  "author": "Aidar Iglesias",
+  "tags": [
+    "voltage multiplier",
+    "bootstrap",
+    "charge transfer switch",
+    "switched capacitor"
+  ],
+  "componentCount": 13,
+  "verified": true,
+  "netlistable": true,
+  "simVerified": true,
+  "publicationRevision": "19779",
+  "previewRevision": "5afd09b1ff8f5839e29adf13f9b905b1d1c58160d48dd97b7160d22157398aa3",
+  "svg": "schematic.svg",
+  "netlist": "source.sp",
+  "rights": {
+    "originalAuthor": "Aidar Iglesias",
+    "contributions": [
+      {
+        "revision": "50f66cc7-fc04-4f93-8dd5-0a9c7022e71d",
+        "author": "Zhishuai Zhang",
+        "scope": [
+          "drawing",
+          "details",
+          "testbenches"
+        ],
+        "content": "16f4580d1c567460b082778f08076b16ef0064b8f3a4d8d8e62ff58f25713f9e",
+        "terms": "open-circuit-v1",
+        "license": "CC0-1.0",
+        "date": "2026-12-14T10:43:41.375Z"
+      }
+    ],
+    "revision": "50f66cc7-fc04-4f93-8dd5-0a9c7022e71d",
+    "author": "Zhishuai Zhang",
+    "scope": [
+      "drawing",
+      "details",
+      "testbenches"
+    ],
+    "content": "16f4580d1c567460b082778f08076b16ef0064b8f3a4d8d8e62ff58f25713f9e",
+    "terms": "open-circuit-v1",
+    "license": "CC0-1.0",
+    "date": "2026-12-14T10:43:41.375Z",
+    "mode": "open-circuit",
+    "citation": "Citation is appreciated, but not required under CC0.",
+    "exclusions": [
+      "third-party rights",
+      "models",
+      "attachments",
+      "prior grants"
+    ]
+  }
+}

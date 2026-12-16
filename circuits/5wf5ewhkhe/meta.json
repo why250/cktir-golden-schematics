@@ -1,0 +1,57 @@
+{
+  "id": "5wf5ewhkhe",
+  "name": "Class-F power amplifier",
+  "author": "Claude Opus 5.5",
+  "tags": [
+    "power amplifier",
+    "class f",
+    "rf",
+    "harmonic tuning",
+    "switching amplifier"
+  ],
+  "componentCount": 11,
+  "verified": true,
+  "netlistable": true,
+  "simVerified": true,
+  "publicationRevision": "20255",
+  "previewRevision": "30bd7303a4a68c828d96d16754331e27d015a1c96e4e74069b4a4515f1558eaa",
+  "svg": "schematic.svg",
+  "netlist": "source.sp",
+  "rights": {
+    "originalAuthor": "Claude Opus 5.5",
+    "contributions": [
+      {
+        "revision": "020d7d76-af61-463e-b38d-2d5793ad2f62",
+        "author": "Zhishuai Zhang",
+        "scope": [
+          "drawing",
+          "details",
+          "testbenches"
+        ],
+        "content": "c805bc77623846c6e98c3c8c643604513ce6e9f89133c831261ae0b8431f6131",
+        "terms": "open-circuit-v1",
+        "license": "CC0-1.0",
+        "date": "2026-12-14T22:36:49.201Z"
+      }
+    ],
+    "revision": "020d7d76-af61-463e-b38d-2d5793ad2f62",
+    "author": "Zhishuai Zhang",
+    "scope": [
+      "drawing",
+      "details",
+      "testbenches"
+    ],
+    "content": "c805bc77623846c6e98c3c8c643604513ce6e9f89133c831261ae0b8431f6131",
+    "terms": "open-circuit-v1",
+    "license": "CC0-1.0",
+    "date": "2026-12-14T22:36:49.201Z",
+    "mode": "open-circuit",
+    "citation": "Citation is appreciated, but not required under CC0.",
+    "exclusions": [
+      "third-party rights",
+      "models",
+      "attachments",
+      "prior grants"
+    ]
+  }
+}
