@@ -1,7 +1,7 @@
 {
   "schema": "cktir-flow-golden-manifest-v1",
   "source_url": "https://analog-canvas.tokenzhang.com",
-  "updated_at": "2026-12-16T06:55:27Z",
+  "updated_at": "2026-12-21T14:31:35Z",
   "allowed_licenses": [
     "CC0-1.0"
   ],
@@ -24,7 +24,7 @@
       "split": "calibration",
       "svg_path": "circuits/278fcd8ez9/schematic.svg",
       "netlist_path": "circuits/278fcd8ez9/source.sp",
-      "publicationRevision": "20248",
+      "publicationRevision": "21374",
       "componentCount": 13
     },
     {
@@ -34,7 +34,7 @@
       "split": "calibration",
       "svg_path": "circuits/27wrqmkjd8/schematic.svg",
       "netlist_path": "circuits/27wrqmkjd8/source.sp",
-      "publicationRevision": "19980",
+      "publicationRevision": "23657",
       "componentCount": 57
     },
     {
@@ -44,7 +44,7 @@
       "split": "calibration",
       "svg_path": "circuits/2bqpr5kx5c/schematic.svg",
       "netlist_path": "circuits/2bqpr5kx5c/source.sp",
-      "publicationRevision": "19742",
+      "publicationRevision": "23667",
       "componentCount": 10
     },
     {
@@ -54,7 +54,7 @@
       "split": "calibration",
       "svg_path": "circuits/2c9vsh3dgm/schematic.svg",
       "netlist_path": "circuits/2c9vsh3dgm/source.sp",
-      "publicationRevision": "19999",
+      "publicationRevision": "23672",
       "componentCount": 19
     },
     {
@@ -64,7 +64,7 @@
       "split": "calibration",
       "svg_path": "circuits/2ehy9hy9n5/schematic.svg",
       "netlist_path": "circuits/2ehy9hy9n5/source.sp",
-      "publicationRevision": "19810",
+      "publicationRevision": "23681",
       "componentCount": 16
     },
     {
@@ -74,7 +74,7 @@
       "split": "calibration",
       "svg_path": "circuits/2rmm2vb45f/schematic.svg",
       "netlist_path": "circuits/2rmm2vb45f/source.sp",
-      "publicationRevision": "20259",
+      "publicationRevision": "21415",
       "componentCount": 14
     },
     {
@@ -84,7 +84,7 @@
       "split": "calibration",
       "svg_path": "circuits/2t2hsbbt9e/schematic.svg",
       "netlist_path": "circuits/2t2hsbbt9e/source.sp",
-      "publicationRevision": "20109",
+      "publicationRevision": "27409",
       "componentCount": 46
     },
     {
@@ -94,7 +94,7 @@
       "split": "heldout",
       "svg_path": "circuits/2tmp2mrztr/schematic.svg",
       "netlist_path": "circuits/2tmp2mrztr/source.sp",
-      "publicationRevision": "20182",
+      "publicationRevision": "21421",
       "componentCount": 22
     },
     {
@@ -104,7 +104,7 @@
       "split": "heldout",
       "svg_path": "circuits/2xjve9w53b/schematic.svg",
       "netlist_path": "circuits/2xjve9w53b/source.sp",
-      "publicationRevision": "19975",
+      "publicationRevision": "23711",
       "componentCount": 34
     },
     {
@@ -114,7 +114,7 @@
       "split": "calibration",
       "svg_path": "circuits/38m8wdesbh/schematic.svg",
       "netlist_path": "circuits/38m8wdesbh/source.sp",
-      "publicationRevision": "20150",
+      "publicationRevision": "27407",
       "componentCount": 22
     },
     {
@@ -124,7 +124,7 @@
       "split": "calibration",
       "svg_path": "circuits/39q7sk9fh9/schematic.svg",
       "netlist_path": "circuits/39q7sk9fh9/source.sp",
-      "publicationRevision": "19968",
+      "publicationRevision": "23730",
       "componentCount": 47
     },
     {
@@ -134,7 +134,7 @@
       "split": "calibration",
       "svg_path": "circuits/3ahabkp7y7/schematic.svg",
       "netlist_path": "circuits/3ahabkp7y7/source.sp",
-      "publicationRevision": "20012",
+      "publicationRevision": "26723",
       "componentCount": 21
     },
     {
@@ -144,7 +144,7 @@
       "split": "calibration",
       "svg_path": "circuits/3ndjfc3ys7/schematic.svg",
       "netlist_path": "circuits/3ndjfc3ys7/source.sp",
-      "publicationRevision": "20256",
+      "publicationRevision": "21474",
       "componentCount": 13
     },
     {
@@ -154,7 +154,7 @@
       "split": "calibration",
       "svg_path": "circuits/459dtjepsh/schematic.svg",
       "netlist_path": "circuits/459dtjepsh/source.sp",
-      "publicationRevision": "19969",
+      "publicationRevision": "23805",
       "componentCount": 44
     },
     {
@@ -164,7 +164,7 @@
       "split": "calibration",
       "svg_path": "circuits/4d9avxn5f5/schematic.svg",
       "netlist_path": "circuits/4d9avxn5f5/source.sp",
-      "publicationRevision": "20010",
+      "publicationRevision": "23831",
       "componentCount": 6
     },
     {
@@ -174,7 +174,7 @@
       "split": "calibration",
       "svg_path": "circuits/4dcbscjsw7/schematic.svg",
       "netlist_path": "circuits/4dcbscjsw7/source.sp",
-      "publicationRevision": "20013",
+      "publicationRevision": "23832",
       "componentCount": 22
     },
     {
@@ -184,7 +184,7 @@
       "split": "heldout",
       "svg_path": "circuits/4fb59zv76m/schematic.svg",
       "netlist_path": "circuits/4fb59zv76m/source.sp",
-      "publicationRevision": "19971",
+      "publicationRevision": "27652",
       "componentCount": 35
     },
     {
@@ -194,7 +194,7 @@
       "split": "calibration",
       "svg_path": "circuits/4fewrec5me/schematic.svg",
       "netlist_path": "circuits/4fewrec5me/source.sp",
-      "publicationRevision": "20147",
+      "publicationRevision": "21540",
       "componentCount": 47
     },
     {
@@ -204,7 +204,7 @@
       "split": "heldout",
       "svg_path": "circuits/4gq2yqaxad/schematic.svg",
       "netlist_path": "circuits/4gq2yqaxad/source.sp",
-      "publicationRevision": "19780",
+      "publicationRevision": "26731",
       "componentCount": 15
     },
     {
@@ -214,7 +214,7 @@
       "split": "calibration",
       "svg_path": "circuits/4hxc6jx8ha/schematic.svg",
       "netlist_path": "circuits/4hxc6jx8ha/source.sp",
-      "publicationRevision": "20070",
+      "publicationRevision": "21546",
       "componentCount": 33
     },
     {
@@ -224,7 +224,7 @@
       "split": "heldout",
       "svg_path": "circuits/4jc85dzn26/schematic.svg",
       "netlist_path": "circuits/4jc85dzn26/source.sp",
-      "publicationRevision": "20193",
+      "publicationRevision": "26806",
       "componentCount": 28
     },
     {
@@ -234,7 +234,7 @@
       "split": "calibration",
       "svg_path": "circuits/4r87ywy7v8/schematic.svg",
       "netlist_path": "circuits/4r87ywy7v8/source.sp",
-      "publicationRevision": "19992",
+      "publicationRevision": "23867",
       "componentCount": 18
     },
     {
@@ -244,7 +244,7 @@
       "split": "calibration",
       "svg_path": "circuits/4x2vh9tsey/schematic.svg",
       "netlist_path": "circuits/4x2vh9tsey/source.sp",
-      "publicationRevision": "20004",
+      "publicationRevision": "23878",
       "componentCount": 24
     },
     {
@@ -254,7 +254,7 @@
       "split": "heldout",
       "svg_path": "circuits/55qxnehc3d/schematic.svg",
       "netlist_path": "circuits/55qxnehc3d/source.sp",
-      "publicationRevision": "20052",
+      "publicationRevision": "27377",
       "componentCount": 14
     },
     {
@@ -264,7 +264,7 @@
       "split": "calibration",
       "svg_path": "circuits/57xa4r682t/schematic.svg",
       "netlist_path": "circuits/57xa4r682t/source.sp",
-      "publicationRevision": "20009",
+      "publicationRevision": "23902",
       "componentCount": 15
     },
     {
@@ -274,7 +274,7 @@
       "split": "calibration",
       "svg_path": "circuits/58t3fmnnmj/schematic.svg",
       "netlist_path": "circuits/58t3fmnnmj/source.sp",
-      "publicationRevision": "20181",
+      "publicationRevision": "21591",
       "componentCount": 28
     },
     {
@@ -284,7 +284,7 @@
       "split": "calibration",
       "svg_path": "circuits/59gjj8gczh/schematic.svg",
       "netlist_path": "circuits/59gjj8gczh/source.sp",
-      "publicationRevision": "20018",
+      "publicationRevision": "26997",
       "componentCount": 8
     },
     {
@@ -294,7 +294,7 @@
       "split": "calibration",
       "svg_path": "circuits/5evbr4sm3r/schematic.svg",
       "netlist_path": "circuits/5evbr4sm3r/source.sp",
-      "publicationRevision": "19972",
+      "publicationRevision": "26534",
       "componentCount": 18
     },
     {
@@ -304,7 +304,7 @@
       "split": "calibration",
       "svg_path": "circuits/5h2gemwghg/schematic.svg",
       "netlist_path": "circuits/5h2gemwghg/source.sp",
-      "publicationRevision": "19998",
+      "publicationRevision": "27117",
       "componentCount": 54
     },
     {
@@ -314,7 +314,7 @@
       "split": "heldout",
       "svg_path": "circuits/5rfesjhe2f/schematic.svg",
       "netlist_path": "circuits/5rfesjhe2f/source.sp",
-      "publicationRevision": "20031",
+      "publicationRevision": "23940",
       "componentCount": 6
     },
     {
@@ -324,7 +324,7 @@
       "split": "calibration",
       "svg_path": "circuits/5rq68yynfp/schematic.svg",
       "netlist_path": "circuits/5rq68yynfp/source.sp",
-      "publicationRevision": "20145",
+      "publicationRevision": "21623",
       "componentCount": 7
     },
     {
@@ -334,7 +334,7 @@
       "split": "calibration",
       "svg_path": "circuits/5wf5ewhkhe/schematic.svg",
       "netlist_path": "circuits/5wf5ewhkhe/source.sp",
-      "publicationRevision": "20255",
+      "publicationRevision": "23389",
       "componentCount": 11
     },
     {
@@ -344,7 +344,7 @@
       "split": "calibration",
       "svg_path": "circuits/66fgy9aetr/schematic.svg",
       "netlist_path": "circuits/66fgy9aetr/source.sp",
-      "publicationRevision": "20077",
+      "publicationRevision": "26568",
       "componentCount": 48
     },
     {
@@ -354,7 +354,7 @@
       "split": "calibration",
       "svg_path": "circuits/68ntchd9dt/schematic.svg",
       "netlist_path": "circuits/68ntchd9dt/source.sp",
-      "publicationRevision": "19973",
+      "publicationRevision": "27733",
       "componentCount": 33
     },
     {
@@ -364,7 +364,7 @@
       "split": "calibration",
       "svg_path": "circuits/692zh3he43/schematic.svg",
       "netlist_path": "circuits/692zh3he43/source.sp",
-      "publicationRevision": "20265",
+      "publicationRevision": "23393",
       "componentCount": 19
     },
     {
@@ -374,7 +374,7 @@
       "split": "heldout",
       "svg_path": "circuits/6s67mqbxx9/schematic.svg",
       "netlist_path": "circuits/6s67mqbxx9/source.sp",
-      "publicationRevision": "19738",
+      "publicationRevision": "24032",
       "componentCount": 6
     },
     {
@@ -384,7 +384,7 @@
       "split": "heldout",
       "svg_path": "circuits/6ts54de36j/schematic.svg",
       "netlist_path": "circuits/6ts54de36j/source.sp",
-      "publicationRevision": "20120",
+      "publicationRevision": "26895",
       "componentCount": 35
     },
     {
@@ -394,7 +394,7 @@
       "split": "heldout",
       "svg_path": "circuits/6xt79thkaz/schematic.svg",
       "netlist_path": "circuits/6xt79thkaz/source.sp",
-      "publicationRevision": "20005",
+      "publicationRevision": "24039",
       "componentCount": 9
     },
     {
@@ -404,7 +404,7 @@
       "split": "calibration",
       "svg_path": "circuits/7cc2ta86dn/schematic.svg",
       "netlist_path": "circuits/7cc2ta86dn/source.sp",
-      "publicationRevision": "19970",
+      "publicationRevision": "27019",
       "componentCount": 20
     },
     {
@@ -414,7 +414,7 @@
       "split": "calibration",
       "svg_path": "circuits/7pr6335hec/schematic.svg",
       "netlist_path": "circuits/7pr6335hec/source.sp",
-      "publicationRevision": "19979",
+      "publicationRevision": "24111",
       "componentCount": 23
     },
     {
@@ -424,7 +424,7 @@
       "split": "calibration",
       "svg_path": "circuits/7s9jb9cjsw/schematic.svg",
       "netlist_path": "circuits/7s9jb9cjsw/source.sp",
-      "publicationRevision": "19814",
+      "publicationRevision": "26478",
       "componentCount": 36
     },
     {
@@ -434,7 +434,7 @@
       "split": "heldout",
       "svg_path": "circuits/7thj2tgy92/schematic.svg",
       "netlist_path": "circuits/7thj2tgy92/source.sp",
-      "publicationRevision": "19994",
+      "publicationRevision": "24128",
       "componentCount": 60
     },
     {
@@ -444,7 +444,7 @@
       "split": "heldout",
       "svg_path": "circuits/849btky2jj/schematic.svg",
       "netlist_path": "circuits/849btky2jj/source.sp",
-      "publicationRevision": "19737",
+      "publicationRevision": "26657",
       "componentCount": 26
     },
     {
@@ -454,7 +454,7 @@
       "split": "calibration",
       "svg_path": "circuits/8e6kw4e2mx/schematic.svg",
       "netlist_path": "circuits/8e6kw4e2mx/source.sp",
-      "publicationRevision": "20262",
+      "publicationRevision": "26586",
       "componentCount": 30
     },
     {
@@ -464,7 +464,7 @@
       "split": "calibration",
       "svg_path": "circuits/95w865a6s6/schematic.svg",
       "netlist_path": "circuits/95w865a6s6/source.sp",
-      "publicationRevision": "20008",
+      "publicationRevision": "27756",
       "componentCount": 13
     },
     {
@@ -474,7 +474,7 @@
       "split": "heldout",
       "svg_path": "circuits/999hff22kk/schematic.svg",
       "netlist_path": "circuits/999hff22kk/source.sp",
-      "publicationRevision": "20267",
+      "publicationRevision": "21862",
       "componentCount": 68
     },
     {
@@ -484,7 +484,7 @@
       "split": "heldout",
       "svg_path": "circuits/99ff9f3gd8/schematic.svg",
       "netlist_path": "circuits/99ff9f3gd8/source.sp",
-      "publicationRevision": "19987",
+      "publicationRevision": "24241",
       "componentCount": 43
     },
     {
@@ -494,7 +494,7 @@
       "split": "calibration",
       "svg_path": "circuits/9fc5kmqwrj/schematic.svg",
       "netlist_path": "circuits/9fc5kmqwrj/source.sp",
-      "publicationRevision": "19974",
+      "publicationRevision": "27653",
       "componentCount": 23
     },
     {
@@ -504,7 +504,7 @@
       "split": "calibration",
       "svg_path": "circuits/9gywtcdpjz/schematic.svg",
       "netlist_path": "circuits/9gywtcdpjz/source.sp",
-      "publicationRevision": "19995",
+      "publicationRevision": "24259",
       "componentCount": 24
     },
     {
@@ -514,7 +514,7 @@
       "split": "heldout",
       "svg_path": "circuits/9snpnsxfw5/schematic.svg",
       "netlist_path": "circuits/9snpnsxfw5/source.sp",
-      "publicationRevision": "20111",
+      "publicationRevision": "21888",
       "componentCount": 41
     },
     {
@@ -524,7 +524,7 @@
       "split": "calibration",
       "svg_path": "circuits/9v5v8kwejj/schematic.svg",
       "netlist_path": "circuits/9v5v8kwejj/source.sp",
-      "publicationRevision": "19830",
+      "publicationRevision": "27941",
       "componentCount": 53
     },
     {
@@ -534,7 +534,7 @@
       "split": "heldout",
       "svg_path": "circuits/9xztkm4qw2/schematic.svg",
       "netlist_path": "circuits/9xztkm4qw2/source.sp",
-      "publicationRevision": "20112",
+      "publicationRevision": "26727",
       "componentCount": 49
     },
     {
@@ -544,7 +544,7 @@
       "split": "calibration",
       "svg_path": "circuits/a6ckk6wzwr/schematic.svg",
       "netlist_path": "circuits/a6ckk6wzwr/source.sp",
-      "publicationRevision": "19781",
+      "publicationRevision": "27533",
       "componentCount": 22
     },
     {
@@ -554,7 +554,7 @@
       "split": "calibration",
       "svg_path": "circuits/aa4ebq9n2d/schematic.svg",
       "netlist_path": "circuits/aa4ebq9n2d/source.sp",
-      "publicationRevision": "20015",
+      "publicationRevision": "27538",
       "componentCount": 20
     },
     {
@@ -564,7 +564,7 @@
       "split": "calibration",
       "svg_path": "circuits/acdjkkewkz/schematic.svg",
       "netlist_path": "circuits/acdjkkewkz/source.sp",
-      "publicationRevision": "20022",
+      "publicationRevision": "24315",
       "componentCount": 13
     },
     {
@@ -574,7 +574,7 @@
       "split": "calibration",
       "svg_path": "circuits/af6prxthxw/schematic.svg",
       "netlist_path": "circuits/af6prxthxw/source.sp",
-      "publicationRevision": "20049",
+      "publicationRevision": "21923",
       "componentCount": 34
     },
     {
@@ -584,7 +584,7 @@
       "split": "calibration",
       "svg_path": "circuits/ahyysc6dhh/schematic.svg",
       "netlist_path": "circuits/ahyysc6dhh/source.sp",
-      "publicationRevision": "20026",
+      "publicationRevision": "24332",
       "componentCount": 23
     },
     {
@@ -594,7 +594,7 @@
       "split": "heldout",
       "svg_path": "circuits/as4bctx4hh/schematic.svg",
       "netlist_path": "circuits/as4bctx4hh/source.sp",
-      "publicationRevision": "20180",
+      "publicationRevision": "21945",
       "componentCount": 11
     },
     {
@@ -604,7 +604,7 @@
       "split": "heldout",
       "svg_path": "circuits/avtwmf4nh6/schematic.svg",
       "netlist_path": "circuits/avtwmf4nh6/source.sp",
-      "publicationRevision": "19740",
+      "publicationRevision": "24360",
       "componentCount": 8
     },
     {
@@ -614,7 +614,7 @@
       "split": "calibration",
       "svg_path": "circuits/b62ygtswx6/schematic.svg",
       "netlist_path": "circuits/b62ygtswx6/source.sp",
-      "publicationRevision": "20333",
+      "publicationRevision": "27099",
       "componentCount": 14
     },
     {
@@ -624,7 +624,7 @@
       "split": "calibration",
       "svg_path": "circuits/b9afqhsjzv/schematic.svg",
       "netlist_path": "circuits/b9afqhsjzv/source.sp",
-      "publicationRevision": "20171",
+      "publicationRevision": "21988",
       "componentCount": 69
     },
     {
@@ -634,7 +634,7 @@
       "split": "calibration",
       "svg_path": "circuits/bqvdxv2755/schematic.svg",
       "netlist_path": "circuits/bqvdxv2755/source.sp",
-      "publicationRevision": "20169",
+      "publicationRevision": "26514",
       "componentCount": 50
     },
     {
@@ -644,7 +644,7 @@
       "split": "calibration",
       "svg_path": "circuits/bsjc9sctvh/schematic.svg",
       "netlist_path": "circuits/bsjc9sctvh/source.sp",
-      "publicationRevision": "20144",
+      "publicationRevision": "23450",
       "componentCount": 12
     },
     {
@@ -654,7 +654,7 @@
       "split": "calibration",
       "svg_path": "circuits/bt5ky95brf/schematic.svg",
       "netlist_path": "circuits/bt5ky95brf/source.sp",
-      "publicationRevision": "20254",
+      "publicationRevision": "23451",
       "componentCount": 12
     },
     {
@@ -664,7 +664,7 @@
       "split": "calibration",
       "svg_path": "circuits/bxf9mf7gd2/schematic.svg",
       "netlist_path": "circuits/bxf9mf7gd2/source.sp",
-      "publicationRevision": "20192",
+      "publicationRevision": "27596",
       "componentCount": 30
     },
     {
@@ -674,7 +674,7 @@
       "split": "calibration",
       "svg_path": "circuits/c2mfcj6deb/schematic.svg",
       "netlist_path": "circuits/c2mfcj6deb/source.sp",
-      "publicationRevision": "20252",
+      "publicationRevision": "23453",
       "componentCount": 16
     },
     {
@@ -684,7 +684,7 @@
       "split": "calibration",
       "svg_path": "circuits/c6da49wpwt/schematic.svg",
       "netlist_path": "circuits/c6da49wpwt/source.sp",
-      "publicationRevision": "19988",
+      "publicationRevision": "24484",
       "componentCount": 49
     },
     {
@@ -694,7 +694,7 @@
       "split": "calibration",
       "svg_path": "circuits/cajmajkher/schematic.svg",
       "netlist_path": "circuits/cajmajkher/source.sp",
-      "publicationRevision": "20078",
+      "publicationRevision": "27341",
       "componentCount": 24
     },
     {
@@ -704,7 +704,7 @@
       "split": "heldout",
       "svg_path": "circuits/ck79hnz2xw/schematic.svg",
       "netlist_path": "circuits/ck79hnz2xw/source.sp",
-      "publicationRevision": "20094",
+      "publicationRevision": "26308",
       "componentCount": 28
     },
     {
@@ -714,7 +714,7 @@
       "split": "calibration",
       "svg_path": "circuits/cmbb75na5q/schematic.svg",
       "netlist_path": "circuits/cmbb75na5q/source.sp",
-      "publicationRevision": "20257",
+      "publicationRevision": "22088",
       "componentCount": 13
     },
     {
@@ -724,7 +724,7 @@
       "split": "heldout",
       "svg_path": "circuits/csjkb64ptc/schematic.svg",
       "netlist_path": "circuits/csjkb64ptc/source.sp",
-      "publicationRevision": "19989",
+      "publicationRevision": "24537",
       "componentCount": 34
     },
     {
@@ -734,7 +734,7 @@
       "split": "calibration",
       "svg_path": "circuits/czmmfvytar/schematic.svg",
       "netlist_path": "circuits/czmmfvytar/source.sp",
-      "publicationRevision": "20149",
+      "publicationRevision": "22108",
       "componentCount": 10
     },
     {
@@ -744,7 +744,7 @@
       "split": "calibration",
       "svg_path": "circuits/d8fvakcbjn/schematic.svg",
       "netlist_path": "circuits/d8fvakcbjn/source.sp",
-      "publicationRevision": "19811",
+      "publicationRevision": "24572",
       "componentCount": 22
     },
     {
@@ -754,7 +754,7 @@
       "split": "heldout",
       "svg_path": "circuits/dma8n9tykv/schematic.svg",
       "netlist_path": "circuits/dma8n9tykv/source.sp",
-      "publicationRevision": "20170",
+      "publicationRevision": "22158",
       "componentCount": 81
     },
     {
@@ -764,7 +764,7 @@
       "split": "calibration",
       "svg_path": "circuits/dyggxk29c4/schematic.svg",
       "netlist_path": "circuits/dyggxk29c4/source.sp",
-      "publicationRevision": "20261",
+      "publicationRevision": "23467",
       "componentCount": 17
     },
     {
@@ -774,7 +774,7 @@
       "split": "calibration",
       "svg_path": "circuits/e2gfbh8ef6/schematic.svg",
       "netlist_path": "circuits/e2gfbh8ef6/source.sp",
-      "publicationRevision": "20079",
+      "publicationRevision": "22191",
       "componentCount": 16
     },
     {
@@ -784,7 +784,7 @@
       "split": "heldout",
       "svg_path": "circuits/eas5ayethn/schematic.svg",
       "netlist_path": "circuits/eas5ayethn/source.sp",
-      "publicationRevision": "19779",
+      "publicationRevision": "24660",
       "componentCount": 13
     },
     {
@@ -794,7 +794,7 @@
       "split": "heldout",
       "svg_path": "circuits/ebfk2kbk8k/schematic.svg",
       "netlist_path": "circuits/ebfk2kbk8k/source.sp",
-      "publicationRevision": "20051",
+      "publicationRevision": "22213",
       "componentCount": 11
     },
     {
@@ -804,7 +804,7 @@
       "split": "heldout",
       "svg_path": "circuits/ed3pxrrc8z/schematic.svg",
       "netlist_path": "circuits/ed3pxrrc8z/source.sp",
-      "publicationRevision": "20050",
+      "publicationRevision": "27269",
       "componentCount": 13
     },
     {
@@ -814,7 +814,7 @@
       "split": "calibration",
       "svg_path": "circuits/efx8jakksk/schematic.svg",
       "netlist_path": "circuits/efx8jakksk/source.sp",
-      "publicationRevision": "19997",
+      "publicationRevision": "24678",
       "componentCount": 6
     },
     {
@@ -824,7 +824,7 @@
       "split": "heldout",
       "svg_path": "circuits/eknnafa6m2/schematic.svg",
       "netlist_path": "circuits/eknnafa6m2/source.sp",
-      "publicationRevision": "19996",
+      "publicationRevision": "24685",
       "componentCount": 27
     },
     {
@@ -834,7 +834,7 @@
       "split": "calibration",
       "svg_path": "circuits/em6qz3ztgc/schematic.svg",
       "netlist_path": "circuits/em6qz3ztgc/source.sp",
-      "publicationRevision": "19743",
+      "publicationRevision": "24687",
       "componentCount": 11
     },
     {
@@ -844,7 +844,7 @@
       "split": "heldout",
       "svg_path": "circuits/es22ayzew3/schematic.svg",
       "netlist_path": "circuits/es22ayzew3/source.sp",
-      "publicationRevision": "20153",
+      "publicationRevision": "27410",
       "componentCount": 35
     },
     {
@@ -854,7 +854,7 @@
       "split": "heldout",
       "svg_path": "circuits/ew5wyer3hg/schematic.svg",
       "netlist_path": "circuits/ew5wyer3hg/source.sp",
-      "publicationRevision": "20027",
+      "publicationRevision": "24714",
       "componentCount": 14
     },
     {
@@ -864,7 +864,7 @@
       "split": "calibration",
       "svg_path": "circuits/ez8xabkcfn/schematic.svg",
       "netlist_path": "circuits/ez8xabkcfn/source.sp",
-      "publicationRevision": "19731",
+      "publicationRevision": "24722",
       "componentCount": 34
     },
     {
@@ -874,7 +874,7 @@
       "split": "calibration",
       "svg_path": "circuits/f2q4w6yesr/schematic.svg",
       "netlist_path": "circuits/f2q4w6yesr/source.sp",
-      "publicationRevision": "20152",
+      "publicationRevision": "26237",
       "componentCount": 43
     },
     {
@@ -884,7 +884,7 @@
       "split": "calibration",
       "svg_path": "circuits/fmxzesg47y/schematic.svg",
       "netlist_path": "circuits/fmxzesg47y/source.sp",
-      "publicationRevision": "20119",
+      "publicationRevision": "27691",
       "componentCount": 39
     },
     {
@@ -894,7 +894,7 @@
       "split": "calibration",
       "svg_path": "circuits/fs89889q47/schematic.svg",
       "netlist_path": "circuits/fs89889q47/source.sp",
-      "publicationRevision": "20017",
+      "publicationRevision": "27536",
       "componentCount": 7
     },
     {
@@ -904,7 +904,7 @@
       "split": "calibration",
       "svg_path": "circuits/fszftcda44/schematic.svg",
       "netlist_path": "circuits/fszftcda44/source.sp",
-      "publicationRevision": "20095",
+      "publicationRevision": "22309",
       "componentCount": 21
     },
     {
@@ -914,7 +914,7 @@
       "split": "calibration",
       "svg_path": "circuits/fwh8wc37aj/schematic.svg",
       "netlist_path": "circuits/fwh8wc37aj/source.sp",
-      "publicationRevision": "20048",
+      "publicationRevision": "27896",
       "componentCount": 48
     },
     {
@@ -924,7 +924,7 @@
       "split": "heldout",
       "svg_path": "circuits/fxpjxwtwgq/schematic.svg",
       "netlist_path": "circuits/fxpjxwtwgq/source.sp",
-      "publicationRevision": "20024",
+      "publicationRevision": "24798",
       "componentCount": 8
     },
     {
@@ -934,7 +934,7 @@
       "split": "calibration",
       "svg_path": "circuits/g23knh4ppd/schematic.svg",
       "netlist_path": "circuits/g23knh4ppd/source.sp",
-      "publicationRevision": "20093",
+      "publicationRevision": "27767",
       "componentCount": 76
     },
     {
@@ -944,7 +944,7 @@
       "split": "calibration",
       "svg_path": "circuits/g4bqw33rzg/schematic.svg",
       "netlist_path": "circuits/g4bqw33rzg/source.sp",
-      "publicationRevision": "19813",
+      "publicationRevision": "27655",
       "componentCount": 48
     },
     {
@@ -954,7 +954,7 @@
       "split": "calibration",
       "svg_path": "circuits/g6b58gnemm/schematic.svg",
       "netlist_path": "circuits/g6b58gnemm/source.sp",
-      "publicationRevision": "20166",
+      "publicationRevision": "26520",
       "componentCount": 40
     },
     {
@@ -964,7 +964,7 @@
       "split": "heldout",
       "svg_path": "circuits/gv7amdyd6h/schematic.svg",
       "netlist_path": "circuits/gv7amdyd6h/source.sp",
-      "publicationRevision": "20194",
+      "publicationRevision": "22372",
       "componentCount": 11
     },
     {
@@ -974,7 +974,7 @@
       "split": "heldout",
       "svg_path": "circuits/gw67crty84/schematic.svg",
       "netlist_path": "circuits/gw67crty84/source.sp",
-      "publicationRevision": "20002",
+      "publicationRevision": "26473",
       "componentCount": 29
     },
     {
@@ -984,7 +984,7 @@
       "split": "heldout",
       "svg_path": "circuits/gwgpte67qy/schematic.svg",
       "netlist_path": "circuits/gwgpte67qy/source.sp",
-      "publicationRevision": "20151",
+      "publicationRevision": "22377",
       "componentCount": 23
     },
     {
@@ -994,7 +994,7 @@
       "split": "heldout",
       "svg_path": "circuits/gx36d3sre9/schematic.svg",
       "netlist_path": "circuits/gx36d3sre9/source.sp",
-      "publicationRevision": "20168",
+      "publicationRevision": "22378",
       "componentCount": 8
     },
     {
@@ -1004,7 +1004,7 @@
       "split": "heldout",
       "svg_path": "circuits/gxd649xhyz/schematic.svg",
       "netlist_path": "circuits/gxd649xhyz/source.sp",
-      "publicationRevision": "20253",
+      "publicationRevision": "23503",
       "componentCount": 12
     },
     {
@@ -1014,7 +1014,7 @@
       "split": "calibration",
       "svg_path": "circuits/h62eggn8da/schematic.svg",
       "netlist_path": "circuits/h62eggn8da/source.sp",
-      "publicationRevision": "19991",
+      "publicationRevision": "24881",
       "componentCount": 18
     },
     {
@@ -1024,7 +1024,7 @@
       "split": "calibration",
       "svg_path": "circuits/hxakhrwq8b/schematic.svg",
       "netlist_path": "circuits/hxakhrwq8b/source.sp",
-      "publicationRevision": "20046",
+      "publicationRevision": "22446",
       "componentCount": 16
     },
     {
@@ -1034,7 +1034,7 @@
       "split": "calibration",
       "svg_path": "circuits/hybpj2xpxz/schematic.svg",
       "netlist_path": "circuits/hybpj2xpxz/source.sp",
-      "publicationRevision": "20250",
+      "publicationRevision": "23516",
       "componentCount": 11
     },
     {
@@ -1044,7 +1044,7 @@
       "split": "calibration",
       "svg_path": "circuits/jegtjt8282/schematic.svg",
       "netlist_path": "circuits/jegtjt8282/source.sp",
-      "publicationRevision": "20003",
+      "publicationRevision": "27393",
       "componentCount": 21
     },
     {
@@ -1054,7 +1054,7 @@
       "split": "heldout",
       "svg_path": "circuits/jheembvda7/schematic.svg",
       "netlist_path": "circuits/jheembvda7/source.sp",
-      "publicationRevision": "20108",
+      "publicationRevision": "27027",
       "componentCount": 17
     },
     {
@@ -1064,7 +1064,7 @@
       "split": "calibration",
       "svg_path": "circuits/jpqq8zh7r4/schematic.svg",
       "netlist_path": "circuits/jpqq8zh7r4/source.sp",
-      "publicationRevision": "20247",
+      "publicationRevision": "22497",
       "componentCount": 15
     },
     {
@@ -1074,7 +1074,7 @@
       "split": "calibration",
       "svg_path": "circuits/jqy8y3rbea/schematic.svg",
       "netlist_path": "circuits/jqy8y3rbea/source.sp",
-      "publicationRevision": "19828",
+      "publicationRevision": "27562",
       "componentCount": 46
     },
     {
@@ -1084,7 +1084,7 @@
       "split": "calibration",
       "svg_path": "circuits/k62rb9a48j/schematic.svg",
       "netlist_path": "circuits/k62rb9a48j/source.sp",
-      "publicationRevision": "20016",
+      "publicationRevision": "27534",
       "componentCount": 7
     },
     {
@@ -1094,7 +1094,7 @@
       "split": "heldout",
       "svg_path": "circuits/kb4e9zkggp/schematic.svg",
       "netlist_path": "circuits/kb4e9zkggp/source.sp",
-      "publicationRevision": "19739",
+      "publicationRevision": "25060",
       "componentCount": 6
     },
     {
@@ -1104,7 +1104,7 @@
       "split": "calibration",
       "svg_path": "circuits/kfgn8chf6f/schematic.svg",
       "netlist_path": "circuits/kfgn8chf6f/source.sp",
-      "publicationRevision": "20029",
+      "publicationRevision": "25074",
       "componentCount": 16
     },
     {
@@ -1114,7 +1114,7 @@
       "split": "heldout",
       "svg_path": "circuits/kmfmh2rzsa/schematic.svg",
       "netlist_path": "circuits/kmfmh2rzsa/source.sp",
-      "publicationRevision": "20249",
+      "publicationRevision": "23537",
       "componentCount": 13
     },
     {
@@ -1124,7 +1124,7 @@
       "split": "calibration",
       "svg_path": "circuits/kphd35kje3/schematic.svg",
       "netlist_path": "circuits/kphd35kje3/source.sp",
-      "publicationRevision": "20191",
+      "publicationRevision": "26519",
       "componentCount": 13
     },
     {
@@ -1134,7 +1134,7 @@
       "split": "calibration",
       "svg_path": "circuits/kx43x4aqja/schematic.svg",
       "netlist_path": "circuits/kx43x4aqja/source.sp",
-      "publicationRevision": "19783",
+      "publicationRevision": "25115",
       "componentCount": 14
     },
     {
@@ -1144,7 +1144,7 @@
       "split": "calibration",
       "svg_path": "circuits/kyhv8fvjsj/schematic.svg",
       "netlist_path": "circuits/kyhv8fvjsj/source.sp",
-      "publicationRevision": "20121",
+      "publicationRevision": "27120",
       "componentCount": 33
     },
     {
@@ -1154,7 +1154,7 @@
       "split": "calibration",
       "svg_path": "circuits/matsq7hcfe/schematic.svg",
       "netlist_path": "circuits/matsq7hcfe/source.sp",
-      "publicationRevision": "20001",
+      "publicationRevision": "27565",
       "componentCount": 36
     },
     {
@@ -1164,7 +1164,7 @@
       "split": "calibration",
       "svg_path": "circuits/mfc7b6mnqw/schematic.svg",
       "netlist_path": "circuits/mfc7b6mnqw/source.sp",
-      "publicationRevision": "19772",
+      "publicationRevision": "25151",
       "componentCount": 13
     },
     {
@@ -1174,7 +1174,7 @@
       "split": "heldout",
       "svg_path": "circuits/mpddw4ksfx/schematic.svg",
       "netlist_path": "circuits/mpddw4ksfx/source.sp",
-      "publicationRevision": "20006",
+      "publicationRevision": "25170",
       "componentCount": 5
     },
     {
@@ -1184,7 +1184,7 @@
       "split": "heldout",
       "svg_path": "circuits/mqjms3695f/schematic.svg",
       "netlist_path": "circuits/mqjms3695f/source.sp",
-      "publicationRevision": "20014",
+      "publicationRevision": "25174",
       "componentCount": 23
     },
     {
@@ -1194,7 +1194,7 @@
       "split": "heldout",
       "svg_path": "circuits/mqqfbj7x4j/schematic.svg",
       "netlist_path": "circuits/mqqfbj7x4j/source.sp",
-      "publicationRevision": "20047",
+      "publicationRevision": "27599",
       "componentCount": 29
     },
     {
@@ -1204,7 +1204,7 @@
       "split": "calibration",
       "svg_path": "circuits/mt4kjh8n8p/schematic.svg",
       "netlist_path": "circuits/mt4kjh8n8p/source.sp",
-      "publicationRevision": "19771",
+      "publicationRevision": "25182",
       "componentCount": 10
     },
     {
@@ -1214,7 +1214,7 @@
       "split": "calibration",
       "svg_path": "circuits/mtchec4xdp/schematic.svg",
       "netlist_path": "circuits/mtchec4xdp/source.sp",
-      "publicationRevision": "20066",
+      "publicationRevision": "26259",
       "componentCount": 14
     },
     {
@@ -1224,7 +1224,7 @@
       "split": "calibration",
       "svg_path": "circuits/nbsbj8q4sx/schematic.svg",
       "netlist_path": "circuits/nbsbj8q4sx/source.sp",
-      "publicationRevision": "20110",
+      "publicationRevision": "27436",
       "componentCount": 40
     },
     {
@@ -1234,7 +1234,7 @@
       "split": "calibration",
       "svg_path": "circuits/nc6yh3h2fz/schematic.svg",
       "netlist_path": "circuits/nc6yh3h2fz/source.sp",
-      "publicationRevision": "19983",
+      "publicationRevision": "25220",
       "componentCount": 36
     },
     {
@@ -1244,7 +1244,7 @@
       "split": "heldout",
       "svg_path": "circuits/nqmdjx54je/schematic.svg",
       "netlist_path": "circuits/nqmdjx54je/source.sp",
-      "publicationRevision": "20007",
+      "publicationRevision": "26314",
       "componentCount": 7
     },
     {
@@ -1254,7 +1254,7 @@
       "split": "heldout",
       "svg_path": "circuits/p9bz9wztf9/schematic.svg",
       "netlist_path": "circuits/p9bz9wztf9/source.sp",
-      "publicationRevision": "19776",
+      "publicationRevision": "26893",
       "componentCount": 31
     },
     {
@@ -1264,7 +1264,7 @@
       "split": "calibration",
       "svg_path": "circuits/pg6tmhcs6f/schematic.svg",
       "netlist_path": "circuits/pg6tmhcs6f/source.sp",
-      "publicationRevision": "19730",
+      "publicationRevision": "25324",
       "componentCount": 29
     },
     {
@@ -1274,7 +1274,7 @@
       "split": "calibration",
       "svg_path": "circuits/pkkee9vv99/schematic.svg",
       "netlist_path": "circuits/pkkee9vv99/source.sp",
-      "publicationRevision": "19729",
+      "publicationRevision": "25339",
       "componentCount": 28
     },
     {
@@ -1284,7 +1284,7 @@
       "split": "heldout",
       "svg_path": "circuits/pphnxrdqvt/schematic.svg",
       "netlist_path": "circuits/pphnxrdqvt/source.sp",
-      "publicationRevision": "20251",
+      "publicationRevision": "23563",
       "componentCount": 10
     },
     {
@@ -1294,7 +1294,7 @@
       "split": "calibration",
       "svg_path": "circuits/ppzgs289t8/schematic.svg",
       "netlist_path": "circuits/ppzgs289t8/source.sp",
-      "publicationRevision": "19744",
+      "publicationRevision": "25345",
       "componentCount": 9
     },
     {
@@ -1304,7 +1304,7 @@
       "split": "calibration",
       "svg_path": "circuits/q44rkdkb5b/schematic.svg",
       "netlist_path": "circuits/q44rkdkb5b/source.sp",
-      "publicationRevision": "19671",
+      "publicationRevision": "26513",
       "componentCount": 21
     },
     {
@@ -1314,7 +1314,7 @@
       "split": "calibration",
       "svg_path": "circuits/qcrn79g3p6/schematic.svg",
       "netlist_path": "circuits/qcrn79g3p6/source.sp",
-      "publicationRevision": "19981",
+      "publicationRevision": "27708",
       "componentCount": 14
     },
     {
@@ -1324,7 +1324,7 @@
       "split": "calibration",
       "svg_path": "circuits/qqmx3ykz9k/schematic.svg",
       "netlist_path": "circuits/qqmx3ykz9k/source.sp",
-      "publicationRevision": "19831",
+      "publicationRevision": "26091",
       "componentCount": 48
     },
     {
@@ -1334,7 +1334,7 @@
       "split": "calibration",
       "svg_path": "circuits/r7vkzn6fsw/schematic.svg",
       "netlist_path": "circuits/r7vkzn6fsw/source.sp",
-      "publicationRevision": "20263",
+      "publicationRevision": "22851",
       "componentCount": 12
     },
     {
@@ -1344,7 +1344,7 @@
       "split": "calibration",
       "svg_path": "circuits/rqzprbrwkm/schematic.svg",
       "netlist_path": "circuits/rqzprbrwkm/source.sp",
-      "publicationRevision": "20268",
+      "publicationRevision": "22882",
       "componentCount": 44
     },
     {
@@ -1354,7 +1354,7 @@
       "split": "calibration",
       "svg_path": "circuits/s5rbxwx9e9/schematic.svg",
       "netlist_path": "circuits/s5rbxwx9e9/source.sp",
-      "publicationRevision": "20258",
+      "publicationRevision": "22900",
       "componentCount": 9
     },
     {
@@ -1364,7 +1364,7 @@
       "split": "calibration",
       "svg_path": "circuits/sahr77a4gy/schematic.svg",
       "netlist_path": "circuits/sahr77a4gy/source.sp",
-      "publicationRevision": "20148",
+      "publicationRevision": "22921",
       "componentCount": 6
     },
     {
@@ -1374,7 +1374,7 @@
       "split": "calibration",
       "svg_path": "circuits/sehfgg32ds/schematic.svg",
       "netlist_path": "circuits/sehfgg32ds/source.sp",
-      "publicationRevision": "20028",
+      "publicationRevision": "25552",
       "componentCount": 14
     },
     {
@@ -1384,7 +1384,7 @@
       "split": "calibration",
       "svg_path": "circuits/sg65pkwcpw/schematic.svg",
       "netlist_path": "circuits/sg65pkwcpw/source.sp",
-      "publicationRevision": "19725",
+      "publicationRevision": "25556",
       "componentCount": 14
     },
     {
@@ -1394,7 +1394,7 @@
       "split": "calibration",
       "svg_path": "circuits/spwxvnh8hg/schematic.svg",
       "netlist_path": "circuits/spwxvnh8hg/source.sp",
-      "publicationRevision": "20092",
+      "publicationRevision": "22949",
       "componentCount": 42
     },
     {
@@ -1404,7 +1404,7 @@
       "split": "heldout",
       "svg_path": "circuits/ss2hsg8c7j/schematic.svg",
       "netlist_path": "circuits/ss2hsg8c7j/source.sp",
-      "publicationRevision": "20096",
+      "publicationRevision": "27696",
       "componentCount": 15
     },
     {
@@ -1414,7 +1414,7 @@
       "split": "calibration",
       "svg_path": "circuits/ss9zaskdma/schematic.svg",
       "netlist_path": "circuits/ss9zaskdma/source.sp",
-      "publicationRevision": "19967",
+      "publicationRevision": "27056",
       "componentCount": 25
     },
     {
@@ -1424,7 +1424,7 @@
       "split": "calibration",
       "svg_path": "circuits/szk7cnh3hq/schematic.svg",
       "netlist_path": "circuits/szk7cnh3hq/source.sp",
-      "publicationRevision": "20260",
+      "publicationRevision": "27123",
       "componentCount": 19
     },
     {
@@ -1434,7 +1434,7 @@
       "split": "calibration",
       "svg_path": "circuits/t3j9dvy3q8/schematic.svg",
       "netlist_path": "circuits/t3j9dvy3q8/source.sp",
-      "publicationRevision": "20266",
+      "publicationRevision": "22970",
       "componentCount": 51
     },
     {
@@ -1444,7 +1444,7 @@
       "split": "heldout",
       "svg_path": "circuits/t3mdpddxdp/schematic.svg",
       "netlist_path": "circuits/t3mdpddxdp/source.sp",
-      "publicationRevision": "19674",
+      "publicationRevision": "25596",
       "componentCount": 12
     },
     {
@@ -1454,7 +1454,7 @@
       "split": "calibration",
       "svg_path": "circuits/tbydm3sf99/schematic.svg",
       "netlist_path": "circuits/tbydm3sf99/source.sp",
-      "publicationRevision": "20067",
+      "publicationRevision": "26536",
       "componentCount": 30
     },
     {
@@ -1464,7 +1464,7 @@
       "split": "calibration",
       "svg_path": "circuits/td6fsm4ach/schematic.svg",
       "netlist_path": "circuits/td6fsm4ach/source.sp",
-      "publicationRevision": "19977",
+      "publicationRevision": "25623",
       "componentCount": 45
     },
     {
@@ -1474,7 +1474,7 @@
       "split": "calibration",
       "svg_path": "circuits/va2326fmq3/schematic.svg",
       "netlist_path": "circuits/va2326fmq3/source.sp",
-      "publicationRevision": "20025",
+      "publicationRevision": "25689",
       "componentCount": 5
     },
     {
@@ -1484,7 +1484,7 @@
       "split": "calibration",
       "svg_path": "circuits/varchfngzy/schematic.svg",
       "netlist_path": "circuits/varchfngzy/source.sp",
-      "publicationRevision": "20019",
+      "publicationRevision": "25693",
       "componentCount": 10
     },
     {
@@ -1494,7 +1494,7 @@
       "split": "calibration",
       "svg_path": "circuits/vvn5byt2g5/schematic.svg",
       "netlist_path": "circuits/vvn5byt2g5/source.sp",
-      "publicationRevision": "19978",
+      "publicationRevision": "26676",
       "componentCount": 20
     },
     {
@@ -1504,7 +1504,7 @@
       "split": "heldout",
       "svg_path": "circuits/w8xmtjc9ky/schematic.svg",
       "netlist_path": "circuits/w8xmtjc9ky/source.sp",
-      "publicationRevision": "19993",
+      "publicationRevision": "25765",
       "componentCount": 10
     },
     {
@@ -1514,7 +1514,7 @@
       "split": "calibration",
       "svg_path": "circuits/westxcef83/schematic.svg",
       "netlist_path": "circuits/westxcef83/source.sp",
-      "publicationRevision": "20020",
+      "publicationRevision": "26485",
       "componentCount": 9
     },
     {
@@ -1524,7 +1524,7 @@
       "split": "calibration",
       "svg_path": "circuits/whhjxs27rb/schematic.svg",
       "netlist_path": "circuits/whhjxs27rb/source.sp",
-      "publicationRevision": "20023",
+      "publicationRevision": "26284",
       "componentCount": 14
     },
     {
@@ -1534,7 +1534,7 @@
       "split": "calibration",
       "svg_path": "circuits/wk9n5bgqwq/schematic.svg",
       "netlist_path": "circuits/wk9n5bgqwq/source.sp",
-      "publicationRevision": "20030",
+      "publicationRevision": "25795",
       "componentCount": 9
     },
     {
@@ -1544,7 +1544,7 @@
       "split": "calibration",
       "svg_path": "circuits/wztfknp44v/schematic.svg",
       "netlist_path": "circuits/wztfknp44v/source.sp",
-      "publicationRevision": "20097",
+      "publicationRevision": "26401",
       "componentCount": 34
     },
     {
@@ -1554,7 +1554,7 @@
       "split": "calibration",
       "svg_path": "circuits/x4tz4hy46m/schematic.svg",
       "netlist_path": "circuits/x4tz4hy46m/source.sp",
-      "publicationRevision": "19976",
+      "publicationRevision": "25834",
       "componentCount": 33
     },
     {
@@ -1564,7 +1564,7 @@
       "split": "calibration",
       "svg_path": "circuits/x75q6ba938/schematic.svg",
       "netlist_path": "circuits/x75q6ba938/source.sp",
-      "publicationRevision": "19982",
+      "publicationRevision": "25841",
       "componentCount": 30
     },
     {
@@ -1574,7 +1574,7 @@
       "split": "calibration",
       "svg_path": "circuits/x7wr36szy7/schematic.svg",
       "netlist_path": "circuits/x7wr36szy7/source.sp",
-      "publicationRevision": "19778",
+      "publicationRevision": "27644",
       "componentCount": 10
     },
     {
@@ -1584,7 +1584,7 @@
       "split": "heldout",
       "svg_path": "circuits/xbgk9x4qcy/schematic.svg",
       "netlist_path": "circuits/xbgk9x4qcy/source.sp",
-      "publicationRevision": "20011",
+      "publicationRevision": "25852",
       "componentCount": 24
     },
     {
@@ -1594,7 +1594,7 @@
       "split": "heldout",
       "svg_path": "circuits/xnjc69vr35/schematic.svg",
       "netlist_path": "circuits/xnjc69vr35/source.sp",
-      "publicationRevision": "19809",
+      "publicationRevision": "26980",
       "componentCount": 8
     },
     {
@@ -1604,7 +1604,7 @@
       "split": "calibration",
       "svg_path": "circuits/xxypmratch/schematic.svg",
       "netlist_path": "circuits/xxypmratch/source.sp",
-      "publicationRevision": "19986",
+      "publicationRevision": "25902",
       "componentCount": 57
     },
     {
@@ -1614,7 +1614,7 @@
       "split": "calibration",
       "svg_path": "circuits/y79rxtyrc6/schematic.svg",
       "netlist_path": "circuits/y79rxtyrc6/source.sp",
-      "publicationRevision": "20264",
+      "publicationRevision": "23246",
       "componentCount": 15
     },
     {
@@ -1624,7 +1624,7 @@
       "split": "calibration",
       "svg_path": "circuits/yajjatd5ba/schematic.svg",
       "netlist_path": "circuits/yajjatd5ba/source.sp",
-      "publicationRevision": "20000",
+      "publicationRevision": "27594",
       "componentCount": 30
     },
     {
@@ -1634,7 +1634,7 @@
       "split": "calibration",
       "svg_path": "circuits/yc6xcd7ert/schematic.svg",
       "netlist_path": "circuits/yc6xcd7ert/source.sp",
-      "publicationRevision": "20269",
+      "publicationRevision": "23263",
       "componentCount": 30
     },
     {
@@ -1644,7 +1644,7 @@
       "split": "calibration",
       "svg_path": "circuits/yvx5ag5p47/schematic.svg",
       "netlist_path": "circuits/yvx5ag5p47/source.sp",
-      "publicationRevision": "19808",
+      "publicationRevision": "25966",
       "componentCount": 38
     },
     {
@@ -1654,7 +1654,7 @@
       "split": "heldout",
       "svg_path": "circuits/zv2a26bzbe/schematic.svg",
       "netlist_path": "circuits/zv2a26bzbe/source.sp",
-      "publicationRevision": "20021",
+      "publicationRevision": "26036",
       "componentCount": 5
     },
     {
@@ -1664,7 +1664,7 @@
       "split": "heldout",
       "svg_path": "circuits/zvgqph4z5j/schematic.svg",
       "netlist_path": "circuits/zvgqph4z5j/source.sp",
-      "publicationRevision": "19984",
+      "publicationRevision": "26039",
       "componentCount": 43
     }
   ]

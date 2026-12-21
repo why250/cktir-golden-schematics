@@ -1,38 +1,32 @@
-# cktir-flow Golden Calibration Dashboard (`HEALTHY`)
+# cktir-flow Golden Calibration Dashboard (`ALERT`)
 
-- **Timestamp (UTC)**: `2026-12-16T08:01:25Z`
-- **cktir-flow**: `v0.18.3` | **Corpus SHA**: `5e6a6f0` | **Accepted CC0 Circuits**: `165` (`cal=115`, `heldout=49`)
+- **Timestamp (UTC)**: `2026-12-21T14:33:19Z`
+- **cktir-flow**: `v0.25.0` | **Corpus SHA**: `bda9585` | **Accepted CC0 Circuits**: `165` (`cal=115`, `heldout=49`)
 
 ## Split Summary
 
 | Split | Pairs | Pairwise Accuracy | Inversion Rate | Mean Gap (`G - F`) |
 | :--- | ---: | ---: | ---: | ---: |
-| **Calibration (70%)** | 115 | 90.4% (—) | 22.6% (—) | +15.06 (—) |
-| **Held-Out (30%)** | 49 | **91.8%** (—) | **16.3%** (—) | **+20.31** (—) |
+| **Calibration (70%)** | 115 | 88.7% (-1.7%) | 27.0% (+4.4%) | +13.92 (-1.14) |
+| **Held-Out (30%)** | 49 | **93.9%** (+2.0%) | **20.4%** (+4.1%) | **+16.89** (-3.42) |
 
 ## Trigger Status
 
 - `corpus_growth`: `False` (delta `+0`)
-- `inversion_alert`: `False` (threshold `> 20%`)
-- `regression_alert`: `False` (acc drop `+0.0%`, gap worsen `+0.00`)
+- `inversion_alert`: `True` (threshold `> 20%`)
+- `regression_alert`: `True` (acc drop `-2.0%`, gap worsen `+3.42`)
 
 ## Held-Out Mean Feature Deltas (`feat(F) - feat(G)`)
 
 | Feature | Mean Delta |
 | :--- | ---: |
-| `area_utilization` | -0.1083 |
-| `aspect_ratio` | +0.1889 |
-| `local_stub_ratio` | +0.2472 |
-| `symmetry_alignment` | -0.0125 |
+| `area_utilization` | -0.0866 |
+| `aspect_ratio` | +0.1054 |
+| `local_stub_ratio` | +0.2831 |
+| `symmetry_alignment` | -0.0300 |
 | `terminal_departures` | -1.2449 |
 | `text_clipping` | +0.0000 |
-| `text_overlaps` | +0.0612 |
-| `wire_bends_per_net` | +1.7068 |
-| `wire_crossings_per_net` | +1.0274 |
-| `wire_len_per_net` | +476.7371 |
-
-## Top Held-Out Inversion Cases
-
-| Circuit | Golden | Flow | Gap |
-| :--- | ---: | ---: | ---: |
-| `999hff22kk` | 33.4 | 87.8 | -54.43 |
+| `text_overlaps` | +0.0816 |
+| `wire_bends_per_net` | +1.3830 |
+| `wire_crossings_per_net` | +0.8644 |
+| `wire_len_per_net` | +376.2490 |

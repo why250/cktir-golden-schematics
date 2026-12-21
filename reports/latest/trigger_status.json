@@ -1,13 +1,16 @@
 {
-  "timestamp": "2026-12-16T08:01:25Z",
-  "cktir_flow_version": "0.18.3",
-  "corpus_sha": "5e6a6f0",
+  "timestamp": "2026-12-21T14:33:19Z",
+  "cktir_flow_version": "0.25.0",
+  "corpus_sha": "bda9585",
   "corpus_growth": false,
-  "inversion_alert": false,
-  "regression_alert": false,
-  "any_alert": false,
+  "inversion_alert": true,
+  "regression_alert": true,
+  "any_alert": true,
   "delta_accepted_circuits": 0,
-  "heldout_acc_drop": 0.0,
-  "heldout_gap_worsen": 0.0,
-  "reasons": []
+  "heldout_acc_drop": -0.0204,
+  "heldout_gap_worsen": 3.42,
+  "reasons": [
+    "inversion_alert: heldout inversion_rate=20.4% > 20.0%",
+    "regression_alert: heldout acc_drop=-2.0%, gap_worsen=+3.42"
+  ]
 }

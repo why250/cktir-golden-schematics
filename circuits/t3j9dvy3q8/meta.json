@@ -13,7 +13,7 @@
   "verified": true,
   "netlistable": true,
   "simVerified": true,
-  "publicationRevision": "20266",
+  "publicationRevision": "22970",
   "previewRevision": "21041f5c54c7f248c4daa4d632900702665d1ee5046999cd8760cd4f0ca8ba08",
   "svg": "schematic.svg",
   "netlist": "source.sp",
