@@ -1,0 +1,45 @@
+name: Export Native Xschem Reference SVGs (IIC-OSIC-TOOLS)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: native-xschem-export
+  cancel-in-progress: false
+
+jobs:
+  export-native-xschem:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Free runner disk space for IIC-OSIC-TOOLS image
+        run: |
+          sudo rm -rf /usr/share/dotnet /opt/ghc /usr/local/lib/android /opt/hostedtoolcache/CodeQL
+          df -h
+
+      - name: Checkout golden corpus
+        uses: actions/checkout@v4
+
+      - name: Run native xschem SVG & SPICE export inside hpretl/iic-osic-tools
+        run: |
+          docker run --rm \
+            -v "${{ github.workspace }}:/work" \
+            -w /work \
+            hpretl/iic-osic-tools:latest \
+            bash -lc "python3 /work/scripts/export_native_xschem.py /work"
+
+      - name: Fix file ownership & commit updated native reference SVGs
+        run: |
+          sudo chown -R "$(id -u):$(id -g)" cmos_pdk cmos_pdk_manifest.json
+          if [ -n "$(git status --porcelain cmos_pdk cmos_pdk_manifest.json)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "github-actions[bot]@users.noreply.github.com"
+            git add cmos_pdk cmos_pdk_manifest.json
+            git commit -m "feat(corpus): refresh Tier-A cmos_pdk reference.svg via native Xschem (IIC-OSIC-TOOLS)"
+            git push
+          else
+            echo "No native Xschem changes to commit."
+          fi
