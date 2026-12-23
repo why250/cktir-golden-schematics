@@ -1,0 +1,12 @@
+{
+  "tier": "A",
+  "circuit_id": "gf180_por_schmitt",
+  "pdk": "gf180mcu",
+  "topology": "3.3V Schmitt Trigger Inverter",
+  "license": "Apache-2.0",
+  "upstream_repo": "RTimothyEdwards/gf180mcu_ocd_ip__por",
+  "upstream_commit": "a6f16be7c509820f2bd50f7ac517edb58cf8a3f2",
+  "sch_path": "xschem/por_3v3_schmitt_inv.sch",
+  "source_url": "https://raw.githubusercontent.com/RTimothyEdwards/gf180mcu_ocd_ip__por/a6f16be7c509820f2bd50f7ac517edb58cf8a3f2/xschem/por_3v3_schmitt_inv.sch",
+  "verified_at": "2026-12-23T09:49:01Z"
+}

@@ -1,0 +1,12 @@
+{
+  "tier": "A",
+  "circuit_id": "sky130_ota_5t",
+  "pdk": "sky130",
+  "topology": "5T OTA",
+  "license": "Apache-2.0",
+  "upstream_repo": "mole99/sky130_leo_ip__ota5t",
+  "upstream_commit": "7c2cd7a68db53ce5ba928d368c51bcd770df820c",
+  "sch_path": "xschem/sky130_leo_ip__ota5t.sch",
+  "source_url": "https://raw.githubusercontent.com/mole99/sky130_leo_ip__ota5t/7c2cd7a68db53ce5ba928d368c51bcd770df820c/xschem/sky130_leo_ip__ota5t.sch",
+  "verified_at": "2026-12-23T09:49:01Z"
+}

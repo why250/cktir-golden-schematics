@@ -1,0 +1,12 @@
+{
+  "tier": "A",
+  "circuit_id": "sky130_ldo_1v8",
+  "pdk": "sky130",
+  "topology": "1.8V LDO Regulator",
+  "license": "Apache-2.0",
+  "upstream_repo": "AlexMenu/sky130_am_ip__ldo_01v8",
+  "upstream_commit": "8c6ced9881799b4ed3786e67e6830cc2b0730458",
+  "sch_path": "xschem/sky130_am_ip__ldo_01v8.sch",
+  "source_url": "https://raw.githubusercontent.com/AlexMenu/sky130_am_ip__ldo_01v8/8c6ced9881799b4ed3786e67e6830cc2b0730458/xschem/sky130_am_ip__ldo_01v8.sch",
+  "verified_at": "2026-12-23T09:49:01Z"
+}

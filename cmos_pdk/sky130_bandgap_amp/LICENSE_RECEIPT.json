@@ -1,0 +1,12 @@
+{
+  "tier": "A",
+  "circuit_id": "sky130_bandgap_amp",
+  "pdk": "sky130",
+  "topology": "Bandgap Error Amplifier",
+  "license": "Apache-2.0",
+  "upstream_repo": "johnkustin/bandgapReferenceCircuit",
+  "upstream_commit": "7f9bb8bf0318db0888ac9a0bc881b0f2f36ea06b",
+  "sch_path": "schematics/amplifier_with_bias_current.sch",
+  "source_url": "https://raw.githubusercontent.com/johnkustin/bandgapReferenceCircuit/7f9bb8bf0318db0888ac9a0bc881b0f2f36ea06b/schematics/amplifier_with_bias_current.sch",
+  "verified_at": "2026-12-23T09:49:01Z"
+}

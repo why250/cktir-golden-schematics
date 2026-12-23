@@ -1,0 +1,12 @@
+{
+  "tier": "A",
+  "circuit_id": "sky130_adc_12bit",
+  "pdk": "sky130",
+  "topology": "12-Bit 3.3V SAR ADC",
+  "license": "Apache-2.0",
+  "upstream_repo": "chipfoundry/sky130_ef_ip__adc3v_12bit",
+  "upstream_commit": "6c1a2fd41cf2676155134fc76f3e8d9556b312ff",
+  "sch_path": "xschem/sky130_ef_ip__adc3v_12bit.sch",
+  "source_url": "https://raw.githubusercontent.com/chipfoundry/sky130_ef_ip__adc3v_12bit/6c1a2fd41cf2676155134fc76f3e8d9556b312ff/xschem/sky130_ef_ip__adc3v_12bit.sch",
+  "verified_at": "2026-12-23T09:49:01Z"
+}

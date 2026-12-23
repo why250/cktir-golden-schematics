@@ -1,0 +1,12 @@
+{
+  "tier": "A",
+  "circuit_id": "gf180_bandgap_core",
+  "pdk": "gf180mcu",
+  "topology": "Precision Bandgap Core",
+  "license": "Apache-2.0",
+  "upstream_repo": "jonahsaunders/gf180mcu_jonah_saunders_ip__bandgap",
+  "upstream_commit": "1ca83aab8f73ae0d661eb730c394a03c368d213c",
+  "sch_path": "Bandgap_Core.sch",
+  "source_url": "https://raw.githubusercontent.com/jonahsaunders/gf180mcu_jonah_saunders_ip__bandgap/1ca83aab8f73ae0d661eb730c394a03c368d213c/Bandgap_Core.sch",
+  "verified_at": "2026-12-23T09:49:01Z"
+}

@@ -1,0 +1,12 @@
+{
+  "tier": "A",
+  "circuit_id": "sg13g2_bandgap_banba",
+  "pdk": "sg13g2",
+  "topology": "Banba Sub-1V Bandgap",
+  "license": "Apache-2.0",
+  "upstream_repo": "iic-jku/analog-circuit-design",
+  "upstream_commit": "dcde904615547e60129589346718ebadce545b00",
+  "sch_path": "xschem/bandgap_banba.sch",
+  "source_url": "https://raw.githubusercontent.com/iic-jku/analog-circuit-design/dcde904615547e60129589346718ebadce545b00/xschem/bandgap_banba.sch",
+  "verified_at": "2026-12-23T09:49:01Z"
+}
