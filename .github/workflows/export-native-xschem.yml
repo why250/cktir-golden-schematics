@@ -25,6 +25,7 @@ jobs:
 
       - name: Run native xschem SVG & SPICE export inside hpretl/iic-osic-tools
         run: |
+          chmod -R a+rwX cmos_pdk cmos_pdk_manifest.json
           docker run --rm \
             -v "${{ github.workspace }}:/work" \
             -w /work \
