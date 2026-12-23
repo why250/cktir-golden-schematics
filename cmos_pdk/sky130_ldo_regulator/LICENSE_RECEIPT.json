@@ -1,0 +1,12 @@
+{
+  "tier": "A",
+  "circuit_id": "sky130_ldo_regulator",
+  "pdk": "sky130",
+  "topology": "LDO Regulator + Error Amp",
+  "license": "MIT",
+  "upstream_repo": "chennakeshavadasa/Low-dropout-Voltage-Regulator-LDO-using-SKY130PDK",
+  "upstream_commit": "e6aadd00cad1c1159174dc0d2c48a0de601c05e7",
+  "sch_path": "Schematics/Regulator.sch",
+  "source_url": "https://raw.githubusercontent.com/chennakeshavadasa/Low-dropout-Voltage-Regulator-LDO-using-SKY130PDK/e6aadd00cad1c1159174dc0d2c48a0de601c05e7/Schematics/Regulator.sch",
+  "verified_at": "2026-12-23T09:49:01Z"
+}

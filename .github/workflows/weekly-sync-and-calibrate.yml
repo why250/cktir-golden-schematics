@@ -1,4 +1,4 @@
-name: Weekly CC0 Sync & cktir-flow Calibration
+name: Weekly Dual-Tier Sync & cktir-flow Calibration
 
 on:
   schedule:
@@ -32,15 +32,47 @@ jobs:
         with:
           python-version: "3.11"
 
-      - name: Incremental CC0-1.0 sync from Community Gallery
-        run: python3 scripts/sync_cc0_gallery.py --out .
+      - name: Sync Tier-A CMOS PDK & Tier-B CC0-1.0 corpora
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 scripts/sync_cmos_pdk_corpus.py --sources cmos_pdk_sources.json --out .
+          python3 scripts/sync_cc0_gallery.py --out .
 
       - name: Install latest cktir + cktir-flow
         run: |
           python3 -m pip install --upgrade pip
           pip install cktir cktir-flow
 
-      - name: Run continuous calibration loop (calibration + 30% held-out)
+      - name: Tier-A CMOS PDK calibration loop (primary aesthetic & structural target)
+        run: |
+          mkdir -p reports/latest
+          python3 - << 'EOF'
+          import json, subprocess
+          from pathlib import Path
+          m = json.loads(Path("cmos_pdk_manifest.json").read_text(encoding="utf-8"))
+          ready = [e for e in m.get("entries", []) if e.get("svg_path") and e.get("spice_path")]
+          if ready:
+              subprocess.check_call([
+                  "python3", ".cktir-flow-tools/scripts/publish_calibration_loop.py",
+                  "--manifest", "cmos_pdk_manifest.json",
+                  "--history", "reports/cmos_pdk_metrics_history.jsonl",
+                  "--out", "/tmp/tier-a-cal-out", "--render-top-k", "5",
+              ])
+              Path("reports/latest/cmos_pdk_dashboard.md").write_text(
+                  Path("/tmp/tier-a-cal-out/dashboard.md").read_text(encoding="utf-8"), encoding="utf-8"
+              )
+          else:
+              s = m.get("summary", {})
+              Path("reports/latest/cmos_pdk_dashboard.md").write_text(
+                  f"# Tier-A CMOS PDK Calibration Dashboard\n\n- Synced `.sch` circuits: **{s.get('total', 0)}** "
+                  f"(calibration={s.get('calibration', 0)}, heldout={s.get('heldout', 0)}); awaiting SVG/SPICE export.\n",
+                  encoding="utf-8",
+              )
+          EOF
+          cat reports/latest/cmos_pdk_dashboard.md >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Tier-B CC0 hard-gate safety-net check (0 overlaps/opens/shorts, non-steering)
         run: |
           mkdir -p reports/latest
           python3 .cktir-flow-tools/scripts/publish_calibration_loop.py \
@@ -48,6 +80,17 @@ jobs:
             --history reports/metrics_history.jsonl \
             --out /tmp/cal-loop-out \
             --render-top-k 5
+          python3 - << 'EOF'
+          import json, sys
+          from pathlib import Path
+          sys.path.insert(0, str(Path(".cktir-flow-tools/scripts").resolve()))
+          from run_autonomous_gate import evaluate_tier_b_safety_net
+          rep = json.loads(Path("/tmp/cal-loop-out/heldout/calibration_report.json").read_text(encoding="utf-8"))
+          tb = evaluate_tier_b_safety_net(rep)
+          print("Tier-B Safety Net:", json.dumps(tb))
+          if tb["verdict"] != "PASS":
+              raise SystemExit(f"Tier-B hard-gate safety net failed: {tb['reasons']}")
+          EOF
           cp /tmp/cal-loop-out/dashboard.md reports/latest/dashboard.md
           cp /tmp/cal-loop-out/trigger_status.json reports/latest/trigger_status.json
           cat reports/latest/dashboard.md >> "$GITHUB_STEP_SUMMARY"
@@ -60,13 +103,13 @@ jobs:
           path: /tmp/cal-loop-out
           retention-days: 30
 
-      - name: Commit newly synced CC0 circuits & trend ledger (text only, zero PNGs)
+      - name: Commit newly synced corpora & trend ledger (text only, zero PNGs)
         run: |
-          if [ -n "$(git status --porcelain circuits manifest.json reports/metrics_history.jsonl reports/latest/dashboard.md reports/latest/trigger_status.json)" ]; then
+          if [ -n "$(git status --porcelain cmos_pdk cmos_pdk_manifest.json circuits manifest.json reports/)" ]; then
             git config user.name "github-actions[bot]"
             git config user.email "github-actions[bot]@users.noreply.github.com"
-            git add circuits manifest.json reports/metrics_history.jsonl reports/latest/dashboard.md reports/latest/trigger_status.json
-            git commit -m "chore(calibration): weekly CC0 sync & trend ledger update"
+            git add cmos_pdk cmos_pdk_manifest.json circuits manifest.json reports/
+            git commit -m "chore(calibration): weekly dual-tier sync & trend ledger update"
             git push
           else
             echo "No corpus or ledger changes to commit."

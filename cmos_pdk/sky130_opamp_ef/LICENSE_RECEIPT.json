@@ -1,0 +1,12 @@
+{
+  "tier": "A",
+  "circuit_id": "sky130_opamp_ef",
+  "pdk": "sky130",
+  "topology": "Rail-to-Rail Op-Amp",
+  "license": "Apache-2.0",
+  "upstream_repo": "RTimothyEdwards/sky130_ef_ip__opamp",
+  "upstream_commit": "e3ae288bad8407e96cf14d6169d6bf7c10c5eb7d",
+  "sch_path": "xschem/sky130_ef_ip__opamp.sch",
+  "source_url": "https://raw.githubusercontent.com/RTimothyEdwards/sky130_ef_ip__opamp/e3ae288bad8407e96cf14d6169d6bf7c10c5eb7d/xschem/sky130_ef_ip__opamp.sch",
+  "verified_at": "2026-12-23T09:49:01Z"
+}

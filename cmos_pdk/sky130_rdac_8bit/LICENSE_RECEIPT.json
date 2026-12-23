@@ -1,0 +1,12 @@
+{
+  "tier": "A",
+  "circuit_id": "sky130_rdac_8bit",
+  "pdk": "sky130",
+  "topology": "8-Bit 3.3V R-String DAC",
+  "license": "Apache-2.0",
+  "upstream_repo": "RTimothyEdwards/sky130_ef_ip__rdac3v_8bit",
+  "upstream_commit": "73f0e42945b25aba44b02c5ad048ae9b4c4f5ead",
+  "sch_path": "xschem/sky130_ef_ip__rdac3v_8bit.sch",
+  "source_url": "https://raw.githubusercontent.com/RTimothyEdwards/sky130_ef_ip__rdac3v_8bit/73f0e42945b25aba44b02c5ad048ae9b4c4f5ead/xschem/sky130_ef_ip__rdac3v_8bit.sch",
+  "verified_at": "2026-12-23T09:49:01Z"
+}

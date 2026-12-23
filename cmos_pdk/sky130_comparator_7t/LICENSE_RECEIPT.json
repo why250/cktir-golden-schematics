@@ -1,0 +1,12 @@
+{
+  "tier": "A",
+  "circuit_id": "sky130_comparator_7t",
+  "pdk": "sky130",
+  "topology": "7T Analog Comparator",
+  "license": "Apache-2.0",
+  "upstream_repo": "JasonDim/ttgf26c-duth-zerva-comparator-7t",
+  "upstream_commit": "04e2e7d479f6edc1942d5698a99ca3b736da2436",
+  "sch_path": "sky130_original/xschem/comparator_7t_sb.sch",
+  "source_url": "https://raw.githubusercontent.com/JasonDim/ttgf26c-duth-zerva-comparator-7t/04e2e7d479f6edc1942d5698a99ca3b736da2436/sky130_original/xschem/comparator_7t_sb.sch",
+  "verified_at": "2026-12-23T09:49:01Z"
+}

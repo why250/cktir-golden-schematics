@@ -1,0 +1,12 @@
+{
+  "tier": "A",
+  "circuit_id": "gf180_level_shift_5v",
+  "pdk": "gf180mcu",
+  "topology": "3.3V-to-5V Level Shifter",
+  "license": "Apache-2.0",
+  "upstream_repo": "RTimothyEdwards/gf180mcu_ocd_ip__biasgen",
+  "upstream_commit": "96a93f811a10c0b63111a5bd862e3173300802d4",
+  "sch_path": "xschem/level_shift_5v.sch",
+  "source_url": "https://raw.githubusercontent.com/RTimothyEdwards/gf180mcu_ocd_ip__biasgen/96a93f811a10c0b63111a5bd862e3173300802d4/xschem/level_shift_5v.sch",
+  "verified_at": "2026-12-23T09:49:01Z"
+}

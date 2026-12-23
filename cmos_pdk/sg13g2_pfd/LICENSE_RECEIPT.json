@@ -1,0 +1,12 @@
+{
+  "tier": "A",
+  "circuit_id": "sg13g2_pfd",
+  "pdk": "sg13g2",
+  "topology": "Phase-Frequency Detector",
+  "license": "Apache-2.0",
+  "upstream_repo": "Manimohan05/SG13G2_2.4GHz_LC_VCO_FPLL",
+  "upstream_commit": "af56ff897e0839488f032bf23f7c560111193e4c",
+  "sch_path": "xschem/phase-freq-detector/PHASE_FREQ_DET.sch",
+  "source_url": "https://raw.githubusercontent.com/Manimohan05/SG13G2_2.4GHz_LC_VCO_FPLL/af56ff897e0839488f032bf23f7c560111193e4c/xschem/phase-freq-detector/PHASE_FREQ_DET.sch",
+  "verified_at": "2026-12-23T09:49:01Z"
+}

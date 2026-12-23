@@ -1,0 +1,12 @@
+{
+  "tier": "A",
+  "circuit_id": "gf180_bandgap_ocd",
+  "pdk": "gf180mcu",
+  "topology": "OCD Bandgap Reference",
+  "license": "Apache-2.0",
+  "upstream_repo": "RTimothyEdwards/gf180mcu_ocd_ip__biasgen",
+  "upstream_commit": "96a93f811a10c0b63111a5bd862e3173300802d4",
+  "sch_path": "xschem/gf180mcu_ocd_ip__bandgap.sch",
+  "source_url": "https://raw.githubusercontent.com/RTimothyEdwards/gf180mcu_ocd_ip__biasgen/96a93f811a10c0b63111a5bd862e3173300802d4/xschem/gf180mcu_ocd_ip__bandgap.sch",
+  "verified_at": "2026-12-23T09:49:01Z"
+}

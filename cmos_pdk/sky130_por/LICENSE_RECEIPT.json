@@ -1,0 +1,12 @@
+{
+  "tier": "A",
+  "circuit_id": "sky130_por",
+  "pdk": "sky130",
+  "topology": "Power-On Reset",
+  "license": "Apache-2.0",
+  "upstream_repo": "efabless/sky130_ef_ip__power_on_reset",
+  "upstream_commit": "de7a9fd892ccb2a4f7c9e77c1ad66bd3f4821704",
+  "sch_path": "xschem/sky130_ef_ip__power_on_reset.sch",
+  "source_url": "https://raw.githubusercontent.com/efabless/sky130_ef_ip__power_on_reset/de7a9fd892ccb2a4f7c9e77c1ad66bd3f4821704/xschem/sky130_ef_ip__power_on_reset.sch",
+  "verified_at": "2026-12-23T09:49:01Z"
+}

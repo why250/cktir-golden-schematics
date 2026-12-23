@@ -1,0 +1,12 @@
+{
+  "tier": "A",
+  "circuit_id": "sg13g2_bmr_bias",
+  "pdk": "sg13g2",
+  "topology": "Beta-Multiplier Bias",
+  "license": "MIT",
+  "upstream_repo": "satouhfares/foldedOTA-sg13g2",
+  "upstream_commit": "afb7226a61d207d83ceee2ecbd0ad64409c464d3",
+  "sch_path": "v2_bmr_bias/BMR12u5.sch",
+  "source_url": "https://raw.githubusercontent.com/satouhfares/foldedOTA-sg13g2/afb7226a61d207d83ceee2ecbd0ad64409c464d3/v2_bmr_bias/BMR12u5.sch",
+  "verified_at": "2026-12-23T09:49:01Z"
+}

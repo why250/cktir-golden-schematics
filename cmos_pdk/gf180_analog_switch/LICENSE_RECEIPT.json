@@ -1,0 +1,12 @@
+{
+  "tier": "A",
+  "circuit_id": "gf180_analog_switch",
+  "pdk": "gf180mcu",
+  "topology": "Transmission-Gate Analog Switch",
+  "license": "Apache-2.0",
+  "upstream_repo": "RTimothyEdwards/gf180mcu_ocd_ip__analog_switches",
+  "upstream_commit": "c21d8c0fdd0ee3ca42f8cd496a55ed5afc3d88d1",
+  "sch_path": "xschem/analog_switch_small.sch",
+  "source_url": "https://raw.githubusercontent.com/RTimothyEdwards/gf180mcu_ocd_ip__analog_switches/c21d8c0fdd0ee3ca42f8cd496a55ed5afc3d88d1/xschem/analog_switch_small.sch",
+  "verified_at": "2026-12-23T09:49:01Z"
+}

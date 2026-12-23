@@ -1,0 +1,12 @@
+{
+  "tier": "A",
+  "circuit_id": "sky130_bandgap_core",
+  "pdk": "sky130",
+  "topology": "Bandgap Reference Core",
+  "license": "Apache-2.0",
+  "upstream_repo": "johnkustin/bandgapReferenceCircuit",
+  "upstream_commit": "7f9bb8bf0318db0888ac9a0bc881b0f2f36ea06b",
+  "sch_path": "schematics/bandgapCore.sch",
+  "source_url": "https://raw.githubusercontent.com/johnkustin/bandgapReferenceCircuit/7f9bb8bf0318db0888ac9a0bc881b0f2f36ea06b/schematics/bandgapCore.sch",
+  "verified_at": "2026-12-23T09:49:01Z"
+}

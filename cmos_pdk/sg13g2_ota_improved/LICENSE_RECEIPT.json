@@ -1,0 +1,12 @@
+{
+  "tier": "A",
+  "circuit_id": "sg13g2_ota_improved",
+  "pdk": "sg13g2",
+  "topology": "Improved Cascode OTA",
+  "license": "Apache-2.0",
+  "upstream_repo": "iic-jku/analog-circuit-design",
+  "upstream_commit": "dcde904615547e60129589346718ebadce545b00",
+  "sch_path": "xschem/ota-improved.sch",
+  "source_url": "https://raw.githubusercontent.com/iic-jku/analog-circuit-design/dcde904615547e60129589346718ebadce545b00/xschem/ota-improved.sch",
+  "verified_at": "2026-12-23T09:49:01Z"
+}
