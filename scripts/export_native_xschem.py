@@ -111,27 +111,26 @@ def main() -> int:
         if svg_tmp.exists():
             svg_tmp.unlink()
 
+        # --tcl runs BEFORE schematic load; --command runs AFTER schematic load.
+        # Calling `xschem zoom_full` after load prevents blank 3096-byte viewport SVGs.
+        post_cmd = f"xschem zoom_full; xschem svg_draw {{{svg_tmp}}}; exit"
         cmd_svg = [xschem_bin, "-q", "-x"]
         if rcfile is not None:
             cmd_svg.extend(["--rcfile", str(rcfile)])
-        cmd_svg.extend(["--tcl", tcl_svg, "--svg", "--plotfile", str(svg_tmp), str(sch_to_render.resolve())])
+        cmd_svg.extend(["--tcl", tcl_svg, "--command", post_cmd, str(sch_to_render.resolve())])
 
         r_svg = subprocess.run(cmd_svg, env=env, cwd=str(sch_to_render.parent), capture_output=True, text=True, timeout=60)
-        if not (svg_tmp.is_file() and svg_tmp.stat().st_size > 500):
-            # Fallback: invoke xschem svg_draw via --tcl
-            tcl_draw = f"{tcl_svg}; xschem svg_draw {{{svg_tmp}}}"
-            cmd_svg2 = [xschem_bin, "-q", "-x"]
-            if rcfile is not None:
-                cmd_svg2.extend(["--rcfile", str(rcfile)])
-            cmd_svg2.extend(["--tcl", tcl_draw, str(sch_to_render.resolve())])
-            r_svg = subprocess.run(cmd_svg2, env=env, cwd=str(sch_to_render.parent), capture_output=True, text=True, timeout=60)
+        svg_has_paths = False
+        if svg_tmp.is_file():
+            svg_txt = svg_tmp.read_text(encoding="utf-8", errors="ignore")
+            svg_has_paths = "<path" in svg_txt or "<line" in svg_txt
 
-        if svg_tmp.is_file() and svg_tmp.stat().st_size > 500:
+        if svg_has_paths:
             shutil.copyfile(svg_tmp, svg_out)
             e["svg_path"] = f"cmos_pdk/{cid}/reference.svg"
             e["svg_renderer"] = "xschem-native"
             svg_native += 1
-            status_svg = f"SVG=native({svg_out.stat().st_size}B)"
+            status_svg = f"SVG=native({svg_out.stat().st_size}B,paths={svg_txt.count('<path')})"
         else:
             err_snip = (r_svg.stderr or r_svg.stdout or "").strip().replace("\n", " ")[:90]
             status_svg = f"SVG=fallback(rc={r_svg.returncode},{err_snip})"
