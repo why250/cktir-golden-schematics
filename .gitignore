@@ -1,0 +1,7 @@
+# On-demand fetched external benchmark caches (non-commercial / reference-only)
+benchmarks/cfe-2608/.cache/
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
