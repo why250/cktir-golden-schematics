@@ -1,45 +1,160 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="90.0 130.0 680.0 330.0" width="748" height="363">
-<rect x="-100000" y="-100000" width="200000" height="200000" fill="#ffffff"/>
-<style>.wire{stroke:#0b6e4f;stroke-width:2.2;stroke-linecap:round;fill:none;}.dev{stroke:#1d3557;stroke-width:2.0;fill:#f8fafc;}.pmos{stroke:#b91c1c;stroke-width:2.0;fill:#fef2f2;}.nmos{stroke:#1d4ed8;stroke-width:2.0;fill:#eff6ff;}.pin{stroke:#7c2d12;stroke-width:1.6;fill:#ffedd5;}.lbl{font-family:monospace;font-size:11px;fill:#0f172a;}.plbl{font-family:monospace;font-size:11px;font-weight:bold;fill:#7c2d12;}</style>
-<line class="wire" x1="360.0" y1="260.0" x2="510.0" y2="260.0"/>
-<line class="wire" x1="690.0" y1="260.0" x2="710.0" y2="260.0"/>
-<line class="wire" x1="580.0" y1="300.0" x2="580.0" y2="330.0"/>
-<line class="wire" x1="580.0" y1="330.0" x2="600.0" y2="330.0"/>
-<line class="wire" x1="580.0" y1="190.0" x2="580.0" y2="220.0"/>
-<line class="wire" x1="580.0" y1="190.0" x2="600.0" y2="190.0"/>
-<line class="wire" x1="630.0" y1="260.0" x2="690.0" y2="260.0"/>
-<line class="wire" x1="560.0" y1="310.0" x2="560.0" y2="380.0"/>
-<line class="wire" x1="150.0" y1="300.0" x2="210.0" y2="300.0"/>
-<line class="wire" x1="150.0" y1="240.0" x2="210.0" y2="240.0"/>
-<line class="wire" x1="150.0" y1="360.0" x2="210.0" y2="360.0"/>
-<line class="wire" x1="170.0" y1="320.0" x2="210.0" y2="320.0"/>
-<line class="wire" x1="170.0" y1="320.0" x2="170.0" y2="400.0"/>
-<line class="wire" x1="150.0" y1="330.0" x2="160.0" y2="330.0"/>
-<line class="wire" x1="160.0" y1="330.0" x2="160.0" y2="340.0"/>
-<line class="wire" x1="160.0" y1="340.0" x2="210.0" y2="340.0"/>
-<line class="wire" x1="360.0" y1="230.0" x2="510.0" y2="230.0"/>
-<rect class="dev" x="206.0" y="324.0" width="48" height="32" rx="4"/>
-<text class="lbl" x="210.0" y="344.0">x1</text>
-<rect class="dev" x="426.0" y="244.0" width="48" height="32" rx="4"/>
-<text class="lbl" x="430.0" y="264.0">p7</text>
-<circle class="pin" cx="600.0" cy="190.0" r="4.2"/>
-<text class="plbl" x="606.0" y="186.0">dvdd</text>
-<circle class="pin" cx="600.0" cy="330.0" r="4.2"/>
-<text class="plbl" x="606.0" y="326.0">dvss</text>
-<circle class="pin" cx="150.0" cy="300.0" r="4.2"/>
-<text class="plbl" x="156.0" y="296.0">trim[15:0]</text>
-<circle class="pin" cx="150.0" cy="330.0" r="4.2"/>
-<text class="plbl" x="156.0" y="326.0">ena</text>
-<circle class="pin" cx="710.0" cy="260.0" r="4.2"/>
-<text class="plbl" x="716.0" y="256.0">vbg</text>
-<circle class="pin" cx="560.0" cy="380.0" r="4.2"/>
-<text class="plbl" x="566.0" y="376.0">ibias2_1u</text>
-<circle class="pin" cx="170.0" cy="400.0" r="4.2"/>
-<text class="plbl" x="176.0" y="396.0">ibias1_250n</text>
-<circle class="pin" cx="150.0" cy="240.0" r="4.2"/>
-<text class="plbl" x="156.0" y="236.0">dvdd</text>
-<circle class="pin" cx="150.0" cy="360.0" r="4.2"/>
-<text class="plbl" x="156.0" y="356.0">dvss</text>
-<rect class="dev" x="636.0" y="244.0" width="48" height="32" rx="4"/>
-<text class="lbl" x="640.0" y="264.0">x3</text>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="700" version="1.1">
+<style type="text/css">
+.l0{
+  fill: #ffffff;
+  stroke: #ffffff;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 0.24;
+}
+.l1{
+  fill: #0099cc;
+  stroke: #0099cc;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 0.24;
+}
+.l2{
+  fill: #aaaaaa; fill-opacity: 0.2;
+  stroke: #aaaaaa;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 0.24;
+}
+.l3{
+  fill: #222222; fill-opacity: 0.5;
+  stroke: #222222;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 0.24;
+}
+.l4{
+  fill: #229900;
+  stroke: #229900;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 0.24;
+}
+.l5{
+  fill: #bb2200;
+  stroke: #bb2200;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 0.24;
+}
+.l6{
+  fill: #0066cc; fill-opacity: 0.5;
+  stroke: #0066cc;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 0.24;
+}
+.l7{
+  fill: #ff0000; fill-opacity: 0.5;
+  stroke: #ff0000;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 0.24;
+}
+.l8{
+  fill: #888800; fill-opacity: 0.5;
+  stroke: #888800;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 0.24;
+}
+.l9{
+  fill: #00aaaa; fill-opacity: 0.5;
+  stroke: #00aaaa;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 0.24;
+}
+.l10{
+  fill: #880088;
+  stroke: #880088;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 0.24;
+}
+.l11{
+  fill: #00ff00; fill-opacity: 0.5;
+  stroke: #00ff00;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 0.24;
+}
+.l12{
+  fill: #0000cc; fill-opacity: 0.5;
+  stroke: #0000cc;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 0.24;
+}
+.l13{
+  fill: #666600; fill-opacity: 0.5;
+  stroke: #666600;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 0.24;
+}
+.l14{
+  fill: #557755; fill-opacity: 0.2;
+  stroke: #557755;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 0.24;
+}
+.l15{
+  fill: #aa2222; fill-opacity: 0.5;
+  stroke: #aa2222;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 0.24;
+}
+.l16{
+  fill: #7ccc40; fill-opacity: 0.5;
+  stroke: #7ccc40;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 0.24;
+}
+.l17{
+  fill: #00ffcc; fill-opacity: 0.2;
+  stroke: #00ffcc;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 0.24;
+}
+.l18{
+  fill: #ce0097; fill-opacity: 0.5;
+  stroke: #ce0097;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 0.24;
+}
+.l19{
+  fill: #d2d46b; fill-opacity: 0.2;
+  stroke: #d2d46b;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 0.24;
+}
+.l20{
+  fill: #ef6158; fill-opacity: 0.2;
+  stroke: #ef6158;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 0.24;
+}
+.l21{
+  fill: #fdb200; fill-opacity: 0.2;
+  stroke: #fdb200;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 0.24;
+}
+text {font-family: Sans-Serif;}
+</style>
+<rect class="l0" x="0" y="0" width="1000" height="700"/>
 </svg>

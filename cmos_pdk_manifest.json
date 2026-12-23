@@ -19,7 +19,8 @@
       "dry_run": 0
     },
     "with_svg": 32,
-    "with_spice": 26
+    "with_spice": 32,
+    "with_native_xschem_svg": 32
   },
   "entries": [
     {
@@ -34,7 +35,8 @@
       "sch_path": "cmos_pdk/gf180_analog_switch/reference.sch",
       "svg_path": "cmos_pdk/gf180_analog_switch/reference.svg",
       "spice_path": "cmos_pdk/gf180_analog_switch/source.sp",
-      "split": "heldout"
+      "split": "heldout",
+      "svg_renderer": "xschem-native"
     },
     {
       "tier": "A",
@@ -48,7 +50,8 @@
       "sch_path": "cmos_pdk/gf180_bandgap_core/reference.sch",
       "svg_path": "cmos_pdk/gf180_bandgap_core/reference.svg",
       "spice_path": "cmos_pdk/gf180_bandgap_core/source.sp",
-      "split": "calibration"
+      "split": "calibration",
+      "svg_renderer": "xschem-native"
     },
     {
       "tier": "A",
@@ -61,8 +64,9 @@
       "upstream_commit": "96a93f811a10c0b63111a5bd862e3173300802d4",
       "sch_path": "cmos_pdk/gf180_bandgap_ocd/reference.sch",
       "svg_path": "cmos_pdk/gf180_bandgap_ocd/reference.svg",
-      "spice_path": null,
-      "split": "calibration"
+      "spice_path": "cmos_pdk/gf180_bandgap_ocd/source.sp",
+      "split": "calibration",
+      "svg_renderer": "xschem-native"
     },
     {
       "tier": "A",
@@ -75,8 +79,9 @@
       "upstream_commit": "96a93f811a10c0b63111a5bd862e3173300802d4",
       "sch_path": "cmos_pdk/gf180_biasgen_ocd/reference.sch",
       "svg_path": "cmos_pdk/gf180_biasgen_ocd/reference.svg",
-      "spice_path": null,
-      "split": "calibration"
+      "spice_path": "cmos_pdk/gf180_biasgen_ocd/source.sp",
+      "split": "calibration",
+      "svg_renderer": "xschem-native"
     },
     {
       "tier": "A",
@@ -89,8 +94,9 @@
       "upstream_commit": "96a93f811a10c0b63111a5bd862e3173300802d4",
       "sch_path": "cmos_pdk/gf180_classab_buffer/reference.sch",
       "svg_path": "cmos_pdk/gf180_classab_buffer/reference.svg",
-      "spice_path": null,
-      "split": "calibration"
+      "spice_path": "cmos_pdk/gf180_classab_buffer/source.sp",
+      "split": "calibration",
+      "svg_renderer": "xschem-native"
     },
     {
       "tier": "A",
@@ -104,7 +110,8 @@
       "sch_path": "cmos_pdk/gf180_comparator_7t/reference.sch",
       "svg_path": "cmos_pdk/gf180_comparator_7t/reference.svg",
       "spice_path": "cmos_pdk/gf180_comparator_7t/source.sp",
-      "split": "calibration"
+      "split": "calibration",
+      "svg_renderer": "xschem-native"
     },
     {
       "tier": "A",
@@ -118,7 +125,8 @@
       "sch_path": "cmos_pdk/gf180_folded_cascode_ab/reference.sch",
       "svg_path": "cmos_pdk/gf180_folded_cascode_ab/reference.svg",
       "spice_path": "cmos_pdk/gf180_folded_cascode_ab/source.sp",
-      "split": "calibration"
+      "split": "calibration",
+      "svg_renderer": "xschem-native"
     },
     {
       "tier": "A",
@@ -132,7 +140,8 @@
       "sch_path": "cmos_pdk/gf180_level_shift_5v/reference.sch",
       "svg_path": "cmos_pdk/gf180_level_shift_5v/reference.svg",
       "spice_path": "cmos_pdk/gf180_level_shift_5v/source.sp",
-      "split": "heldout"
+      "split": "heldout",
+      "svg_renderer": "xschem-native"
     },
     {
       "tier": "A",
@@ -146,7 +155,8 @@
       "sch_path": "cmos_pdk/gf180_por_schmitt/reference.sch",
       "svg_path": "cmos_pdk/gf180_por_schmitt/reference.svg",
       "spice_path": "cmos_pdk/gf180_por_schmitt/source.sp",
-      "split": "heldout"
+      "split": "heldout",
+      "svg_renderer": "xschem-native"
     },
     {
       "tier": "A",
@@ -160,7 +170,8 @@
       "sch_path": "cmos_pdk/gf180_por_top/reference.sch",
       "svg_path": "cmos_pdk/gf180_por_top/reference.svg",
       "spice_path": "cmos_pdk/gf180_por_top/source.sp",
-      "split": "heldout"
+      "split": "heldout",
+      "svg_renderer": "xschem-native"
     },
     {
       "tier": "A",
@@ -174,7 +185,8 @@
       "sch_path": "cmos_pdk/sg13g2_bandgap_banba/reference.sch",
       "svg_path": "cmos_pdk/sg13g2_bandgap_banba/reference.svg",
       "spice_path": "cmos_pdk/sg13g2_bandgap_banba/source.sp",
-      "split": "calibration"
+      "split": "calibration",
+      "svg_renderer": "xschem-native"
     },
     {
       "tier": "A",
@@ -188,7 +200,8 @@
       "sch_path": "cmos_pdk/sg13g2_bandgap_simple/reference.sch",
       "svg_path": "cmos_pdk/sg13g2_bandgap_simple/reference.svg",
       "spice_path": "cmos_pdk/sg13g2_bandgap_simple/source.sp",
-      "split": "calibration"
+      "split": "calibration",
+      "svg_renderer": "xschem-native"
     },
     {
       "tier": "A",
@@ -202,7 +215,8 @@
       "sch_path": "cmos_pdk/sg13g2_bmr_bias/reference.sch",
       "svg_path": "cmos_pdk/sg13g2_bmr_bias/reference.svg",
       "spice_path": "cmos_pdk/sg13g2_bmr_bias/source.sp",
-      "split": "heldout"
+      "split": "heldout",
+      "svg_renderer": "xschem-native"
     },
     {
       "tier": "A",
@@ -216,7 +230,8 @@
       "sch_path": "cmos_pdk/sg13g2_charge_pump/reference.sch",
       "svg_path": "cmos_pdk/sg13g2_charge_pump/reference.svg",
       "spice_path": "cmos_pdk/sg13g2_charge_pump/source.sp",
-      "split": "heldout"
+      "split": "heldout",
+      "svg_renderer": "xschem-native"
     },
     {
       "tier": "A",
@@ -230,7 +245,8 @@
       "sch_path": "cmos_pdk/sg13g2_current_mirror_improved/reference.sch",
       "svg_path": "cmos_pdk/sg13g2_current_mirror_improved/reference.svg",
       "spice_path": "cmos_pdk/sg13g2_current_mirror_improved/source.sp",
-      "split": "calibration"
+      "split": "calibration",
+      "svg_renderer": "xschem-native"
     },
     {
       "tier": "A",
@@ -244,7 +260,8 @@
       "sch_path": "cmos_pdk/sg13g2_folded_ota/reference.sch",
       "svg_path": "cmos_pdk/sg13g2_folded_ota/reference.svg",
       "spice_path": "cmos_pdk/sg13g2_folded_ota/source.sp",
-      "split": "calibration"
+      "split": "calibration",
+      "svg_renderer": "xschem-native"
     },
     {
       "tier": "A",
@@ -258,7 +275,8 @@
       "sch_path": "cmos_pdk/sg13g2_fpll_top/reference.sch",
       "svg_path": "cmos_pdk/sg13g2_fpll_top/reference.svg",
       "spice_path": "cmos_pdk/sg13g2_fpll_top/source.sp",
-      "split": "heldout"
+      "split": "heldout",
+      "svg_renderer": "xschem-native"
     },
     {
       "tier": "A",
@@ -272,7 +290,8 @@
       "sch_path": "cmos_pdk/sg13g2_lc_vco/reference.sch",
       "svg_path": "cmos_pdk/sg13g2_lc_vco/reference.svg",
       "spice_path": "cmos_pdk/sg13g2_lc_vco/source.sp",
-      "split": "calibration"
+      "split": "calibration",
+      "svg_renderer": "xschem-native"
     },
     {
       "tier": "A",
@@ -286,7 +305,8 @@
       "sch_path": "cmos_pdk/sg13g2_ota_5t/reference.sch",
       "svg_path": "cmos_pdk/sg13g2_ota_5t/reference.svg",
       "spice_path": "cmos_pdk/sg13g2_ota_5t/source.sp",
-      "split": "calibration"
+      "split": "calibration",
+      "svg_renderer": "xschem-native"
     },
     {
       "tier": "A",
@@ -300,7 +320,8 @@
       "sch_path": "cmos_pdk/sg13g2_ota_diff/reference.sch",
       "svg_path": "cmos_pdk/sg13g2_ota_diff/reference.svg",
       "spice_path": "cmos_pdk/sg13g2_ota_diff/source.sp",
-      "split": "calibration"
+      "split": "calibration",
+      "svg_renderer": "xschem-native"
     },
     {
       "tier": "A",
@@ -314,7 +335,8 @@
       "sch_path": "cmos_pdk/sg13g2_ota_improved/reference.sch",
       "svg_path": "cmos_pdk/sg13g2_ota_improved/reference.svg",
       "spice_path": "cmos_pdk/sg13g2_ota_improved/source.sp",
-      "split": "heldout"
+      "split": "heldout",
+      "svg_renderer": "xschem-native"
     },
     {
       "tier": "A",
@@ -327,8 +349,9 @@
       "upstream_commit": "af56ff897e0839488f032bf23f7c560111193e4c",
       "sch_path": "cmos_pdk/sg13g2_pfd/reference.sch",
       "svg_path": "cmos_pdk/sg13g2_pfd/reference.svg",
-      "spice_path": null,
-      "split": "heldout"
+      "spice_path": "cmos_pdk/sg13g2_pfd/source.sp",
+      "split": "heldout",
+      "svg_renderer": "xschem-native"
     },
     {
       "tier": "A",
@@ -341,8 +364,9 @@
       "upstream_commit": "6c1a2fd41cf2676155134fc76f3e8d9556b312ff",
       "sch_path": "cmos_pdk/sky130_adc_12bit/reference.sch",
       "svg_path": "cmos_pdk/sky130_adc_12bit/reference.svg",
-      "spice_path": null,
-      "split": "calibration"
+      "spice_path": "cmos_pdk/sky130_adc_12bit/source.sp",
+      "split": "calibration",
+      "svg_renderer": "xschem-native"
     },
     {
       "tier": "A",
@@ -356,7 +380,8 @@
       "sch_path": "cmos_pdk/sky130_bandgap_amp/reference.sch",
       "svg_path": "cmos_pdk/sky130_bandgap_amp/reference.svg",
       "spice_path": "cmos_pdk/sky130_bandgap_amp/source.sp",
-      "split": "calibration"
+      "split": "calibration",
+      "svg_renderer": "xschem-native"
     },
     {
       "tier": "A",
@@ -370,7 +395,8 @@
       "sch_path": "cmos_pdk/sky130_bandgap_core/reference.sch",
       "svg_path": "cmos_pdk/sky130_bandgap_core/reference.svg",
       "spice_path": "cmos_pdk/sky130_bandgap_core/source.sp",
-      "split": "heldout"
+      "split": "heldout",
+      "svg_renderer": "xschem-native"
     },
     {
       "tier": "A",
@@ -384,7 +410,8 @@
       "sch_path": "cmos_pdk/sky130_comparator_7t/reference.sch",
       "svg_path": "cmos_pdk/sky130_comparator_7t/reference.svg",
       "spice_path": "cmos_pdk/sky130_comparator_7t/source.sp",
-      "split": "heldout"
+      "split": "heldout",
+      "svg_renderer": "xschem-native"
     },
     {
       "tier": "A",
@@ -398,7 +425,8 @@
       "sch_path": "cmos_pdk/sky130_ldo_1v8/reference.sch",
       "svg_path": "cmos_pdk/sky130_ldo_1v8/reference.svg",
       "spice_path": "cmos_pdk/sky130_ldo_1v8/source.sp",
-      "split": "calibration"
+      "split": "calibration",
+      "svg_renderer": "xschem-native"
     },
     {
       "tier": "A",
@@ -412,7 +440,8 @@
       "sch_path": "cmos_pdk/sky130_ldo_regulator/reference.sch",
       "svg_path": "cmos_pdk/sky130_ldo_regulator/reference.svg",
       "spice_path": "cmos_pdk/sky130_ldo_regulator/source.sp",
-      "split": "calibration"
+      "split": "calibration",
+      "svg_renderer": "xschem-native"
     },
     {
       "tier": "A",
@@ -426,7 +455,8 @@
       "sch_path": "cmos_pdk/sky130_opamp_ef/reference.sch",
       "svg_path": "cmos_pdk/sky130_opamp_ef/reference.svg",
       "spice_path": "cmos_pdk/sky130_opamp_ef/source.sp",
-      "split": "calibration"
+      "split": "calibration",
+      "svg_renderer": "xschem-native"
     },
     {
       "tier": "A",
@@ -440,7 +470,8 @@
       "sch_path": "cmos_pdk/sky130_ota_5t/reference.sch",
       "svg_path": "cmos_pdk/sky130_ota_5t/reference.svg",
       "spice_path": "cmos_pdk/sky130_ota_5t/source.sp",
-      "split": "heldout"
+      "split": "heldout",
+      "svg_renderer": "xschem-native"
     },
     {
       "tier": "A",
@@ -454,7 +485,8 @@
       "sch_path": "cmos_pdk/sky130_por/reference.sch",
       "svg_path": "cmos_pdk/sky130_por/reference.svg",
       "spice_path": "cmos_pdk/sky130_por/source.sp",
-      "split": "calibration"
+      "split": "calibration",
+      "svg_renderer": "xschem-native"
     },
     {
       "tier": "A",
@@ -467,8 +499,9 @@
       "upstream_commit": "73f0e42945b25aba44b02c5ad048ae9b4c4f5ead",
       "sch_path": "cmos_pdk/sky130_rdac_8bit/reference.sch",
       "svg_path": "cmos_pdk/sky130_rdac_8bit/reference.svg",
-      "spice_path": null,
-      "split": "heldout"
+      "spice_path": "cmos_pdk/sky130_rdac_8bit/source.sp",
+      "split": "heldout",
+      "svg_renderer": "xschem-native"
     }
   ]
 }

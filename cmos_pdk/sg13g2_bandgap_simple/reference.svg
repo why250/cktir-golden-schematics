@@ -1,232 +1,160 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="150.0 -1100.0 1400.0 950.0" width="1400" height="1000">
-<rect x="-100000" y="-100000" width="200000" height="200000" fill="#ffffff"/>
-<style>.wire{stroke:#0b6e4f;stroke-width:2.2;stroke-linecap:round;fill:none;}.dev{stroke:#1d3557;stroke-width:2.0;fill:#f8fafc;}.pmos{stroke:#b91c1c;stroke-width:2.0;fill:#fef2f2;}.nmos{stroke:#1d4ed8;stroke-width:2.0;fill:#eff6ff;}.pin{stroke:#7c2d12;stroke-width:1.6;fill:#ffedd5;}.lbl{font-family:monospace;font-size:11px;fill:#0f172a;}.plbl{font-family:monospace;font-size:11px;font-weight:bold;fill:#7c2d12;}</style>
-<line class="wire" x1="380.0" y1="-300.0" x2="380.0" y2="-280.0"/>
-<line class="wire" x1="380.0" y1="-340.0" x2="380.0" y2="-300.0"/>
-<line class="wire" x1="1000.0" y1="-340.0" x2="1000.0" y2="-300.0"/>
-<line class="wire" x1="560.0" y1="-340.0" x2="560.0" y2="-300.0"/>
-<line class="wire" x1="940.0" y1="-370.0" x2="960.0" y2="-370.0"/>
-<line class="wire" x1="940.0" y1="-370.0" x2="940.0" y2="-300.0"/>
-<line class="wire" x1="600.0" y1="-370.0" x2="620.0" y2="-370.0"/>
-<line class="wire" x1="620.0" y1="-370.0" x2="620.0" y2="-300.0"/>
-<line class="wire" x1="560.0" y1="-300.0" x2="620.0" y2="-300.0"/>
-<line class="wire" x1="1000.0" y1="-440.0" x2="1000.0" y2="-400.0"/>
-<line class="wire" x1="560.0" y1="-1040.0" x2="560.0" y2="-1000.0"/>
-<line class="wire" x1="850.0" y1="-1040.0" x2="1000.0" y2="-1040.0"/>
-<line class="wire" x1="1000.0" y1="-1040.0" x2="1000.0" y2="-1000.0"/>
-<line class="wire" x1="500.0" y1="-1040.0" x2="560.0" y2="-1040.0"/>
-<line class="wire" x1="940.0" y1="-970.0" x2="960.0" y2="-970.0"/>
-<line class="wire" x1="600.0" y1="-570.0" x2="620.0" y2="-570.0"/>
-<line class="wire" x1="500.0" y1="-970.0" x2="560.0" y2="-970.0"/>
-<line class="wire" x1="500.0" y1="-1040.0" x2="500.0" y2="-970.0"/>
-<line class="wire" x1="380.0" y1="-1040.0" x2="500.0" y2="-1040.0"/>
-<line class="wire" x1="1000.0" y1="-970.0" x2="1060.0" y2="-970.0"/>
-<line class="wire" x1="1060.0" y1="-1040.0" x2="1060.0" y2="-970.0"/>
-<line class="wire" x1="1000.0" y1="-1040.0" x2="1060.0" y2="-1040.0"/>
-<line class="wire" x1="500.0" y1="-570.0" x2="560.0" y2="-570.0"/>
-<line class="wire" x1="500.0" y1="-300.0" x2="560.0" y2="-300.0"/>
-<line class="wire" x1="1000.0" y1="-570.0" x2="1060.0" y2="-570.0"/>
-<line class="wire" x1="1060.0" y1="-300.0" x2="1140.0" y2="-300.0"/>
-<line class="wire" x1="1140.0" y1="-300.0" x2="1200.0" y2="-300.0"/>
-<line class="wire" x1="1200.0" y1="-340.0" x2="1200.0" y2="-300.0"/>
-<line class="wire" x1="1140.0" y1="-370.0" x2="1160.0" y2="-370.0"/>
-<line class="wire" x1="1140.0" y1="-370.0" x2="1140.0" y2="-300.0"/>
-<line class="wire" x1="1200.0" y1="-440.0" x2="1200.0" y2="-400.0"/>
-<line class="wire" x1="1060.0" y1="-1040.0" x2="1200.0" y2="-1040.0"/>
-<line class="wire" x1="1200.0" y1="-560.0" x2="1200.0" y2="-500.0"/>
-<line class="wire" x1="1200.0" y1="-1040.0" x2="1260.0" y2="-1040.0"/>
-<line class="wire" x1="1200.0" y1="-560.0" x2="1380.0" y2="-560.0"/>
-<line class="wire" x1="560.0" y1="-440.0" x2="560.0" y2="-400.0"/>
-<line class="wire" x1="1200.0" y1="-610.0" x2="1200.0" y2="-560.0"/>
-<line class="wire" x1="1000.0" y1="-620.0" x2="1000.0" y2="-600.0"/>
-<line class="wire" x1="1000.0" y1="-650.0" x2="1060.0" y2="-650.0"/>
-<line class="wire" x1="1060.0" y1="-650.0" x2="1060.0" y2="-570.0"/>
-<line class="wire" x1="560.0" y1="-620.0" x2="560.0" y2="-600.0"/>
-<line class="wire" x1="500.0" y1="-650.0" x2="560.0" y2="-650.0"/>
-<line class="wire" x1="500.0" y1="-650.0" x2="500.0" y2="-570.0"/>
-<line class="wire" x1="560.0" y1="-700.0" x2="620.0" y2="-700.0"/>
-<line class="wire" x1="560.0" y1="-700.0" x2="560.0" y2="-680.0"/>
-<line class="wire" x1="560.0" y1="-720.0" x2="560.0" y2="-700.0"/>
-<line class="wire" x1="620.0" y1="-700.0" x2="620.0" y2="-570.0"/>
-<line class="wire" x1="640.0" y1="-800.0" x2="640.0" y2="-650.0"/>
-<line class="wire" x1="600.0" y1="-650.0" x2="640.0" y2="-650.0"/>
-<line class="wire" x1="560.0" y1="-800.0" x2="640.0" y2="-800.0"/>
-<line class="wire" x1="560.0" y1="-800.0" x2="560.0" y2="-780.0"/>
-<line class="wire" x1="560.0" y1="-860.0" x2="560.0" y2="-800.0"/>
-<line class="wire" x1="560.0" y1="-940.0" x2="560.0" y2="-920.0"/>
-<line class="wire" x1="920.0" y1="-890.0" x2="960.0" y2="-890.0"/>
-<line class="wire" x1="1000.0" y1="-940.0" x2="1000.0" y2="-920.0"/>
-<line class="wire" x1="1000.0" y1="-890.0" x2="1060.0" y2="-890.0"/>
-<line class="wire" x1="1060.0" y1="-970.0" x2="1060.0" y2="-890.0"/>
-<line class="wire" x1="500.0" y1="-890.0" x2="560.0" y2="-890.0"/>
-<line class="wire" x1="500.0" y1="-970.0" x2="500.0" y2="-890.0"/>
-<line class="wire" x1="940.0" y1="-840.0" x2="1000.0" y2="-840.0"/>
-<line class="wire" x1="920.0" y1="-890.0" x2="920.0" y2="-740.0"/>
-<line class="wire" x1="1000.0" y1="-760.0" x2="1000.0" y2="-740.0"/>
-<line class="wire" x1="1000.0" y1="-740.0" x2="1160.0" y2="-740.0"/>
-<line class="wire" x1="1000.0" y1="-740.0" x2="1000.0" y2="-680.0"/>
-<line class="wire" x1="940.0" y1="-970.0" x2="940.0" y2="-840.0"/>
-<line class="wire" x1="1000.0" y1="-860.0" x2="1000.0" y2="-840.0"/>
-<line class="wire" x1="1000.0" y1="-840.0" x2="1160.0" y2="-840.0"/>
-<line class="wire" x1="1000.0" y1="-840.0" x2="1000.0" y2="-820.0"/>
-<line class="wire" x1="380.0" y1="-1040.0" x2="380.0" y2="-400.0"/>
-<line class="wire" x1="560.0" y1="-540.0" x2="560.0" y2="-500.0"/>
-<line class="wire" x1="500.0" y1="-570.0" x2="500.0" y2="-300.0"/>
-<line class="wire" x1="1000.0" y1="-540.0" x2="1000.0" y2="-500.0"/>
-<line class="wire" x1="1060.0" y1="-570.0" x2="1060.0" y2="-300.0"/>
-<line class="wire" x1="920.0" y1="-740.0" x2="1000.0" y2="-740.0"/>
-<line class="wire" x1="380.0" y1="-300.0" x2="500.0" y2="-300.0"/>
-<line class="wire" x1="1000.0" y1="-300.0" x2="1060.0" y2="-300.0"/>
-<line class="wire" x1="1200.0" y1="-1040.0" x2="1200.0" y2="-870.0"/>
-<line class="wire" x1="1260.0" y1="-840.0" x2="1260.0" y2="-740.0"/>
-<line class="wire" x1="1200.0" y1="-740.0" x2="1260.0" y2="-740.0"/>
-<line class="wire" x1="1200.0" y1="-840.0" x2="1260.0" y2="-840.0"/>
-<line class="wire" x1="1260.0" y1="-1040.0" x2="1260.0" y2="-840.0"/>
-<line class="wire" x1="1200.0" y1="-810.0" x2="1200.0" y2="-770.0"/>
-<line class="wire" x1="1200.0" y1="-710.0" x2="1200.0" y2="-670.0"/>
-<line class="wire" x1="940.0" y1="-300.0" x2="1000.0" y2="-300.0"/>
-<line class="wire" x1="620.0" y1="-300.0" x2="940.0" y2="-300.0"/>
-<line class="wire" x1="600.0" y1="-970.0" x2="940.0" y2="-970.0"/>
-<line class="wire" x1="700.0" y1="-810.0" x2="720.0" y2="-810.0"/>
-<line class="wire" x1="760.0" y1="-780.0" x2="760.0" y2="-760.0"/>
-<line class="wire" x1="620.0" y1="-570.0" x2="960.0" y2="-570.0"/>
-<line class="wire" x1="760.0" y1="-890.0" x2="920.0" y2="-890.0"/>
-<line class="wire" x1="760.0" y1="-890.0" x2="760.0" y2="-840.0"/>
-<line class="wire" x1="600.0" y1="-890.0" x2="760.0" y2="-890.0"/>
-<line class="wire" x1="760.0" y1="-810.0" x2="850.0" y2="-810.0"/>
-<line class="wire" x1="560.0" y1="-1040.0" x2="850.0" y2="-1040.0"/>
-<line class="wire" x1="700.0" y1="-760.0" x2="760.0" y2="-760.0"/>
-<line class="wire" x1="700.0" y1="-810.0" x2="700.0" y2="-760.0"/>
-<line class="wire" x1="760.0" y1="-650.0" x2="960.0" y2="-650.0"/>
-<line class="wire" x1="760.0" y1="-680.0" x2="760.0" y2="-650.0"/>
-<line class="wire" x1="640.0" y1="-650.0" x2="760.0" y2="-650.0"/>
-<line class="wire" x1="850.0" y1="-1040.0" x2="850.0" y2="-810.0"/>
-<line class="wire" x1="760.0" y1="-760.0" x2="760.0" y2="-740.0"/>
-<line class="wire" x1="590.0" y1="-750.0" x2="600.0" y2="-750.0"/>
-<line class="wire" x1="960.0" y1="-790.0" x2="970.0" y2="-790.0"/>
-<line class="wire" x1="1160.0" y1="-470.0" x2="1170.0" y2="-470.0"/>
-<line class="wire" x1="1030.0" y1="-470.0" x2="1040.0" y2="-470.0"/>
-<circle cx="380" cy="-300" r="3.5" fill="#0b6e4f"/>
-<circle cx="1000" cy="-300" r="3.5" fill="#0b6e4f"/>
-<circle cx="560" cy="-300" r="3.5" fill="#0b6e4f"/>
-<circle cx="940" cy="-300" r="3.5" fill="#0b6e4f"/>
-<circle cx="620" cy="-300" r="3.5" fill="#0b6e4f"/>
-<circle cx="560" cy="-1040" r="3.5" fill="#0b6e4f"/>
-<circle cx="850" cy="-1040" r="3.5" fill="#0b6e4f"/>
-<circle cx="1000" cy="-1040" r="3.5" fill="#0b6e4f"/>
-<circle cx="500" cy="-1040" r="3.5" fill="#0b6e4f"/>
-<circle cx="940" cy="-970" r="3.5" fill="#0b6e4f"/>
-<circle cx="620" cy="-570" r="3.5" fill="#0b6e4f"/>
-<circle cx="500" cy="-970" r="3.5" fill="#0b6e4f"/>
-<circle cx="1060" cy="-970" r="3.5" fill="#0b6e4f"/>
-<circle cx="1060" cy="-1040" r="3.5" fill="#0b6e4f"/>
-<circle cx="500" cy="-570" r="3.5" fill="#0b6e4f"/>
-<circle cx="500" cy="-300" r="3.5" fill="#0b6e4f"/>
-<circle cx="1060" cy="-570" r="3.5" fill="#0b6e4f"/>
-<circle cx="1060" cy="-300" r="3.5" fill="#0b6e4f"/>
-<circle cx="1140" cy="-300" r="3.5" fill="#0b6e4f"/>
-<circle cx="1200" cy="-1040" r="3.5" fill="#0b6e4f"/>
-<circle cx="1200" cy="-560" r="3.5" fill="#0b6e4f"/>
-<circle cx="560" cy="-700" r="3.5" fill="#0b6e4f"/>
-<circle cx="640" cy="-650" r="3.5" fill="#0b6e4f"/>
-<circle cx="560" cy="-800" r="3.5" fill="#0b6e4f"/>
-<circle cx="920" cy="-890" r="3.5" fill="#0b6e4f"/>
-<circle cx="1000" cy="-840" r="3.5" fill="#0b6e4f"/>
-<circle cx="1000" cy="-740" r="3.5" fill="#0b6e4f"/>
-<circle cx="1260" cy="-840" r="3.5" fill="#0b6e4f"/>
-<circle cx="760" cy="-760" r="3.5" fill="#0b6e4f"/>
-<circle cx="760" cy="-890" r="3.5" fill="#0b6e4f"/>
-<circle cx="760" cy="-650" r="3.5" fill="#0b6e4f"/>
-<rect class="dev" x="356.0" y="-386.0" width="48" height="32" rx="4"/>
-<text class="lbl" x="360.0" y="-366.0">Vdd</text>
-<circle class="pin" cx="380.0" cy="-280.0" r="4.2"/>
-<text class="plbl" x="386.0" y="-284.0">GND</text>
-<circle class="pin" cx="380.0" cy="-1040.0" r="4.2"/>
-<text class="plbl" x="386.0" y="-1044.0">v_dd</text>
-<g transform="translate(580.0,-370.0) scale(-1,1)"><circle class="dev" cx="0" cy="0" r="14"/></g>
-<text class="lbl" x="596.0" y="-366.0">Q1</text>
-<g transform="translate(980.0,-370.0)"><circle class="dev" cx="0" cy="0" r="14"/></g>
-<text class="lbl" x="996.0" y="-366.0">Q2</text>
-<g transform="translate(580.0,-570.0) scale(-1,1)"><line class="nmos" x1="-20" y1="0" x2="-7" y2="0"/><line class="nmos" x1="-7" y1="-16" x2="-7" y2="16"/><line class="nmos" x1="-2" y1="-16" x2="-2" y2="16"/><line class="nmos" x1="-2" y1="-12" x2="18" y2="-12"/><line class="nmos" x1="18" y1="-12" x2="18" y2="-30"/><line class="nmos" x1="-2" y1="12" x2="18" y2="12"/><line class="nmos" x1="18" y1="12" x2="18" y2="30"/></g>
-<text class="lbl" x="592.0" y="-566.0">M1A</text>
-<g transform="translate(1180.0,-370.0)"><circle class="dev" cx="0" cy="0" r="14"/></g>
-<text class="lbl" x="1196.0" y="-366.0">Q3</text>
-<rect class="dev" x="1356.0" y="-576.0" width="48" height="32" rx="4"/>
-<text class="lbl" x="1360.0" y="-556.0">p1</text>
-<rect class="dev" x="536.0" y="-486.0" width="48" height="32" rx="4"/>
-<text class="lbl" x="540.0" y="-466.0">Vmeas</text>
-<rect class="dev" x="1176.0" y="-656.0" width="48" height="32" rx="4"/>
-<text class="lbl" x="1180.0" y="-636.0">Vmeas1</text>
-<circle class="pin" cx="1000.0" cy="-520.0" r="4.2"/>
-<text class="plbl" x="1006.0" y="-524.0">v2</text>
-<circle class="pin" cx="1000.0" cy="-420.0" r="4.2"/>
-<text class="plbl" x="1006.0" y="-424.0">v3</text>
-<circle class="pin" cx="560.0" cy="-520.0" r="4.2"/>
-<text class="plbl" x="566.0" y="-524.0">v1</text>
-<rect class="dev" x="656.0" y="-986.0" width="48" height="32" rx="4"/>
-<text class="lbl" x="660.0" y="-966.0">p6</text>
-<g transform="translate(580.0,-890.0) scale(-1,1)"><line class="pmos" x1="-20" y1="0" x2="-7" y2="0"/><line class="pmos" x1="-7" y1="-16" x2="-7" y2="16"/><line class="pmos" x1="-2" y1="-16" x2="-2" y2="16"/><line class="pmos" x1="-2" y1="-12" x2="18" y2="-12"/><line class="pmos" x1="18" y1="-12" x2="18" y2="-30"/><line class="pmos" x1="-2" y1="12" x2="18" y2="12"/><line class="pmos" x1="18" y1="12" x2="18" y2="30"/><circle cx="-10" cy="0" r="3" fill="#ffffff" stroke="#b91c1c" stroke-width="1.6"/></g>
-<text class="lbl" x="592.0" y="-886.0">M4B</text>
-<rect class="dev" x="676.0" y="-586.0" width="48" height="32" rx="4"/>
-<text class="lbl" x="680.0" y="-566.0">p7</text>
-<rect class="dev" x="676.0" y="-666.0" width="48" height="32" rx="4"/>
-<text class="lbl" x="680.0" y="-646.0">p8</text>
-<rect class="dev" x="656.0" y="-906.0" width="48" height="32" rx="4"/>
-<text class="lbl" x="660.0" y="-886.0">p9</text>
-<g transform="translate(580.0,-650.0) scale(-1,1)"><line class="nmos" x1="-20" y1="0" x2="-7" y2="0"/><line class="nmos" x1="-7" y1="-16" x2="-7" y2="16"/><line class="nmos" x1="-2" y1="-16" x2="-2" y2="16"/><line class="nmos" x1="-2" y1="-12" x2="18" y2="-12"/><line class="nmos" x1="18" y1="-12" x2="18" y2="-30"/><line class="nmos" x1="-2" y1="12" x2="18" y2="12"/><line class="nmos" x1="18" y1="12" x2="18" y2="30"/></g>
-<text class="lbl" x="592.0" y="-646.0">M1B</text>
-<g transform="translate(980.0,-570.0)"><line class="nmos" x1="-20" y1="0" x2="-7" y2="0"/><line class="nmos" x1="-7" y1="-16" x2="-7" y2="16"/><line class="nmos" x1="-2" y1="-16" x2="-2" y2="16"/><line class="nmos" x1="-2" y1="-12" x2="18" y2="-12"/><line class="nmos" x1="18" y1="-12" x2="18" y2="-30"/><line class="nmos" x1="-2" y1="12" x2="18" y2="12"/><line class="nmos" x1="18" y1="12" x2="18" y2="30"/></g>
-<text class="lbl" x="992.0" y="-566.0">M2A</text>
-<g transform="translate(980.0,-650.0)"><line class="nmos" x1="-20" y1="0" x2="-7" y2="0"/><line class="nmos" x1="-7" y1="-16" x2="-7" y2="16"/><line class="nmos" x1="-2" y1="-16" x2="-2" y2="16"/><line class="nmos" x1="-2" y1="-12" x2="18" y2="-12"/><line class="nmos" x1="18" y1="-12" x2="18" y2="-30"/><line class="nmos" x1="-2" y1="12" x2="18" y2="12"/><line class="nmos" x1="18" y1="12" x2="18" y2="30"/></g>
-<text class="lbl" x="992.0" y="-646.0">M2B</text>
-<g transform="translate(580.0,-970.0) scale(-1,1)"><line class="pmos" x1="-20" y1="0" x2="-7" y2="0"/><line class="pmos" x1="-7" y1="-16" x2="-7" y2="16"/><line class="pmos" x1="-2" y1="-16" x2="-2" y2="16"/><line class="pmos" x1="-2" y1="-12" x2="18" y2="-12"/><line class="pmos" x1="18" y1="-12" x2="18" y2="-30"/><line class="pmos" x1="-2" y1="12" x2="18" y2="12"/><line class="pmos" x1="18" y1="12" x2="18" y2="30"/><circle cx="-10" cy="0" r="3" fill="#ffffff" stroke="#b91c1c" stroke-width="1.6"/></g>
-<text class="lbl" x="592.0" y="-966.0">M4A</text>
-<g transform="translate(980.0,-890.0)"><line class="pmos" x1="-20" y1="0" x2="-7" y2="0"/><line class="pmos" x1="-7" y1="-16" x2="-7" y2="16"/><line class="pmos" x1="-2" y1="-16" x2="-2" y2="16"/><line class="pmos" x1="-2" y1="-12" x2="18" y2="-12"/><line class="pmos" x1="18" y1="-12" x2="18" y2="-30"/><line class="pmos" x1="-2" y1="12" x2="18" y2="12"/><line class="pmos" x1="18" y1="12" x2="18" y2="30"/><circle cx="-10" cy="0" r="3" fill="#ffffff" stroke="#b91c1c" stroke-width="1.6"/></g>
-<text class="lbl" x="992.0" y="-886.0">M3B</text>
-<g transform="translate(980.0,-970.0)"><line class="pmos" x1="-20" y1="0" x2="-7" y2="0"/><line class="pmos" x1="-7" y1="-16" x2="-7" y2="16"/><line class="pmos" x1="-2" y1="-16" x2="-2" y2="16"/><line class="pmos" x1="-2" y1="-12" x2="18" y2="-12"/><line class="pmos" x1="18" y1="-12" x2="18" y2="-30"/><line class="pmos" x1="-2" y1="12" x2="18" y2="12"/><line class="pmos" x1="18" y1="12" x2="18" y2="30"/><circle cx="-10" cy="0" r="3" fill="#ffffff" stroke="#b91c1c" stroke-width="1.6"/></g>
-<text class="lbl" x="992.0" y="-966.0">M3A</text>
-<g transform="translate(1180.0,-840.0)"><line class="pmos" x1="-20" y1="0" x2="-7" y2="0"/><line class="pmos" x1="-7" y1="-16" x2="-7" y2="16"/><line class="pmos" x1="-2" y1="-16" x2="-2" y2="16"/><line class="pmos" x1="-2" y1="-12" x2="18" y2="-12"/><line class="pmos" x1="18" y1="-12" x2="18" y2="-30"/><line class="pmos" x1="-2" y1="12" x2="18" y2="12"/><line class="pmos" x1="18" y1="12" x2="18" y2="30"/><circle cx="-10" cy="0" r="3" fill="#ffffff" stroke="#b91c1c" stroke-width="1.6"/></g>
-<text class="lbl" x="1192.0" y="-836.0">M5A</text>
-<g transform="translate(1180.0,-740.0)"><line class="pmos" x1="-20" y1="0" x2="-7" y2="0"/><line class="pmos" x1="-7" y1="-16" x2="-7" y2="16"/><line class="pmos" x1="-2" y1="-16" x2="-2" y2="16"/><line class="pmos" x1="-2" y1="-12" x2="18" y2="-12"/><line class="pmos" x1="18" y1="-12" x2="18" y2="-30"/><line class="pmos" x1="-2" y1="12" x2="18" y2="12"/><line class="pmos" x1="18" y1="12" x2="18" y2="30"/><circle cx="-10" cy="0" r="3" fill="#ffffff" stroke="#b91c1c" stroke-width="1.6"/></g>
-<text class="lbl" x="1192.0" y="-736.0">M5B</text>
-<g transform="translate(740.0,-810.0)"><line class="pmos" x1="-20" y1="0" x2="-7" y2="0"/><line class="pmos" x1="-7" y1="-16" x2="-7" y2="16"/><line class="pmos" x1="-2" y1="-16" x2="-2" y2="16"/><line class="pmos" x1="-2" y1="-12" x2="18" y2="-12"/><line class="pmos" x1="18" y1="-12" x2="18" y2="-30"/><line class="pmos" x1="-2" y1="12" x2="18" y2="12"/><line class="pmos" x1="18" y1="12" x2="18" y2="30"/><circle cx="-10" cy="0" r="3" fill="#ffffff" stroke="#b91c1c" stroke-width="1.6"/></g>
-<text class="lbl" x="752.0" y="-806.0">Mstartup</text>
-<rect class="dev" x="736.0" y="-726.0" width="48" height="32" rx="4"/>
-<text class="lbl" x="740.0" y="-706.0">Vmeas2</text>
-<g transform="translate(1000.0,-440.0) scale(-1,1)"><polyline class="dev" fill="none" points="0,-30 0,-18 -6,-14 6,-8 -6,-2 6,4 -6,10 6,16 0,18 0,30"/></g>
-<text class="lbl" x="1010.0" y="-436.0">xr1</text>
-<g transform="translate(560.0,-720.0) scale(-1,1)"><polyline class="dev" fill="none" points="0,-30 0,-18 -6,-14 6,-8 -6,-2 6,4 -6,10 6,16 0,18 0,30"/></g>
-<text class="lbl" x="570.0" y="-716.0">xr4</text>
-<g transform="translate(1000.0,-760.0)"><polyline class="dev" fill="none" points="0,-30 0,-18 -6,-14 6,-8 -6,-2 6,4 -6,10 6,16 0,18 0,30"/></g>
-<text class="lbl" x="1010.0" y="-756.0">xr3</text>
-<g transform="translate(1200.0,-440.0)"><polyline class="dev" fill="none" points="0,-30 0,-18 -6,-14 6,-8 -6,-2 6,4 -6,10 6,16 0,18 0,30"/></g>
-<text class="lbl" x="1210.0" y="-436.0">xr2</text>
-<circle class="pin" cx="600.0" cy="-750.0" r="4.2"/>
-<text class="plbl" x="606.0" y="-754.0">GND</text>
-<circle class="pin" cx="1040.0" cy="-470.0" r="4.2"/>
-<text class="plbl" x="1046.0" y="-474.0">GND</text>
-<circle class="pin" cx="1160.0" cy="-470.0" r="4.2"/>
-<text class="plbl" x="1166.0" y="-474.0">GND</text>
-<circle class="pin" cx="960.0" cy="-790.0" r="4.2"/>
-<text class="plbl" x="966.0" y="-794.0">GND</text>
-<rect class="dev" x="1466.0" y="-996.0" width="48" height="32" rx="4"/>
-<text class="lbl" x="1470.0" y="-976.0">annot1</text>
-<rect class="dev" x="1466.0" y="-846.0" width="48" height="32" rx="4"/>
-<text class="lbl" x="1470.0" y="-826.0">annot2</text>
-<rect class="dev" x="186.0" y="-1036.0" width="48" height="32" rx="4"/>
-<text class="lbl" x="190.0" y="-1016.0">annot3</text>
-<rect class="dev" x="186.0" y="-886.0" width="48" height="32" rx="4"/>
-<text class="lbl" x="190.0" y="-866.0">annot4</text>
-<rect class="dev" x="1296.0" y="-376.0" width="48" height="32" rx="4"/>
-<text class="lbl" x="1300.0" y="-356.0">annot5</text>
-<rect class="dev" x="1296.0" y="-226.0" width="48" height="32" rx="4"/>
-<text class="lbl" x="1300.0" y="-206.0">annot6</text>
-<rect class="dev" x="1426.0" y="-376.0" width="48" height="32" rx="4"/>
-<text class="lbl" x="1430.0" y="-356.0">annot7</text>
-<rect class="dev" x="1426.0" y="-226.0" width="48" height="32" rx="4"/>
-<text class="lbl" x="1430.0" y="-206.0">annot8</text>
-<rect class="dev" x="1346.0" y="-996.0" width="48" height="32" rx="4"/>
-<text class="lbl" x="1350.0" y="-976.0">annot9</text>
-<rect class="dev" x="1346.0" y="-846.0" width="48" height="32" rx="4"/>
-<text class="lbl" x="1350.0" y="-826.0">annot10</text>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="700" version="1.1">
+<style type="text/css">
+.l0{
+  fill: #ffffff;
+  stroke: #ffffff;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 0.24;
+}
+.l1{
+  fill: #0099cc;
+  stroke: #0099cc;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 0.24;
+}
+.l2{
+  fill: #aaaaaa; fill-opacity: 0.2;
+  stroke: #aaaaaa;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 0.24;
+}
+.l3{
+  fill: #222222; fill-opacity: 0.5;
+  stroke: #222222;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 0.24;
+}
+.l4{
+  fill: #229900;
+  stroke: #229900;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 0.24;
+}
+.l5{
+  fill: #bb2200;
+  stroke: #bb2200;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 0.24;
+}
+.l6{
+  fill: #0066cc; fill-opacity: 0.5;
+  stroke: #0066cc;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 0.24;
+}
+.l7{
+  fill: #ff0000; fill-opacity: 0.5;
+  stroke: #ff0000;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 0.24;
+}
+.l8{
+  fill: #888800; fill-opacity: 0.5;
+  stroke: #888800;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 0.24;
+}
+.l9{
+  fill: #00aaaa; fill-opacity: 0.5;
+  stroke: #00aaaa;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 0.24;
+}
+.l10{
+  fill: #880088;
+  stroke: #880088;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 0.24;
+}
+.l11{
+  fill: #00ff00; fill-opacity: 0.5;
+  stroke: #00ff00;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 0.24;
+}
+.l12{
+  fill: #0000cc; fill-opacity: 0.5;
+  stroke: #0000cc;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 0.24;
+}
+.l13{
+  fill: #666600; fill-opacity: 0.5;
+  stroke: #666600;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 0.24;
+}
+.l14{
+  fill: #557755; fill-opacity: 0.2;
+  stroke: #557755;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 0.24;
+}
+.l15{
+  fill: #aa2222; fill-opacity: 0.5;
+  stroke: #aa2222;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 0.24;
+}
+.l16{
+  fill: #7ccc40; fill-opacity: 0.5;
+  stroke: #7ccc40;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 0.24;
+}
+.l17{
+  fill: #00ffcc; fill-opacity: 0.2;
+  stroke: #00ffcc;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 0.24;
+}
+.l18{
+  fill: #ce0097; fill-opacity: 0.5;
+  stroke: #ce0097;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 0.24;
+}
+.l19{
+  fill: #d2d46b; fill-opacity: 0.2;
+  stroke: #d2d46b;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 0.24;
+}
+.l20{
+  fill: #ef6158; fill-opacity: 0.2;
+  stroke: #ef6158;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 0.24;
+}
+.l21{
+  fill: #fdb200; fill-opacity: 0.2;
+  stroke: #fdb200;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-width: 0.24;
+}
+text {font-family: Sans-Serif;}
+</style>
+<rect class="l0" x="0" y="0" width="1000" height="700"/>
 </svg>
