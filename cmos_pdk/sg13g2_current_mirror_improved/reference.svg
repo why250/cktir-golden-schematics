@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="320.0 -600.0 1180.0 390.0" width="1298" height="429">
+<rect x="-100000" y="-100000" width="200000" height="200000" fill="#ffffff"/>
+<style>.wire{stroke:#0b6e4f;stroke-width:2.2;stroke-linecap:round;fill:none;}.dev{stroke:#1d3557;stroke-width:2.0;fill:#f8fafc;}.pmos{stroke:#b91c1c;stroke-width:2.0;fill:#fef2f2;}.nmos{stroke:#1d4ed8;stroke-width:2.0;fill:#eff6ff;}.pin{stroke:#7c2d12;stroke-width:1.6;fill:#ffedd5;}.lbl{font-family:monospace;font-size:11px;fill:#0f172a;}.plbl{font-family:monospace;font-size:11px;font-weight:bold;fill:#7c2d12;}</style>
+<line class="wire" x1="380.0" y1="-300.0" x2="380.0" y2="-280.0"/>
+<line class="wire" x1="540.0" y1="-370.0" x2="610.0" y2="-370.0"/>
+<line class="wire" x1="380.0" y1="-540.0" x2="380.0" y2="-400.0"/>
+<line class="wire" x1="380.0" y1="-540.0" x2="610.0" y2="-540.0"/>
+<line class="wire" x1="610.0" y1="-420.0" x2="610.0" y2="-400.0"/>
+<line class="wire" x1="650.0" y1="-370.0" x2="680.0" y2="-370.0"/>
+<line class="wire" x1="680.0" y1="-420.0" x2="680.0" y2="-370.0"/>
+<line class="wire" x1="610.0" y1="-420.0" x2="680.0" y2="-420.0"/>
+<line class="wire" x1="610.0" y1="-540.0" x2="610.0" y2="-520.0"/>
+<line class="wire" x1="610.0" y1="-460.0" x2="610.0" y2="-420.0"/>
+<line class="wire" x1="820.0" y1="-370.0" x2="890.0" y2="-370.0"/>
+<line class="wire" x1="1060.0" y1="-370.0" x2="1130.0" y2="-370.0"/>
+<line class="wire" x1="1320.0" y1="-370.0" x2="1390.0" y2="-370.0"/>
+<line class="wire" x1="1260.0" y1="-370.0" x2="1280.0" y2="-370.0"/>
+<line class="wire" x1="1000.0" y1="-370.0" x2="1020.0" y2="-370.0"/>
+<line class="wire" x1="760.0" y1="-370.0" x2="780.0" y2="-370.0"/>
+<line class="wire" x1="760.0" y1="-420.0" x2="760.0" y2="-370.0"/>
+<line class="wire" x1="380.0" y1="-300.0" x2="540.0" y2="-300.0"/>
+<line class="wire" x1="380.0" y1="-340.0" x2="380.0" y2="-300.0"/>
+<line class="wire" x1="540.0" y1="-370.0" x2="540.0" y2="-300.0"/>
+<line class="wire" x1="540.0" y1="-300.0" x2="610.0" y2="-300.0"/>
+<line class="wire" x1="610.0" y1="-340.0" x2="610.0" y2="-300.0"/>
+<line class="wire" x1="610.0" y1="-300.0" x2="820.0" y2="-300.0"/>
+<line class="wire" x1="820.0" y1="-340.0" x2="820.0" y2="-300.0"/>
+<line class="wire" x1="820.0" y1="-300.0" x2="890.0" y2="-300.0"/>
+<line class="wire" x1="890.0" y1="-370.0" x2="890.0" y2="-300.0"/>
+<line class="wire" x1="1060.0" y1="-340.0" x2="1060.0" y2="-300.0"/>
+<line class="wire" x1="940.0" y1="-300.0" x2="1060.0" y2="-300.0"/>
+<line class="wire" x1="940.0" y1="-320.0" x2="940.0" y2="-300.0"/>
+<line class="wire" x1="890.0" y1="-300.0" x2="940.0" y2="-300.0"/>
+<line class="wire" x1="1060.0" y1="-300.0" x2="1130.0" y2="-300.0"/>
+<line class="wire" x1="1130.0" y1="-370.0" x2="1130.0" y2="-300.0"/>
+<line class="wire" x1="1180.0" y1="-300.0" x2="1320.0" y2="-300.0"/>
+<line class="wire" x1="1320.0" y1="-340.0" x2="1320.0" y2="-300.0"/>
+<line class="wire" x1="1320.0" y1="-300.0" x2="1390.0" y2="-300.0"/>
+<line class="wire" x1="1390.0" y1="-370.0" x2="1390.0" y2="-300.0"/>
+<line class="wire" x1="1260.0" y1="-420.0" x2="1260.0" y2="-370.0"/>
+<line class="wire" x1="680.0" y1="-420.0" x2="760.0" y2="-420.0"/>
+<line class="wire" x1="1000.0" y1="-420.0" x2="1000.0" y2="-370.0"/>
+<line class="wire" x1="760.0" y1="-420.0" x2="1000.0" y2="-420.0"/>
+<line class="wire" x1="820.0" y1="-520.0" x2="940.0" y2="-520.0"/>
+<line class="wire" x1="940.0" y1="-520.0" x2="940.0" y2="-380.0"/>
+<line class="wire" x1="1180.0" y1="-320.0" x2="1180.0" y2="-300.0"/>
+<line class="wire" x1="1130.0" y1="-300.0" x2="1180.0" y2="-300.0"/>
+<line class="wire" x1="1180.0" y1="-520.0" x2="1180.0" y2="-370.0"/>
+<line class="wire" x1="1060.0" y1="-520.0" x2="1180.0" y2="-520.0"/>
+<line class="wire" x1="1000.0" y1="-420.0" x2="1260.0" y2="-420.0"/>
+<line class="wire" x1="1320.0" y1="-520.0" x2="1440.0" y2="-520.0"/>
+<line class="wire" x1="1440.0" y1="-520.0" x2="1440.0" y2="-380.0"/>
+<line class="wire" x1="1440.0" y1="-320.0" x2="1440.0" y2="-300.0"/>
+<line class="wire" x1="1390.0" y1="-300.0" x2="1440.0" y2="-300.0"/>
+<line class="wire" x1="820.0" y1="-440.0" x2="820.0" y2="-400.0"/>
+<line class="wire" x1="820.0" y1="-520.0" x2="820.0" y2="-500.0"/>
+<line class="wire" x1="1060.0" y1="-440.0" x2="1060.0" y2="-400.0"/>
+<line class="wire" x1="1060.0" y1="-520.0" x2="1060.0" y2="-500.0"/>
+<line class="wire" x1="1320.0" y1="-440.0" x2="1320.0" y2="-400.0"/>
+<line class="wire" x1="1320.0" y1="-520.0" x2="1320.0" y2="-500.0"/>
+<circle cx="380" cy="-300" r="3.5" fill="#0b6e4f"/>
+<circle cx="610" cy="-420" r="3.5" fill="#0b6e4f"/>
+<circle cx="680" cy="-420" r="3.5" fill="#0b6e4f"/>
+<circle cx="760" cy="-420" r="3.5" fill="#0b6e4f"/>
+<circle cx="540" cy="-300" r="3.5" fill="#0b6e4f"/>
+<circle cx="610" cy="-300" r="3.5" fill="#0b6e4f"/>
+<circle cx="820" cy="-300" r="3.5" fill="#0b6e4f"/>
+<circle cx="890" cy="-300" r="3.5" fill="#0b6e4f"/>
+<circle cx="1060" cy="-300" r="3.5" fill="#0b6e4f"/>
+<circle cx="940" cy="-300" r="3.5" fill="#0b6e4f"/>
+<circle cx="1130" cy="-300" r="3.5" fill="#0b6e4f"/>
+<circle cx="1180" cy="-300" r="3.5" fill="#0b6e4f"/>
+<circle cx="1320" cy="-300" r="3.5" fill="#0b6e4f"/>
+<circle cx="1390" cy="-300" r="3.5" fill="#0b6e4f"/>
+<circle cx="1000" cy="-420" r="3.5" fill="#0b6e4f"/>
+<rect class="dev" x="356.0" y="-386.0" width="48" height="32" rx="4"/>
+<text class="lbl" x="360.0" y="-366.0">Vdd</text>
+<circle class="pin" cx="380.0" cy="-280.0" r="4.2"/>
+<text class="plbl" x="386.0" y="-284.0">GND</text>
+<g transform="translate(630.0,-370.0) scale(-1,1)"><line class="nmos" x1="-20" y1="0" x2="-7" y2="0"/><line class="nmos" x1="-7" y1="-16" x2="-7" y2="16"/><line class="nmos" x1="-2" y1="-16" x2="-2" y2="16"/><line class="nmos" x1="-2" y1="-12" x2="18" y2="-12"/><line class="nmos" x1="18" y1="-12" x2="18" y2="-30"/><line class="nmos" x1="-2" y1="12" x2="18" y2="12"/><line class="nmos" x1="18" y1="12" x2="18" y2="30"/></g>
+<text class="lbl" x="642.0" y="-366.0">M1</text>
+<rect class="dev" x="586.0" y="-506.0" width="48" height="32" rx="4"/>
+<text class="lbl" x="590.0" y="-486.0">Ibias</text>
+<circle class="pin" cx="680.0" cy="-370.0" r="4.2"/>
+<text class="plbl" x="686.0" y="-374.0">v_gs</text>
+<circle class="pin" cx="380.0" cy="-540.0" r="4.2"/>
+<text class="plbl" x="386.0" y="-544.0">v_dd</text>
+<g transform="translate(800.0,-370.0)"><line class="nmos" x1="-20" y1="0" x2="-7" y2="0"/><line class="nmos" x1="-7" y1="-16" x2="-7" y2="16"/><line class="nmos" x1="-2" y1="-16" x2="-2" y2="16"/><line class="nmos" x1="-2" y1="-12" x2="18" y2="-12"/><line class="nmos" x1="18" y1="-12" x2="18" y2="-30"/><line class="nmos" x1="-2" y1="12" x2="18" y2="12"/><line class="nmos" x1="18" y1="12" x2="18" y2="30"/></g>
+<text class="lbl" x="812.0" y="-366.0">M2</text>
+<g transform="translate(1040.0,-370.0)"><line class="nmos" x1="-20" y1="0" x2="-7" y2="0"/><line class="nmos" x1="-7" y1="-16" x2="-7" y2="16"/><line class="nmos" x1="-2" y1="-16" x2="-2" y2="16"/><line class="nmos" x1="-2" y1="-12" x2="18" y2="-12"/><line class="nmos" x1="18" y1="-12" x2="18" y2="-30"/><line class="nmos" x1="-2" y1="12" x2="18" y2="12"/><line class="nmos" x1="18" y1="12" x2="18" y2="30"/></g>
+<text class="lbl" x="1052.0" y="-366.0">M3</text>
+<g transform="translate(1300.0,-370.0)"><line class="nmos" x1="-20" y1="0" x2="-7" y2="0"/><line class="nmos" x1="-7" y1="-16" x2="-7" y2="16"/><line class="nmos" x1="-2" y1="-16" x2="-2" y2="16"/><line class="nmos" x1="-2" y1="-12" x2="18" y2="-12"/><line class="nmos" x1="18" y1="-12" x2="18" y2="-30"/><line class="nmos" x1="-2" y1="12" x2="18" y2="12"/><line class="nmos" x1="18" y1="12" x2="18" y2="30"/></g>
+<text class="lbl" x="1312.0" y="-366.0">M4</text>
+<rect class="dev" x="916.0" y="-366.0" width="48" height="32" rx="4"/>
+<text class="lbl" x="920.0" y="-346.0">Vout1</text>
+<rect class="dev" x="1156.0" y="-366.0" width="48" height="32" rx="4"/>
+<text class="lbl" x="1160.0" y="-346.0">Vout2</text>
+<rect class="dev" x="1416.0" y="-366.0" width="48" height="32" rx="4"/>
+<text class="lbl" x="1420.0" y="-346.0">Vout3</text>
+<circle class="pin" cx="940.0" cy="-520.0" r="4.2"/>
+<text class="plbl" x="946.0" y="-524.0">out1</text>
+<circle class="pin" cx="1180.0" cy="-520.0" r="4.2"/>
+<text class="plbl" x="1186.0" y="-524.0">out2</text>
+<circle class="pin" cx="1440.0" cy="-520.0" r="4.2"/>
+<text class="plbl" x="1446.0" y="-524.0">out3</text>
+<rect class="dev" x="796.0" y="-486.0" width="48" height="32" rx="4"/>
+<text class="lbl" x="800.0" y="-466.0">Viout1</text>
+<rect class="dev" x="1036.0" y="-486.0" width="48" height="32" rx="4"/>
+<text class="lbl" x="1040.0" y="-466.0">Viout2</text>
+<rect class="dev" x="1296.0" y="-486.0" width="48" height="32" rx="4"/>
+<text class="lbl" x="1300.0" y="-466.0">Viout3</text>
+<rect class="dev" x="576.0" y="-286.0" width="48" height="32" rx="4"/>
+<text class="lbl" x="580.0" y="-266.0">annot1</text>
+<rect class="dev" x="786.0" y="-286.0" width="48" height="32" rx="4"/>
+<text class="lbl" x="790.0" y="-266.0">annot2</text>
+<rect class="dev" x="1026.0" y="-286.0" width="48" height="32" rx="4"/>
+<text class="lbl" x="1030.0" y="-266.0">annot3</text>
+<rect class="dev" x="1286.0" y="-286.0" width="48" height="32" rx="4"/>
+<text class="lbl" x="1290.0" y="-266.0">annot4</text>
+</svg>

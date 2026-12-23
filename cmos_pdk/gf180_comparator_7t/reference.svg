@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-760.0 -620.0 1040.0 910.0" width="1144" height="1000">
+<rect x="-100000" y="-100000" width="200000" height="200000" fill="#ffffff"/>
+<style>.wire{stroke:#0b6e4f;stroke-width:2.2;stroke-linecap:round;fill:none;}.dev{stroke:#1d3557;stroke-width:2.0;fill:#f8fafc;}.pmos{stroke:#b91c1c;stroke-width:2.0;fill:#fef2f2;}.nmos{stroke:#1d4ed8;stroke-width:2.0;fill:#eff6ff;}.pin{stroke:#7c2d12;stroke-width:1.6;fill:#ffedd5;}.lbl{font-family:monospace;font-size:11px;fill:#0f172a;}.plbl{font-family:monospace;font-size:11px;font-weight:bold;fill:#7c2d12;}</style>
+<g transform="translate(-200.0,-300.0)"><line class="pmos" x1="-20" y1="0" x2="-7" y2="0"/><line class="pmos" x1="-7" y1="-16" x2="-7" y2="16"/><line class="pmos" x1="-2" y1="-16" x2="-2" y2="16"/><line class="pmos" x1="-2" y1="-12" x2="18" y2="-12"/><line class="pmos" x1="18" y1="-12" x2="18" y2="-30"/><line class="pmos" x1="-2" y1="12" x2="18" y2="12"/><line class="pmos" x1="18" y1="12" x2="18" y2="30"/><circle cx="-10" cy="0" r="3" fill="#ffffff" stroke="#b91c1c" stroke-width="1.6"/></g>
+<text class="lbl" x="-188.0" y="-296.0">M1</text>
+<circle class="pin" cx="-180.0" cy="-270.0" r="4.2"/>
+<text class="plbl" x="-174.0" y="-274.0">n1</text>
+<circle class="pin" cx="-220.0" cy="-300.0" r="4.2"/>
+<text class="plbl" x="-214.0" y="-304.0">n1</text>
+<circle class="pin" cx="-180.0" cy="-330.0" r="4.2"/>
+<text class="plbl" x="-174.0" y="-334.0">vdd</text>
+<circle class="pin" cx="-180.0" cy="-300.0" r="4.2"/>
+<text class="plbl" x="-174.0" y="-304.0">vdd</text>
+<g transform="translate(200.0,-300.0)"><line class="pmos" x1="-20" y1="0" x2="-7" y2="0"/><line class="pmos" x1="-7" y1="-16" x2="-7" y2="16"/><line class="pmos" x1="-2" y1="-16" x2="-2" y2="16"/><line class="pmos" x1="-2" y1="-12" x2="18" y2="-12"/><line class="pmos" x1="18" y1="-12" x2="18" y2="-30"/><line class="pmos" x1="-2" y1="12" x2="18" y2="12"/><line class="pmos" x1="18" y1="12" x2="18" y2="30"/><circle cx="-10" cy="0" r="3" fill="#ffffff" stroke="#b91c1c" stroke-width="1.6"/></g>
+<text class="lbl" x="212.0" y="-296.0">M2</text>
+<circle class="pin" cx="220.0" cy="-270.0" r="4.2"/>
+<text class="plbl" x="226.0" y="-274.0">vout</text>
+<circle class="pin" cx="180.0" cy="-300.0" r="4.2"/>
+<text class="plbl" x="186.0" y="-304.0">n1</text>
+<circle class="pin" cx="220.0" cy="-330.0" r="4.2"/>
+<text class="plbl" x="226.0" y="-334.0">vdd</text>
+<circle class="pin" cx="220.0" cy="-300.0" r="4.2"/>
+<text class="plbl" x="226.0" y="-304.0">vdd</text>
+<g transform="translate(-200.0,-50.0)"><line class="nmos" x1="-20" y1="0" x2="-7" y2="0"/><line class="nmos" x1="-7" y1="-16" x2="-7" y2="16"/><line class="nmos" x1="-2" y1="-16" x2="-2" y2="16"/><line class="nmos" x1="-2" y1="-12" x2="18" y2="-12"/><line class="nmos" x1="18" y1="-12" x2="18" y2="-30"/><line class="nmos" x1="-2" y1="12" x2="18" y2="12"/><line class="nmos" x1="18" y1="12" x2="18" y2="30"/></g>
+<text class="lbl" x="-188.0" y="-46.0">M3</text>
+<circle class="pin" cx="-180.0" cy="-80.0" r="4.2"/>
+<text class="plbl" x="-174.0" y="-84.0">n1</text>
+<circle class="pin" cx="-220.0" cy="-50.0" r="4.2"/>
+<text class="plbl" x="-214.0" y="-54.0">vin</text>
+<circle class="pin" cx="-180.0" cy="-20.0" r="4.2"/>
+<text class="plbl" x="-174.0" y="-24.0">tail</text>
+<circle class="pin" cx="-180.0" cy="-50.0" r="4.2"/>
+<text class="plbl" x="-174.0" y="-54.0">vss</text>
+<g transform="translate(200.0,-50.0)"><line class="nmos" x1="-20" y1="0" x2="-7" y2="0"/><line class="nmos" x1="-7" y1="-16" x2="-7" y2="16"/><line class="nmos" x1="-2" y1="-16" x2="-2" y2="16"/><line class="nmos" x1="-2" y1="-12" x2="18" y2="-12"/><line class="nmos" x1="18" y1="-12" x2="18" y2="-30"/><line class="nmos" x1="-2" y1="12" x2="18" y2="12"/><line class="nmos" x1="18" y1="12" x2="18" y2="30"/></g>
+<text class="lbl" x="212.0" y="-46.0">M4</text>
+<circle class="pin" cx="220.0" cy="-80.0" r="4.2"/>
+<text class="plbl" x="226.0" y="-84.0">vout</text>
+<circle class="pin" cx="180.0" cy="-50.0" r="4.2"/>
+<text class="plbl" x="186.0" y="-54.0">vref</text>
+<circle class="pin" cx="220.0" cy="-20.0" r="4.2"/>
+<text class="plbl" x="226.0" y="-24.0">tail</text>
+<circle class="pin" cx="220.0" cy="-50.0" r="4.2"/>
+<text class="plbl" x="226.0" y="-54.0">vss</text>
+<g transform="translate(-500.0,200.0)"><line class="nmos" x1="-20" y1="0" x2="-7" y2="0"/><line class="nmos" x1="-7" y1="-16" x2="-7" y2="16"/><line class="nmos" x1="-2" y1="-16" x2="-2" y2="16"/><line class="nmos" x1="-2" y1="-12" x2="18" y2="-12"/><line class="nmos" x1="18" y1="-12" x2="18" y2="-30"/><line class="nmos" x1="-2" y1="12" x2="18" y2="12"/><line class="nmos" x1="18" y1="12" x2="18" y2="30"/></g>
+<text class="lbl" x="-488.0" y="204.0">M5</text>
+<circle class="pin" cx="-480.0" cy="170.0" r="4.2"/>
+<text class="plbl" x="-474.0" y="166.0">vbias</text>
+<circle class="pin" cx="-520.0" cy="200.0" r="4.2"/>
+<text class="plbl" x="-514.0" y="196.0">vbias</text>
+<circle class="pin" cx="-480.0" cy="230.0" r="4.2"/>
+<text class="plbl" x="-474.0" y="226.0">vss</text>
+<circle class="pin" cx="-480.0" cy="200.0" r="4.2"/>
+<text class="plbl" x="-474.0" y="196.0">vss</text>
+<g transform="translate(0.0,200.0)"><line class="nmos" x1="-20" y1="0" x2="-7" y2="0"/><line class="nmos" x1="-7" y1="-16" x2="-7" y2="16"/><line class="nmos" x1="-2" y1="-16" x2="-2" y2="16"/><line class="nmos" x1="-2" y1="-12" x2="18" y2="-12"/><line class="nmos" x1="18" y1="-12" x2="18" y2="-30"/><line class="nmos" x1="-2" y1="12" x2="18" y2="12"/><line class="nmos" x1="18" y1="12" x2="18" y2="30"/></g>
+<text class="lbl" x="12.0" y="204.0">M6</text>
+<circle class="pin" cx="20.0" cy="170.0" r="4.2"/>
+<text class="plbl" x="26.0" y="166.0">tail</text>
+<circle class="pin" cx="-20.0" cy="200.0" r="4.2"/>
+<text class="plbl" x="-14.0" y="196.0">vbias</text>
+<circle class="pin" cx="20.0" cy="230.0" r="4.2"/>
+<text class="plbl" x="26.0" y="226.0">vss</text>
+<circle class="pin" cx="20.0" cy="200.0" r="4.2"/>
+<text class="plbl" x="26.0" y="196.0">vss</text>
+<g transform="translate(-500.0,-300.0)"><line class="pmos" x1="-20" y1="0" x2="-7" y2="0"/><line class="pmos" x1="-7" y1="-16" x2="-7" y2="16"/><line class="pmos" x1="-2" y1="-16" x2="-2" y2="16"/><line class="pmos" x1="-2" y1="-12" x2="18" y2="-12"/><line class="pmos" x1="18" y1="-12" x2="18" y2="-30"/><line class="pmos" x1="-2" y1="12" x2="18" y2="12"/><line class="pmos" x1="18" y1="12" x2="18" y2="30"/><circle cx="-10" cy="0" r="3" fill="#ffffff" stroke="#b91c1c" stroke-width="1.6"/></g>
+<text class="lbl" x="-488.0" y="-296.0">M7</text>
+<circle class="pin" cx="-480.0" cy="-270.0" r="4.2"/>
+<text class="plbl" x="-474.0" y="-274.0">vbias</text>
+<circle class="pin" cx="-520.0" cy="-300.0" r="4.2"/>
+<text class="plbl" x="-514.0" y="-304.0">vss</text>
+<circle class="pin" cx="-480.0" cy="-330.0" r="4.2"/>
+<text class="plbl" x="-474.0" y="-334.0">vdd</text>
+<circle class="pin" cx="-480.0" cy="-300.0" r="4.2"/>
+<text class="plbl" x="-474.0" y="-304.0">vdd</text>
+<circle class="pin" cx="-700.0" cy="-560.0" r="4.2"/>
+<text class="plbl" x="-694.0" y="-564.0">vdd</text>
+<circle class="pin" cx="-700.0" cy="-530.0" r="4.2"/>
+<text class="plbl" x="-694.0" y="-534.0">vss</text>
+<circle class="pin" cx="-700.0" cy="-500.0" r="4.2"/>
+<text class="plbl" x="-694.0" y="-504.0">vin</text>
+<circle class="pin" cx="-700.0" cy="-470.0" r="4.2"/>
+<text class="plbl" x="-694.0" y="-474.0">vref</text>
+<circle class="pin" cx="-600.0" cy="-440.0" r="4.2"/>
+<text class="plbl" x="-594.0" y="-444.0">vout</text>
+</svg>

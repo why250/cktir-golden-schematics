@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-110.0 -150.0 460.0 330.0" width="506" height="363">
+<rect x="-100000" y="-100000" width="200000" height="200000" fill="#ffffff"/>
+<style>.wire{stroke:#0b6e4f;stroke-width:2.2;stroke-linecap:round;fill:none;}.dev{stroke:#1d3557;stroke-width:2.0;fill:#f8fafc;}.pmos{stroke:#b91c1c;stroke-width:2.0;fill:#fef2f2;}.nmos{stroke:#1d4ed8;stroke-width:2.0;fill:#eff6ff;}.pin{stroke:#7c2d12;stroke-width:1.6;fill:#ffedd5;}.lbl{font-family:monospace;font-size:11px;fill:#0f172a;}.plbl{font-family:monospace;font-size:11px;font-weight:bold;fill:#7c2d12;}</style>
+<line class="wire" x1="130.0" y1="0.0" x2="210.0" y2="-0.0"/>
+<line class="wire" x1="210.0" y1="-0.0" x2="210.0" y2="90.0"/>
+<line class="wire" x1="-20.0" y1="90.0" x2="210.0" y2="90.0"/>
+<line class="wire" x1="-20.0" y1="30.0" x2="-20.0" y2="90.0"/>
+<line class="wire" x1="-20.0" y1="30.0" x2="10.0" y2="30.0"/>
+<line class="wire" x1="-50.0" y1="-30.0" x2="10.0" y2="-30.0"/>
+<line class="wire" x1="-50.0" y1="-0.0" x2="10.0" y2="0.0"/>
+<line class="wire" x1="60.0" y1="50.0" x2="60.0" y2="120.0"/>
+<line class="wire" x1="30.0" y1="120.0" x2="60.0" y2="120.0"/>
+<line class="wire" x1="80.0" y1="40.0" x2="80.0" y2="120.0"/>
+<line class="wire" x1="80.0" y1="120.0" x2="110.0" y2="120.0"/>
+<line class="wire" x1="80.0" y1="-90.0" x2="80.0" y2="-40.0"/>
+<line class="wire" x1="60.0" y1="-90.0" x2="80.0" y2="-90.0"/>
+<line class="wire" x1="210.0" y1="-0.0" x2="290.0" y2="0.0"/>
+<circle cx="210" cy="0" r="3.5" fill="#0b6e4f"/>
+<circle class="pin" cx="-50.0" cy="-30.0" r="4.2"/>
+<text class="plbl" x="-44.0" y="-34.0">inp</text>
+<circle class="pin" cx="-50.0" cy="0.0" r="4.2"/>
+<text class="plbl" x="-44.0" y="-4.0">ena</text>
+<circle class="pin" cx="30.0" cy="120.0" r="4.2"/>
+<text class="plbl" x="36.0" y="116.0">bias</text>
+<circle class="pin" cx="60.0" cy="-90.0" r="4.2"/>
+<text class="plbl" x="66.0" y="-94.0">vdd</text>
+<circle class="pin" cx="110.0" cy="120.0" r="4.2"/>
+<text class="plbl" x="116.0" y="116.0">vss</text>
+<circle class="pin" cx="290.0" cy="0.0" r="4.2"/>
+<text class="plbl" x="296.0" y="-4.0">out</text>
+</svg>

@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-500.0 -410.0 1180.0 590.0" width="1298" height="649">
+<rect x="-100000" y="-100000" width="200000" height="200000" fill="#ffffff"/>
+<style>.wire{stroke:#0b6e4f;stroke-width:2.2;stroke-linecap:round;fill:none;}.dev{stroke:#1d3557;stroke-width:2.0;fill:#f8fafc;}.pmos{stroke:#b91c1c;stroke-width:2.0;fill:#fef2f2;}.nmos{stroke:#1d4ed8;stroke-width:2.0;fill:#eff6ff;}.pin{stroke:#7c2d12;stroke-width:1.6;fill:#ffedd5;}.lbl{font-family:monospace;font-size:11px;fill:#0f172a;}.plbl{font-family:monospace;font-size:11px;font-weight:bold;fill:#7c2d12;}</style>
+<line class="wire" x1="-340.0" y1="-140.0" x2="-280.0" y2="-140.0"/>
+<line class="wire" x1="-340.0" y1="-120.0" x2="-280.0" y2="-120.0"/>
+<line class="wire" x1="-340.0" y1="-100.0" x2="-280.0" y2="-100.0"/>
+<line class="wire" x1="-340.0" y1="-80.0" x2="-280.0" y2="-80.0"/>
+<line class="wire" x1="-340.0" y1="-60.0" x2="-280.0" y2="-60.0"/>
+<line class="wire" x1="-340.0" y1="-40.0" x2="-280.0" y2="-40.0"/>
+<line class="wire" x1="-340.0" y1="-20.0" x2="-280.0" y2="-20.0"/>
+<line class="wire" x1="-340.0" y1="0.0" x2="-280.0" y2="0.0"/>
+<line class="wire" x1="-340.0" y1="20.0" x2="-280.0" y2="20.0"/>
+<line class="wire" x1="-340.0" y1="40.0" x2="-280.0" y2="40.0"/>
+<line class="wire" x1="-340.0" y1="60.0" x2="-280.0" y2="60.0"/>
+<line class="wire" x1="-340.0" y1="80.0" x2="-280.0" y2="80.0"/>
+<line class="wire" x1="-340.0" y1="120.0" x2="-280.0" y2="120.0"/>
+<line class="wire" x1="230.0" y1="80.0" x2="280.0" y2="80.0"/>
+<line class="wire" x1="580.0" y1="-40.0" x2="620.0" y2="-40.0"/>
+<line class="wire" x1="20.0" y1="60.0" x2="50.0" y2="60.0"/>
+<line class="wire" x1="20.0" y1="40.0" x2="280.0" y2="40.0"/>
+<line class="wire" x1="-340.0" y1="100.0" x2="-280.0" y2="100.0"/>
+<line class="wire" x1="-440.0" y1="-220.0" x2="-390.0" y2="-220.0"/>
+<rect class="dev" x="-154.0" y="-36.0" width="48" height="32" rx="4"/>
+<text class="lbl" x="-150.0" y="-16.0">x1</text>
+<circle class="pin" cx="20.0" cy="-140.0" r="4.2"/>
+<text class="plbl" x="26.0" y="-144.0">vdda</text>
+<circle class="pin" cx="20.0" cy="-120.0" r="4.2"/>
+<text class="plbl" x="26.0" y="-124.0">vccd</text>
+<circle class="pin" cx="20.0" cy="-100.0" r="4.2"/>
+<text class="plbl" x="26.0" y="-104.0">vssd</text>
+<circle class="pin" cx="20.0" cy="-80.0" r="4.2"/>
+<text class="plbl" x="26.0" y="-84.0">vssa</text>
+<circle class="pin" cx="20.0" cy="-60.0" r="4.2"/>
+<text class="plbl" x="26.0" y="-64.0">adc_vrefH</text>
+<circle class="pin" cx="20.0" cy="-20.0" r="4.2"/>
+<text class="plbl" x="26.0" y="-24.0">adc_vrefL</text>
+<circle class="pin" cx="280.0" cy="20.0" r="4.2"/>
+<text class="plbl" x="286.0" y="16.0">vssa</text>
+<circle class="pin" cx="280.0" cy="0.0" r="4.2"/>
+<text class="plbl" x="286.0" y="-4.0">vdda</text>
+<circle class="pin" cx="280.0" cy="-20.0" r="4.2"/>
+<text class="plbl" x="286.0" y="-24.0">vssd</text>
+<circle class="pin" cx="280.0" cy="-40.0" r="4.2"/>
+<text class="plbl" x="286.0" y="-44.0">vccd</text>
+<circle class="pin" cx="620.0" cy="-40.0" r="4.2"/>
+<text class="plbl" x="626.0" y="-44.0">adc_comp_out</text>
+<circle class="pin" cx="240.0" cy="-150.0" r="4.2"/>
+<text class="plbl" x="246.0" y="-154.0">adc_in</text>
+<circle class="pin" cx="230.0" cy="80.0" r="4.2"/>
+<text class="plbl" x="236.0" y="76.0">adc_ena</text>
+<circle class="pin" cx="-340.0" cy="120.0" r="4.2"/>
+<text class="plbl" x="-334.0" y="116.0">adc_reset</text>
+<circle class="pin" cx="230.0" cy="-350.0" r="4.2"/>
+<text class="plbl" x="236.0" y="-354.0">vdda</text>
+<circle class="pin" cx="230.0" cy="-330.0" r="4.2"/>
+<text class="plbl" x="236.0" y="-334.0">vssa</text>
+<circle class="pin" cx="230.0" cy="-310.0" r="4.2"/>
+<text class="plbl" x="236.0" y="-314.0">vccd</text>
+<circle class="pin" cx="230.0" cy="-290.0" r="4.2"/>
+<text class="plbl" x="236.0" y="-294.0">vssd</text>
+<circle class="pin" cx="230.0" cy="-260.0" r="4.2"/>
+<text class="plbl" x="236.0" y="-264.0">adc_vrefH</text>
+<circle class="pin" cx="230.0" cy="-240.0" r="4.2"/>
+<text class="plbl" x="236.0" y="-244.0">adc_vrefL</text>
+<circle class="pin" cx="-440.0" cy="-220.0" r="4.2"/>
+<text class="plbl" x="-434.0" y="-224.0">adc_dac_val[11:0]</text>
+<rect class="dev" x="126.0" y="24.0" width="48" height="32" rx="4"/>
+<text class="lbl" x="130.0" y="44.0">p14</text>
+<rect class="dev" x="26.0" y="44.0" width="48" height="32" rx="4"/>
+<text class="lbl" x="30.0" y="64.0">l1</text>
+<circle class="pin" cx="230.0" cy="-220.0" r="4.2"/>
+<text class="plbl" x="236.0" y="-224.0">adc_trim</text>
+<circle class="pin" cx="20.0" cy="0.0" r="4.2"/>
+<text class="plbl" x="26.0" y="-4.0">adc_trim</text>
+<circle class="pin" cx="20.0" cy="20.0" r="4.2"/>
+<text class="plbl" x="26.0" y="16.0">adc_in</text>
+<circle class="pin" cx="230.0" cy="-200.0" r="4.2"/>
+<text class="plbl" x="236.0" y="-204.0">adc_vCM</text>
+<circle class="pin" cx="-340.0" cy="100.0" r="4.2"/>
+<text class="plbl" x="-334.0" y="96.0">adc_hold</text>
+<circle class="pin" cx="20.0" cy="-40.0" r="4.2"/>
+<text class="plbl" x="26.0" y="-44.0">adc_vCM</text>
+<circle class="pin" cx="280.0" cy="60.0" r="4.2"/>
+<text class="plbl" x="286.0" y="56.0">adc_vCM</text>
+<rect class="dev" x="406.0" y="-6.0" width="48" height="32" rx="4"/>
+<text class="lbl" x="410.0" y="14.0">x2</text>
+<circle class="pin" cx="-390.0" cy="-220.0" r="4.2"/>
+<text class="plbl" x="-384.0" y="-224.0">adc_dac_val[11:0]</text>
+<circle class="pin" cx="-340.0" cy="-140.0" r="4.2"/>
+<text class="plbl" x="-334.0" y="-144.0">adc_dac_val[0]</text>
+<circle class="pin" cx="-340.0" cy="-120.0" r="4.2"/>
+<text class="plbl" x="-334.0" y="-124.0">adc_dac_val[1]</text>
+<circle class="pin" cx="-340.0" cy="-100.0" r="4.2"/>
+<text class="plbl" x="-334.0" y="-104.0">adc_dac_val[2]</text>
+<circle class="pin" cx="-340.0" cy="-80.0" r="4.2"/>
+<text class="plbl" x="-334.0" y="-84.0">adc_dac_val[3]</text>
+<circle class="pin" cx="-340.0" cy="-60.0" r="4.2"/>
+<text class="plbl" x="-334.0" y="-64.0">adc_dac_val[4]</text>
+<circle class="pin" cx="-340.0" cy="-40.0" r="4.2"/>
+<text class="plbl" x="-334.0" y="-44.0">adc_dac_val[5]</text>
+<circle class="pin" cx="-340.0" cy="-20.0" r="4.2"/>
+<text class="plbl" x="-334.0" y="-24.0">adc_dac_val[6]</text>
+<circle class="pin" cx="-340.0" cy="0.0" r="4.2"/>
+<text class="plbl" x="-334.0" y="-4.0">adc_dac_val[7]</text>
+<circle class="pin" cx="-340.0" cy="20.0" r="4.2"/>
+<text class="plbl" x="-334.0" y="16.0">adc_dac_val[8]</text>
+<circle class="pin" cx="-340.0" cy="40.0" r="4.2"/>
+<text class="plbl" x="-334.0" y="36.0">adc_dac_val[9]</text>
+<circle class="pin" cx="-340.0" cy="60.0" r="4.2"/>
+<text class="plbl" x="-334.0" y="56.0">adc_dac_val[10]</text>
+<circle class="pin" cx="-340.0" cy="80.0" r="4.2"/>
+<text class="plbl" x="-334.0" y="76.0">adc_dac_val[11]</text>
+</svg>
