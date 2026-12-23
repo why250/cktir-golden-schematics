@@ -30,7 +30,7 @@ jobs:
             -v "${{ github.workspace }}:/work" \
             -w /work \
             hpretl/iic-osic-tools:latest \
-            --skip bash -lc "python3 /work/scripts/export_native_xschem.py /work"
+            --skip bash -lc "python3 /work/scripts/export_native_xschem.py /work --strict && python3 /work/scripts/verify_reference_svgs.py --repo-root /work --strict"
 
       - name: Fix file ownership & commit updated native reference SVGs
         run: |
