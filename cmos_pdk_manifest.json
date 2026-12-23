@@ -17,7 +17,9 @@
       "synced": 32,
       "kept": 0,
       "dry_run": 0
-    }
+    },
+    "with_svg": 32,
+    "with_spice": 26
   },
   "entries": [
     {
@@ -30,8 +32,8 @@
       "upstream_repo": "RTimothyEdwards/gf180mcu_ocd_ip__analog_switches",
       "upstream_commit": "c21d8c0fdd0ee3ca42f8cd496a55ed5afc3d88d1",
       "sch_path": "cmos_pdk/gf180_analog_switch/reference.sch",
-      "svg_path": null,
-      "spice_path": null,
+      "svg_path": "cmos_pdk/gf180_analog_switch/reference.svg",
+      "spice_path": "cmos_pdk/gf180_analog_switch/source.sp",
       "split": "heldout"
     },
     {
@@ -44,8 +46,8 @@
       "upstream_repo": "jonahsaunders/gf180mcu_jonah_saunders_ip__bandgap",
       "upstream_commit": "1ca83aab8f73ae0d661eb730c394a03c368d213c",
       "sch_path": "cmos_pdk/gf180_bandgap_core/reference.sch",
-      "svg_path": null,
-      "spice_path": null,
+      "svg_path": "cmos_pdk/gf180_bandgap_core/reference.svg",
+      "spice_path": "cmos_pdk/gf180_bandgap_core/source.sp",
       "split": "calibration"
     },
     {
@@ -58,7 +60,7 @@
       "upstream_repo": "RTimothyEdwards/gf180mcu_ocd_ip__biasgen",
       "upstream_commit": "96a93f811a10c0b63111a5bd862e3173300802d4",
       "sch_path": "cmos_pdk/gf180_bandgap_ocd/reference.sch",
-      "svg_path": null,
+      "svg_path": "cmos_pdk/gf180_bandgap_ocd/reference.svg",
       "spice_path": null,
       "split": "calibration"
     },
@@ -72,7 +74,7 @@
       "upstream_repo": "RTimothyEdwards/gf180mcu_ocd_ip__biasgen",
       "upstream_commit": "96a93f811a10c0b63111a5bd862e3173300802d4",
       "sch_path": "cmos_pdk/gf180_biasgen_ocd/reference.sch",
-      "svg_path": null,
+      "svg_path": "cmos_pdk/gf180_biasgen_ocd/reference.svg",
       "spice_path": null,
       "split": "calibration"
     },
@@ -86,7 +88,7 @@
       "upstream_repo": "RTimothyEdwards/gf180mcu_ocd_ip__biasgen",
       "upstream_commit": "96a93f811a10c0b63111a5bd862e3173300802d4",
       "sch_path": "cmos_pdk/gf180_classab_buffer/reference.sch",
-      "svg_path": null,
+      "svg_path": "cmos_pdk/gf180_classab_buffer/reference.svg",
       "spice_path": null,
       "split": "calibration"
     },
@@ -100,8 +102,8 @@
       "upstream_repo": "JasonDim/ttgf26c-duth-zerva-comparator-7t",
       "upstream_commit": "04e2e7d479f6edc1942d5698a99ca3b736da2436",
       "sch_path": "cmos_pdk/gf180_comparator_7t/reference.sch",
-      "svg_path": null,
-      "spice_path": null,
+      "svg_path": "cmos_pdk/gf180_comparator_7t/reference.svg",
+      "spice_path": "cmos_pdk/gf180_comparator_7t/source.sp",
       "split": "calibration"
     },
     {
@@ -114,8 +116,8 @@
       "upstream_repo": "RTimothyEdwards/gf180mcu_ocd_ip__biasgen",
       "upstream_commit": "96a93f811a10c0b63111a5bd862e3173300802d4",
       "sch_path": "cmos_pdk/gf180_folded_cascode_ab/reference.sch",
-      "svg_path": null,
-      "spice_path": null,
+      "svg_path": "cmos_pdk/gf180_folded_cascode_ab/reference.svg",
+      "spice_path": "cmos_pdk/gf180_folded_cascode_ab/source.sp",
       "split": "calibration"
     },
     {
@@ -128,8 +130,8 @@
       "upstream_repo": "RTimothyEdwards/gf180mcu_ocd_ip__biasgen",
       "upstream_commit": "96a93f811a10c0b63111a5bd862e3173300802d4",
       "sch_path": "cmos_pdk/gf180_level_shift_5v/reference.sch",
-      "svg_path": null,
-      "spice_path": null,
+      "svg_path": "cmos_pdk/gf180_level_shift_5v/reference.svg",
+      "spice_path": "cmos_pdk/gf180_level_shift_5v/source.sp",
       "split": "heldout"
     },
     {
@@ -142,8 +144,8 @@
       "upstream_repo": "RTimothyEdwards/gf180mcu_ocd_ip__por",
       "upstream_commit": "a6f16be7c509820f2bd50f7ac517edb58cf8a3f2",
       "sch_path": "cmos_pdk/gf180_por_schmitt/reference.sch",
-      "svg_path": null,
-      "spice_path": null,
+      "svg_path": "cmos_pdk/gf180_por_schmitt/reference.svg",
+      "spice_path": "cmos_pdk/gf180_por_schmitt/source.sp",
       "split": "heldout"
     },
     {
@@ -156,8 +158,8 @@
       "upstream_repo": "RTimothyEdwards/gf180mcu_ocd_ip__por",
       "upstream_commit": "a6f16be7c509820f2bd50f7ac517edb58cf8a3f2",
       "sch_path": "cmos_pdk/gf180_por_top/reference.sch",
-      "svg_path": null,
-      "spice_path": null,
+      "svg_path": "cmos_pdk/gf180_por_top/reference.svg",
+      "spice_path": "cmos_pdk/gf180_por_top/source.sp",
       "split": "heldout"
     },
     {
@@ -170,8 +172,8 @@
       "upstream_repo": "iic-jku/analog-circuit-design",
       "upstream_commit": "dcde904615547e60129589346718ebadce545b00",
       "sch_path": "cmos_pdk/sg13g2_bandgap_banba/reference.sch",
-      "svg_path": null,
-      "spice_path": null,
+      "svg_path": "cmos_pdk/sg13g2_bandgap_banba/reference.svg",
+      "spice_path": "cmos_pdk/sg13g2_bandgap_banba/source.sp",
       "split": "calibration"
     },
     {
@@ -184,8 +186,8 @@
       "upstream_repo": "iic-jku/analog-circuit-design",
       "upstream_commit": "dcde904615547e60129589346718ebadce545b00",
       "sch_path": "cmos_pdk/sg13g2_bandgap_simple/reference.sch",
-      "svg_path": null,
-      "spice_path": null,
+      "svg_path": "cmos_pdk/sg13g2_bandgap_simple/reference.svg",
+      "spice_path": "cmos_pdk/sg13g2_bandgap_simple/source.sp",
       "split": "calibration"
     },
     {
@@ -198,8 +200,8 @@
       "upstream_repo": "satouhfares/foldedOTA-sg13g2",
       "upstream_commit": "afb7226a61d207d83ceee2ecbd0ad64409c464d3",
       "sch_path": "cmos_pdk/sg13g2_bmr_bias/reference.sch",
-      "svg_path": null,
-      "spice_path": null,
+      "svg_path": "cmos_pdk/sg13g2_bmr_bias/reference.svg",
+      "spice_path": "cmos_pdk/sg13g2_bmr_bias/source.sp",
       "split": "heldout"
     },
     {
@@ -212,8 +214,8 @@
       "upstream_repo": "Manimohan05/SG13G2_2.4GHz_LC_VCO_FPLL",
       "upstream_commit": "af56ff897e0839488f032bf23f7c560111193e4c",
       "sch_path": "cmos_pdk/sg13g2_charge_pump/reference.sch",
-      "svg_path": null,
-      "spice_path": null,
+      "svg_path": "cmos_pdk/sg13g2_charge_pump/reference.svg",
+      "spice_path": "cmos_pdk/sg13g2_charge_pump/source.sp",
       "split": "heldout"
     },
     {
@@ -226,8 +228,8 @@
       "upstream_repo": "iic-jku/analog-circuit-design",
       "upstream_commit": "dcde904615547e60129589346718ebadce545b00",
       "sch_path": "cmos_pdk/sg13g2_current_mirror_improved/reference.sch",
-      "svg_path": null,
-      "spice_path": null,
+      "svg_path": "cmos_pdk/sg13g2_current_mirror_improved/reference.svg",
+      "spice_path": "cmos_pdk/sg13g2_current_mirror_improved/source.sp",
       "split": "calibration"
     },
     {
@@ -240,8 +242,8 @@
       "upstream_repo": "satouhfares/foldedOTA-sg13g2",
       "upstream_commit": "afb7226a61d207d83ceee2ecbd0ad64409c464d3",
       "sch_path": "cmos_pdk/sg13g2_folded_ota/reference.sch",
-      "svg_path": null,
-      "spice_path": null,
+      "svg_path": "cmos_pdk/sg13g2_folded_ota/reference.svg",
+      "spice_path": "cmos_pdk/sg13g2_folded_ota/source.sp",
       "split": "calibration"
     },
     {
@@ -254,8 +256,8 @@
       "upstream_repo": "Manimohan05/SG13G2_2.4GHz_LC_VCO_FPLL",
       "upstream_commit": "af56ff897e0839488f032bf23f7c560111193e4c",
       "sch_path": "cmos_pdk/sg13g2_fpll_top/reference.sch",
-      "svg_path": null,
-      "spice_path": null,
+      "svg_path": "cmos_pdk/sg13g2_fpll_top/reference.svg",
+      "spice_path": "cmos_pdk/sg13g2_fpll_top/source.sp",
       "split": "heldout"
     },
     {
@@ -268,8 +270,8 @@
       "upstream_repo": "Manimohan05/SG13G2_2.4GHz_LC_VCO_FPLL",
       "upstream_commit": "af56ff897e0839488f032bf23f7c560111193e4c",
       "sch_path": "cmos_pdk/sg13g2_lc_vco/reference.sch",
-      "svg_path": null,
-      "spice_path": null,
+      "svg_path": "cmos_pdk/sg13g2_lc_vco/reference.svg",
+      "spice_path": "cmos_pdk/sg13g2_lc_vco/source.sp",
       "split": "calibration"
     },
     {
@@ -282,8 +284,8 @@
       "upstream_repo": "iic-jku/analog-circuit-design",
       "upstream_commit": "dcde904615547e60129589346718ebadce545b00",
       "sch_path": "cmos_pdk/sg13g2_ota_5t/reference.sch",
-      "svg_path": null,
-      "spice_path": null,
+      "svg_path": "cmos_pdk/sg13g2_ota_5t/reference.svg",
+      "spice_path": "cmos_pdk/sg13g2_ota_5t/source.sp",
       "split": "calibration"
     },
     {
@@ -296,8 +298,8 @@
       "upstream_repo": "iic-jku/analog-circuit-design",
       "upstream_commit": "dcde904615547e60129589346718ebadce545b00",
       "sch_path": "cmos_pdk/sg13g2_ota_diff/reference.sch",
-      "svg_path": null,
-      "spice_path": null,
+      "svg_path": "cmos_pdk/sg13g2_ota_diff/reference.svg",
+      "spice_path": "cmos_pdk/sg13g2_ota_diff/source.sp",
       "split": "calibration"
     },
     {
@@ -310,8 +312,8 @@
       "upstream_repo": "iic-jku/analog-circuit-design",
       "upstream_commit": "dcde904615547e60129589346718ebadce545b00",
       "sch_path": "cmos_pdk/sg13g2_ota_improved/reference.sch",
-      "svg_path": null,
-      "spice_path": null,
+      "svg_path": "cmos_pdk/sg13g2_ota_improved/reference.svg",
+      "spice_path": "cmos_pdk/sg13g2_ota_improved/source.sp",
       "split": "heldout"
     },
     {
@@ -324,7 +326,7 @@
       "upstream_repo": "Manimohan05/SG13G2_2.4GHz_LC_VCO_FPLL",
       "upstream_commit": "af56ff897e0839488f032bf23f7c560111193e4c",
       "sch_path": "cmos_pdk/sg13g2_pfd/reference.sch",
-      "svg_path": null,
+      "svg_path": "cmos_pdk/sg13g2_pfd/reference.svg",
       "spice_path": null,
       "split": "heldout"
     },
@@ -338,7 +340,7 @@
       "upstream_repo": "chipfoundry/sky130_ef_ip__adc3v_12bit",
       "upstream_commit": "6c1a2fd41cf2676155134fc76f3e8d9556b312ff",
       "sch_path": "cmos_pdk/sky130_adc_12bit/reference.sch",
-      "svg_path": null,
+      "svg_path": "cmos_pdk/sky130_adc_12bit/reference.svg",
       "spice_path": null,
       "split": "calibration"
     },
@@ -352,8 +354,8 @@
       "upstream_repo": "johnkustin/bandgapReferenceCircuit",
       "upstream_commit": "7f9bb8bf0318db0888ac9a0bc881b0f2f36ea06b",
       "sch_path": "cmos_pdk/sky130_bandgap_amp/reference.sch",
-      "svg_path": null,
-      "spice_path": null,
+      "svg_path": "cmos_pdk/sky130_bandgap_amp/reference.svg",
+      "spice_path": "cmos_pdk/sky130_bandgap_amp/source.sp",
       "split": "calibration"
     },
     {
@@ -366,8 +368,8 @@
       "upstream_repo": "johnkustin/bandgapReferenceCircuit",
       "upstream_commit": "7f9bb8bf0318db0888ac9a0bc881b0f2f36ea06b",
       "sch_path": "cmos_pdk/sky130_bandgap_core/reference.sch",
-      "svg_path": null,
-      "spice_path": null,
+      "svg_path": "cmos_pdk/sky130_bandgap_core/reference.svg",
+      "spice_path": "cmos_pdk/sky130_bandgap_core/source.sp",
       "split": "heldout"
     },
     {
@@ -380,8 +382,8 @@
       "upstream_repo": "JasonDim/ttgf26c-duth-zerva-comparator-7t",
       "upstream_commit": "04e2e7d479f6edc1942d5698a99ca3b736da2436",
       "sch_path": "cmos_pdk/sky130_comparator_7t/reference.sch",
-      "svg_path": null,
-      "spice_path": null,
+      "svg_path": "cmos_pdk/sky130_comparator_7t/reference.svg",
+      "spice_path": "cmos_pdk/sky130_comparator_7t/source.sp",
       "split": "heldout"
     },
     {
@@ -394,8 +396,8 @@
       "upstream_repo": "AlexMenu/sky130_am_ip__ldo_01v8",
       "upstream_commit": "8c6ced9881799b4ed3786e67e6830cc2b0730458",
       "sch_path": "cmos_pdk/sky130_ldo_1v8/reference.sch",
-      "svg_path": null,
-      "spice_path": null,
+      "svg_path": "cmos_pdk/sky130_ldo_1v8/reference.svg",
+      "spice_path": "cmos_pdk/sky130_ldo_1v8/source.sp",
       "split": "calibration"
     },
     {
@@ -408,8 +410,8 @@
       "upstream_repo": "chennakeshavadasa/Low-dropout-Voltage-Regulator-LDO-using-SKY130PDK",
       "upstream_commit": "e6aadd00cad1c1159174dc0d2c48a0de601c05e7",
       "sch_path": "cmos_pdk/sky130_ldo_regulator/reference.sch",
-      "svg_path": null,
-      "spice_path": null,
+      "svg_path": "cmos_pdk/sky130_ldo_regulator/reference.svg",
+      "spice_path": "cmos_pdk/sky130_ldo_regulator/source.sp",
       "split": "calibration"
     },
     {
@@ -422,8 +424,8 @@
       "upstream_repo": "RTimothyEdwards/sky130_ef_ip__opamp",
       "upstream_commit": "e3ae288bad8407e96cf14d6169d6bf7c10c5eb7d",
       "sch_path": "cmos_pdk/sky130_opamp_ef/reference.sch",
-      "svg_path": null,
-      "spice_path": null,
+      "svg_path": "cmos_pdk/sky130_opamp_ef/reference.svg",
+      "spice_path": "cmos_pdk/sky130_opamp_ef/source.sp",
       "split": "calibration"
     },
     {
@@ -436,8 +438,8 @@
       "upstream_repo": "mole99/sky130_leo_ip__ota5t",
       "upstream_commit": "7c2cd7a68db53ce5ba928d368c51bcd770df820c",
       "sch_path": "cmos_pdk/sky130_ota_5t/reference.sch",
-      "svg_path": null,
-      "spice_path": null,
+      "svg_path": "cmos_pdk/sky130_ota_5t/reference.svg",
+      "spice_path": "cmos_pdk/sky130_ota_5t/source.sp",
       "split": "heldout"
     },
     {
@@ -450,8 +452,8 @@
       "upstream_repo": "efabless/sky130_ef_ip__power_on_reset",
       "upstream_commit": "de7a9fd892ccb2a4f7c9e77c1ad66bd3f4821704",
       "sch_path": "cmos_pdk/sky130_por/reference.sch",
-      "svg_path": null,
-      "spice_path": null,
+      "svg_path": "cmos_pdk/sky130_por/reference.svg",
+      "spice_path": "cmos_pdk/sky130_por/source.sp",
       "split": "calibration"
     },
     {
@@ -464,7 +466,7 @@
       "upstream_repo": "RTimothyEdwards/sky130_ef_ip__rdac3v_8bit",
       "upstream_commit": "73f0e42945b25aba44b02c5ad048ae9b4c4f5ead",
       "sch_path": "cmos_pdk/sky130_rdac_8bit/reference.sch",
-      "svg_path": null,
+      "svg_path": "cmos_pdk/sky130_rdac_8bit/reference.svg",
       "spice_path": null,
       "split": "heldout"
     }

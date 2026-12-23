@@ -1,0 +1,380 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-1110.0 -3310.0 2540.0 1430.0" width="1400" height="1000">
+<rect x="-100000" y="-100000" width="200000" height="200000" fill="#ffffff"/>
+<style>.wire{stroke:#0b6e4f;stroke-width:2.2;stroke-linecap:round;fill:none;}.dev{stroke:#1d3557;stroke-width:2.0;fill:#f8fafc;}.pmos{stroke:#b91c1c;stroke-width:2.0;fill:#fef2f2;}.nmos{stroke:#1d4ed8;stroke-width:2.0;fill:#eff6ff;}.pin{stroke:#7c2d12;stroke-width:1.6;fill:#ffedd5;}.lbl{font-family:monospace;font-size:11px;fill:#0f172a;}.plbl{font-family:monospace;font-size:11px;font-weight:bold;fill:#7c2d12;}</style>
+<line class="wire" x1="300.0" y1="-2900.0" x2="390.0" y2="-2900.0"/>
+<line class="wire" x1="300.0" y1="-2510.0" x2="390.0" y2="-2510.0"/>
+<line class="wire" x1="300.0" y1="-2790.0" x2="330.0" y2="-2790.0"/>
+<line class="wire" x1="300.0" y1="-2770.0" x2="340.0" y2="-2770.0"/>
+<line class="wire" x1="350.0" y1="-2990.0" x2="350.0" y2="-2770.0"/>
+<line class="wire" x1="300.0" y1="-2990.0" x2="340.0" y2="-2990.0"/>
+<line class="wire" x1="330.0" y1="-2970.0" x2="330.0" y2="-2790.0"/>
+<line class="wire" x1="300.0" y1="-2970.0" x2="330.0" y2="-2970.0"/>
+<line class="wire" x1="340.0" y1="-2990.0" x2="410.0" y2="-2990.0"/>
+<line class="wire" x1="300.0" y1="-2190.0" x2="340.0" y2="-2190.0"/>
+<line class="wire" x1="340.0" y1="-2190.0" x2="340.0" y2="-2120.0"/>
+<line class="wire" x1="300.0" y1="-2120.0" x2="340.0" y2="-2120.0"/>
+<line class="wire" x1="300.0" y1="-2210.0" x2="360.0" y2="-2210.0"/>
+<line class="wire" x1="360.0" y1="-2210.0" x2="360.0" y2="-2100.0"/>
+<line class="wire" x1="300.0" y1="-2100.0" x2="360.0" y2="-2100.0"/>
+<line class="wire" x1="360.0" y1="-2210.0" x2="420.0" y2="-2210.0"/>
+<line class="wire" x1="300.0" y1="-2580.0" x2="330.0" y2="-2580.0"/>
+<line class="wire" x1="330.0" y1="-2580.0" x2="330.0" y2="-2400.0"/>
+<line class="wire" x1="300.0" y1="-2400.0" x2="330.0" y2="-2400.0"/>
+<line class="wire" x1="300.0" y1="-2600.0" x2="350.0" y2="-2600.0"/>
+<line class="wire" x1="350.0" y1="-2600.0" x2="350.0" y2="-2380.0"/>
+<line class="wire" x1="300.0" y1="-2380.0" x2="350.0" y2="-2380.0"/>
+<line class="wire" x1="410.0" y1="-2950.0" x2="410.0" y2="-2670.0"/>
+<line class="wire" x1="390.0" y1="-2690.0" x2="470.0" y2="-2690.0"/>
+<line class="wire" x1="410.0" y1="-2670.0" x2="470.0" y2="-2670.0"/>
+<line class="wire" x1="430.0" y1="-2710.0" x2="470.0" y2="-2710.0"/>
+<line class="wire" x1="430.0" y1="-2930.0" x2="430.0" y2="-2710.0"/>
+<line class="wire" x1="-50.0" y1="-3210.0" x2="-50.0" y2="-2120.0"/>
+<line class="wire" x1="-340.0" y1="-3240.0" x2="-70.0" y2="-3240.0"/>
+<line class="wire" x1="-70.0" y1="-2560.0" x2="-0.0" y2="-2560.0"/>
+<line class="wire" x1="-70.0" y1="-2170.0" x2="-0.0" y2="-2170.0"/>
+<line class="wire" x1="470.0" y1="-2710.0" x2="540.0" y2="-2710.0"/>
+<line class="wire" x1="470.0" y1="-2690.0" x2="540.0" y2="-2690.0"/>
+<line class="wire" x1="470.0" y1="-2670.0" x2="540.0" y2="-2670.0"/>
+<line class="wire" x1="520.0" y1="-2650.0" x2="540.0" y2="-2650.0"/>
+<line class="wire" x1="520.0" y1="-3240.0" x2="520.0" y2="-2650.0"/>
+<line class="wire" x1="-70.0" y1="-3240.0" x2="520.0" y2="-3240.0"/>
+<line class="wire" x1="-50.0" y1="-3210.0" x2="500.0" y2="-3210.0"/>
+<line class="wire" x1="500.0" y1="-3210.0" x2="500.0" y2="-2730.0"/>
+<line class="wire" x1="500.0" y1="-2730.0" x2="540.0" y2="-2730.0"/>
+<line class="wire" x1="-340.0" y1="-3210.0" x2="-50.0" y2="-3210.0"/>
+<line class="wire" x1="-50.0" y1="-2900.0" x2="-0.0" y2="-2900.0"/>
+<line class="wire" x1="-50.0" y1="-2510.0" x2="-0.0" y2="-2510.0"/>
+<line class="wire" x1="-90.0" y1="-2370.0" x2="0.0" y2="-2370.0"/>
+<line class="wire" x1="-110.0" y1="-2390.0" x2="0.0" y2="-2390.0"/>
+<line class="wire" x1="-130.0" y1="-2410.0" x2="0.0" y2="-2410.0"/>
+<line class="wire" x1="-150.0" y1="-2430.0" x2="0.0" y2="-2430.0"/>
+<line class="wire" x1="-170.0" y1="-2450.0" x2="0.0" y2="-2450.0"/>
+<line class="wire" x1="-190.0" y1="-2470.0" x2="0.0" y2="-2470.0"/>
+<line class="wire" x1="-90.0" y1="-2760.0" x2="0.0" y2="-2760.0"/>
+<line class="wire" x1="-110.0" y1="-2780.0" x2="0.0" y2="-2780.0"/>
+<line class="wire" x1="-130.0" y1="-2800.0" x2="0.0" y2="-2800.0"/>
+<line class="wire" x1="-150.0" y1="-2820.0" x2="0.0" y2="-2820.0"/>
+<line class="wire" x1="-170.0" y1="-2840.0" x2="0.0" y2="-2840.0"/>
+<line class="wire" x1="-190.0" y1="-2860.0" x2="0.0" y2="-2860.0"/>
+<line class="wire" x1="-390.0" y1="-2950.0" x2="410.0" y2="-2950.0"/>
+<line class="wire" x1="-390.0" y1="-2930.0" x2="430.0" y2="-2930.0"/>
+<line class="wire" x1="-210.0" y1="-2600.0" x2="-0.0" y2="-2600.0"/>
+<line class="wire" x1="-210.0" y1="-2600.0" x2="-210.0" y2="-2210.0"/>
+<line class="wire" x1="-210.0" y1="-2210.0" x2="-0.0" y2="-2210.0"/>
+<line class="wire" x1="-230.0" y1="-2230.0" x2="-0.0" y2="-2230.0"/>
+<line class="wire" x1="-230.0" y1="-2620.0" x2="-230.0" y2="-2230.0"/>
+<line class="wire" x1="-230.0" y1="-2620.0" x2="0.0" y2="-2620.0"/>
+<line class="wire" x1="-250.0" y1="-2640.0" x2="-0.0" y2="-2640.0"/>
+<line class="wire" x1="-250.0" y1="-2640.0" x2="-250.0" y2="-2250.0"/>
+<line class="wire" x1="-250.0" y1="-2250.0" x2="-0.0" y2="-2250.0"/>
+<line class="wire" x1="-270.0" y1="-2660.0" x2="-0.0" y2="-2660.0"/>
+<line class="wire" x1="-270.0" y1="-2660.0" x2="-270.0" y2="-2270.0"/>
+<line class="wire" x1="-270.0" y1="-2270.0" x2="-0.0" y2="-2270.0"/>
+<line class="wire" x1="-290.0" y1="-2680.0" x2="-0.0" y2="-2680.0"/>
+<line class="wire" x1="-290.0" y1="-2680.0" x2="-290.0" y2="-2290.0"/>
+<line class="wire" x1="-290.0" y1="-2290.0" x2="-0.0" y2="-2290.0"/>
+<line class="wire" x1="-310.0" y1="-2700.0" x2="-0.0" y2="-2700.0"/>
+<line class="wire" x1="-310.0" y1="-2310.0" x2="0.0" y2="-2310.0"/>
+<line class="wire" x1="-310.0" y1="-2700.0" x2="-310.0" y2="-2310.0"/>
+<line class="wire" x1="-330.0" y1="-2330.0" x2="-0.0" y2="-2330.0"/>
+<line class="wire" x1="-330.0" y1="-2720.0" x2="-330.0" y2="-2330.0"/>
+<line class="wire" x1="-330.0" y1="-2720.0" x2="-0.0" y2="-2720.0"/>
+<line class="wire" x1="-350.0" y1="-2740.0" x2="-0.0" y2="-2740.0"/>
+<line class="wire" x1="-350.0" y1="-2350.0" x2="-0.0" y2="-2350.0"/>
+<line class="wire" x1="-350.0" y1="-2740.0" x2="-350.0" y2="-2350.0"/>
+<line class="wire" x1="-390.0" y1="-2740.0" x2="-350.0" y2="-2740.0"/>
+<line class="wire" x1="-390.0" y1="-2720.0" x2="-330.0" y2="-2720.0"/>
+<line class="wire" x1="-390.0" y1="-2700.0" x2="-310.0" y2="-2700.0"/>
+<line class="wire" x1="-390.0" y1="-2680.0" x2="-290.0" y2="-2680.0"/>
+<line class="wire" x1="-390.0" y1="-2660.0" x2="-270.0" y2="-2660.0"/>
+<line class="wire" x1="-390.0" y1="-2640.0" x2="-250.0" y2="-2640.0"/>
+<line class="wire" x1="-390.0" y1="-2620.0" x2="-230.0" y2="-2620.0"/>
+<line class="wire" x1="-390.0" y1="-2600.0" x2="-210.0" y2="-2600.0"/>
+<line class="wire" x1="840.0" y1="-2730.0" x2="1010.0" y2="-2730.0"/>
+<line class="wire" x1="1310.0" y1="-2750.0" x2="1370.0" y2="-2750.0"/>
+<line class="wire" x1="910.0" y1="-2710.0" x2="1010.0" y2="-2710.0"/>
+<line class="wire" x1="910.0" y1="-2710.0" x2="910.0" y2="-2570.0"/>
+<line class="wire" x1="840.0" y1="-2570.0" x2="910.0" y2="-2570.0"/>
+<line class="wire" x1="520.0" y1="-3240.0" x2="970.0" y2="-3240.0"/>
+<line class="wire" x1="970.0" y1="-3240.0" x2="970.0" y2="-2690.0"/>
+<line class="wire" x1="970.0" y1="-2690.0" x2="1010.0" y2="-2690.0"/>
+<line class="wire" x1="940.0" y1="-2750.0" x2="1010.0" y2="-2750.0"/>
+<line class="wire" x1="940.0" y1="-3210.0" x2="940.0" y2="-2750.0"/>
+<line class="wire" x1="500.0" y1="-3210.0" x2="940.0" y2="-3210.0"/>
+<line class="wire" x1="-610.0" y1="-3150.0" x2="-530.0" y2="-3150.0"/>
+<line class="wire" x1="-610.0" y1="-3130.0" x2="-530.0" y2="-3130.0"/>
+<line class="wire" x1="-610.0" y1="-3050.0" x2="-530.0" y2="-3050.0"/>
+<line class="wire" x1="-610.0" y1="-3030.0" x2="-530.0" y2="-3030.0"/>
+<line class="wire" x1="-610.0" y1="-2950.0" x2="-530.0" y2="-2950.0"/>
+<line class="wire" x1="-610.0" y1="-2930.0" x2="-530.0" y2="-2930.0"/>
+<line class="wire" x1="-610.0" y1="-2850.0" x2="-530.0" y2="-2850.0"/>
+<line class="wire" x1="-610.0" y1="-2830.0" x2="-530.0" y2="-2830.0"/>
+<line class="wire" x1="-610.0" y1="-2750.0" x2="-530.0" y2="-2750.0"/>
+<line class="wire" x1="-610.0" y1="-2730.0" x2="-530.0" y2="-2730.0"/>
+<line class="wire" x1="-610.0" y1="-2650.0" x2="-530.0" y2="-2650.0"/>
+<line class="wire" x1="-610.0" y1="-2630.0" x2="-530.0" y2="-2630.0"/>
+<line class="wire" x1="-610.0" y1="-2550.0" x2="-530.0" y2="-2550.0"/>
+<line class="wire" x1="-610.0" y1="-2530.0" x2="-530.0" y2="-2530.0"/>
+<line class="wire" x1="-610.0" y1="-2450.0" x2="-530.0" y2="-2450.0"/>
+<line class="wire" x1="-610.0" y1="-2430.0" x2="-530.0" y2="-2430.0"/>
+<line class="wire" x1="-980.0" y1="-3150.0" x2="-910.0" y2="-3150.0"/>
+<line class="wire" x1="-980.0" y1="-3150.0" x2="-980.0" y2="-2450.0"/>
+<line class="wire" x1="-980.0" y1="-2450.0" x2="-910.0" y2="-2450.0"/>
+<line class="wire" x1="-980.0" y1="-2550.0" x2="-910.0" y2="-2550.0"/>
+<line class="wire" x1="-980.0" y1="-2650.0" x2="-910.0" y2="-2650.0"/>
+<line class="wire" x1="-980.0" y1="-2750.0" x2="-910.0" y2="-2750.0"/>
+<line class="wire" x1="-980.0" y1="-2850.0" x2="-910.0" y2="-2850.0"/>
+<line class="wire" x1="-980.0" y1="-2950.0" x2="-910.0" y2="-2950.0"/>
+<line class="wire" x1="-980.0" y1="-3050.0" x2="-910.0" y2="-3050.0"/>
+<line class="wire" x1="-960.0" y1="-3090.0" x2="-910.0" y2="-3090.0"/>
+<line class="wire" x1="-960.0" y1="-3090.0" x2="-960.0" y2="-2390.0"/>
+<line class="wire" x1="-960.0" y1="-2390.0" x2="-910.0" y2="-2390.0"/>
+<line class="wire" x1="-960.0" y1="-2490.0" x2="-910.0" y2="-2490.0"/>
+<line class="wire" x1="-960.0" y1="-2590.0" x2="-910.0" y2="-2590.0"/>
+<line class="wire" x1="-960.0" y1="-2690.0" x2="-910.0" y2="-2690.0"/>
+<line class="wire" x1="-960.0" y1="-2790.0" x2="-910.0" y2="-2790.0"/>
+<line class="wire" x1="-960.0" y1="-2890.0" x2="-910.0" y2="-2890.0"/>
+<line class="wire" x1="-960.0" y1="-2990.0" x2="-910.0" y2="-2990.0"/>
+<line class="wire" x1="-940.0" y1="-3130.0" x2="-910.0" y2="-3130.0"/>
+<line class="wire" x1="-940.0" y1="-3130.0" x2="-940.0" y2="-2430.0"/>
+<line class="wire" x1="-940.0" y1="-2430.0" x2="-910.0" y2="-2430.0"/>
+<line class="wire" x1="-940.0" y1="-2530.0" x2="-910.0" y2="-2530.0"/>
+<line class="wire" x1="-940.0" y1="-2630.0" x2="-910.0" y2="-2630.0"/>
+<line class="wire" x1="-940.0" y1="-2730.0" x2="-910.0" y2="-2730.0"/>
+<line class="wire" x1="-940.0" y1="-2830.0" x2="-910.0" y2="-2830.0"/>
+<line class="wire" x1="-940.0" y1="-2930.0" x2="-910.0" y2="-2930.0"/>
+<line class="wire" x1="-940.0" y1="-3030.0" x2="-910.0" y2="-3030.0"/>
+<line class="wire" x1="-1040.0" y1="-2410.0" x2="-910.0" y2="-2410.0"/>
+<line class="wire" x1="-1040.0" y1="-2510.0" x2="-910.0" y2="-2510.0"/>
+<line class="wire" x1="-1040.0" y1="-2610.0" x2="-910.0" y2="-2610.0"/>
+<line class="wire" x1="-1040.0" y1="-2710.0" x2="-910.0" y2="-2710.0"/>
+<line class="wire" x1="-1040.0" y1="-2810.0" x2="-910.0" y2="-2810.0"/>
+<line class="wire" x1="-1040.0" y1="-2910.0" x2="-910.0" y2="-2910.0"/>
+<line class="wire" x1="-1040.0" y1="-3010.0" x2="-910.0" y2="-3010.0"/>
+<line class="wire" x1="-1040.0" y1="-3110.0" x2="-910.0" y2="-3110.0"/>
+<line class="wire" x1="-1050.0" y1="-3150.0" x2="-980.0" y2="-3150.0"/>
+<line class="wire" x1="-1030.0" y1="-3220.0" x2="-960.0" y2="-3220.0"/>
+<line class="wire" x1="-960.0" y1="-3220.0" x2="-960.0" y2="-3090.0"/>
+<line class="wire" x1="-940.0" y1="-3250.0" x2="-940.0" y2="-3130.0"/>
+<line class="wire" x1="-1030.0" y1="-3250.0" x2="-940.0" y2="-3250.0"/>
+<line class="wire" x1="500.0" y1="-2730.0" x2="500.0" y2="-2510.0"/>
+<line class="wire" x1="500.0" y1="-2510.0" x2="540.0" y2="-2510.0"/>
+<line class="wire" x1="520.0" y1="-2650.0" x2="520.0" y2="-2430.0"/>
+<line class="wire" x1="520.0" y1="-2430.0" x2="540.0" y2="-2430.0"/>
+<line class="wire" x1="430.0" y1="-2710.0" x2="430.0" y2="-2450.0"/>
+<line class="wire" x1="430.0" y1="-2450.0" x2="540.0" y2="-2450.0"/>
+<line class="wire" x1="410.0" y1="-2670.0" x2="410.0" y2="-2490.0"/>
+<line class="wire" x1="410.0" y1="-2490.0" x2="540.0" y2="-2490.0"/>
+<line class="wire" x1="950.0" y1="-2730.0" x2="950.0" y2="-2510.0"/>
+<line class="wire" x1="840.0" y1="-2510.0" x2="950.0" y2="-2510.0"/>
+<line class="wire" x1="390.0" y1="-2470.0" x2="540.0" y2="-2470.0"/>
+<line class="wire" x1="390.0" y1="-2510.0" x2="390.0" y2="-2470.0"/>
+<line class="wire" x1="390.0" y1="-2900.0" x2="390.0" y2="-2690.0"/>
+<line class="wire" x1="300.0" y1="-2080.0" x2="360.0" y2="-2080.0"/>
+<line class="wire" x1="300.0" y1="-2060.0" x2="340.0" y2="-2060.0"/>
+<line class="wire" x1="340.0" y1="-2060.0" x2="340.0" y2="-2000.0"/>
+<line class="wire" x1="300.0" y1="-2000.0" x2="340.0" y2="-2000.0"/>
+<line class="wire" x1="360.0" y1="-2080.0" x2="360.0" y2="-1980.0"/>
+<line class="wire" x1="300.0" y1="-1980.0" x2="360.0" y2="-1980.0"/>
+<line class="wire" x1="300.0" y1="-1960.0" x2="360.0" y2="-1960.0"/>
+<line class="wire" x1="360.0" y1="-1960.0" x2="360.0" y2="-1940.0"/>
+<line class="wire" x1="300.0" y1="-1940.0" x2="360.0" y2="-1940.0"/>
+<line class="wire" x1="340.0" y1="-2770.0" x2="350.0" y2="-2770.0"/>
+<line class="wire" x1="300.0" y1="-3030.0" x2="330.0" y2="-3030.0"/>
+<line class="wire" x1="330.0" y1="-3070.0" x2="330.0" y2="-3030.0"/>
+<line class="wire" x1="300.0" y1="-3070.0" x2="330.0" y2="-3070.0"/>
+<line class="wire" x1="300.0" y1="-3090.0" x2="350.0" y2="-3090.0"/>
+<line class="wire" x1="350.0" y1="-3090.0" x2="350.0" y2="-3010.0"/>
+<line class="wire" x1="300.0" y1="-3010.0" x2="350.0" y2="-3010.0"/>
+<line class="wire" x1="300.0" y1="-3110.0" x2="350.0" y2="-3110.0"/>
+<line class="wire" x1="350.0" y1="-3130.0" x2="350.0" y2="-3110.0"/>
+<line class="wire" x1="300.0" y1="-3130.0" x2="350.0" y2="-3130.0"/>
+<line class="wire" x1="-90.0" y1="-2760.0" x2="-90.0" y2="-2370.0"/>
+<line class="wire" x1="-110.0" y1="-2780.0" x2="-110.0" y2="-2390.0"/>
+<line class="wire" x1="-130.0" y1="-2800.0" x2="-130.0" y2="-2410.0"/>
+<line class="wire" x1="-150.0" y1="-2820.0" x2="-150.0" y2="-2430.0"/>
+<line class="wire" x1="-170.0" y1="-2840.0" x2="-170.0" y2="-2450.0"/>
+<line class="wire" x1="-190.0" y1="-2860.0" x2="-190.0" y2="-2470.0"/>
+<line class="wire" x1="-390.0" y1="-2470.0" x2="-190.0" y2="-2470.0"/>
+<line class="wire" x1="-390.0" y1="-2450.0" x2="-170.0" y2="-2450.0"/>
+<line class="wire" x1="-390.0" y1="-2430.0" x2="-150.0" y2="-2430.0"/>
+<line class="wire" x1="-390.0" y1="-2410.0" x2="-130.0" y2="-2410.0"/>
+<line class="wire" x1="-390.0" y1="-2390.0" x2="-110.0" y2="-2390.0"/>
+<line class="wire" x1="-390.0" y1="-2370.0" x2="-90.0" y2="-2370.0"/>
+<line class="wire" x1="-70.0" y1="-2970.0" x2="0.0" y2="-2970.0"/>
+<line class="wire" x1="-70.0" y1="-1940.0" x2="-0.0" y2="-1940.0"/>
+<line class="wire" x1="-70.0" y1="-2060.0" x2="-0.0" y2="-2060.0"/>
+<line class="wire" x1="-50.0" y1="-2120.0" x2="-0.0" y2="-2120.0"/>
+<line class="wire" x1="-50.0" y1="-2120.0" x2="-50.0" y2="-2000.0"/>
+<line class="wire" x1="-50.0" y1="-2000.0" x2="-0.0" y2="-2000.0"/>
+<line class="wire" x1="-50.0" y1="-3030.0" x2="0.0" y2="-3030.0"/>
+<line class="wire" x1="-50.0" y1="-3130.0" x2="-0.0" y2="-3130.0"/>
+<line class="wire" x1="-70.0" y1="-3070.0" x2="-0.0" y2="-3070.0"/>
+<line class="wire" x1="-70.0" y1="-3240.0" x2="-70.0" y2="-1940.0"/>
+<line class="wire" x1="970.0" y1="-2670.0" x2="1010.0" y2="-2670.0"/>
+<line class="wire" x1="970.0" y1="-2670.0" x2="970.0" y2="-2600.0"/>
+<line class="wire" x1="970.0" y1="-2600.0" x2="1020.0" y2="-2600.0"/>
+<circle cx="360" cy="-2210" r="3.5" fill="#0b6e4f"/>
+<circle cx="410" cy="-2670" r="3.5" fill="#0b6e4f"/>
+<circle cx="430" cy="-2710" r="3.5" fill="#0b6e4f"/>
+<circle cx="-50" cy="-3210" r="3.5" fill="#0b6e4f"/>
+<circle cx="-50" cy="-2120" r="3.5" fill="#0b6e4f"/>
+<circle cx="-70" cy="-3240" r="3.5" fill="#0b6e4f"/>
+<circle cx="520" cy="-2650" r="3.5" fill="#0b6e4f"/>
+<circle cx="520" cy="-3240" r="3.5" fill="#0b6e4f"/>
+<circle cx="500" cy="-3210" r="3.5" fill="#0b6e4f"/>
+<circle cx="500" cy="-2730" r="3.5" fill="#0b6e4f"/>
+<circle cx="-90" cy="-2370" r="3.5" fill="#0b6e4f"/>
+<circle cx="-110" cy="-2390" r="3.5" fill="#0b6e4f"/>
+<circle cx="-130" cy="-2410" r="3.5" fill="#0b6e4f"/>
+<circle cx="-150" cy="-2430" r="3.5" fill="#0b6e4f"/>
+<circle cx="-170" cy="-2450" r="3.5" fill="#0b6e4f"/>
+<circle cx="-190" cy="-2470" r="3.5" fill="#0b6e4f"/>
+<circle cx="-210" cy="-2600" r="3.5" fill="#0b6e4f"/>
+<circle cx="-230" cy="-2620" r="3.5" fill="#0b6e4f"/>
+<circle cx="-250" cy="-2640" r="3.5" fill="#0b6e4f"/>
+<circle cx="-270" cy="-2660" r="3.5" fill="#0b6e4f"/>
+<circle cx="-290" cy="-2680" r="3.5" fill="#0b6e4f"/>
+<circle cx="-310" cy="-2700" r="3.5" fill="#0b6e4f"/>
+<circle cx="-330" cy="-2720" r="3.5" fill="#0b6e4f"/>
+<circle cx="-350" cy="-2740" r="3.5" fill="#0b6e4f"/>
+<circle cx="-980" cy="-3150" r="3.5" fill="#0b6e4f"/>
+<circle cx="-960" cy="-3090" r="3.5" fill="#0b6e4f"/>
+<circle cx="-940" cy="-3130" r="3.5" fill="#0b6e4f"/>
+<rect class="dev" x="126.0" y="-2746.0" width="48" height="32" rx="4"/>
+<text class="lbl" x="130.0" y="-2726.0">x1</text>
+<rect class="dev" x="126.0" y="-2356.0" width="48" height="32" rx="4"/>
+<text class="lbl" x="130.0" y="-2336.0">x2</text>
+<rect class="dev" x="666.0" y="-2706.0" width="48" height="32" rx="4"/>
+<text class="lbl" x="670.0" y="-2686.0">x3</text>
+<circle class="pin" cx="1370.0" cy="-2750.0" r="4.2"/>
+<text class="plbl" x="1376.0" y="-2754.0">out</text>
+<circle class="pin" cx="-340.0" cy="-3240.0" r="4.2"/>
+<text class="plbl" x="-334.0" y="-3244.0">vss</text>
+<circle class="pin" cx="-340.0" cy="-3210.0" r="4.2"/>
+<text class="plbl" x="-334.0" y="-3214.0">vdd</text>
+<circle class="pin" cx="410.0" cy="-2990.0" r="4.2"/>
+<text class="plbl" x="416.0" y="-2994.0">Vhigh</text>
+<circle class="pin" cx="420.0" cy="-2210.0" r="4.2"/>
+<text class="plbl" x="426.0" y="-2214.0">Vlow</text>
+<circle class="pin" cx="-390.0" cy="-2950.0" r="4.2"/>
+<text class="plbl" x="-384.0" y="-2954.0">b7a</text>
+<circle class="pin" cx="-390.0" cy="-2930.0" r="4.2"/>
+<text class="plbl" x="-384.0" y="-2934.0">b7b</text>
+<circle class="pin" cx="-390.0" cy="-2450.0" r="4.2"/>
+<text class="plbl" x="-384.0" y="-2454.0">b0b</text>
+<circle class="pin" cx="-390.0" cy="-2410.0" r="4.2"/>
+<text class="plbl" x="-384.0" y="-2414.0">b1b</text>
+<circle class="pin" cx="-390.0" cy="-2370.0" r="4.2"/>
+<text class="plbl" x="-384.0" y="-2374.0">b2b</text>
+<circle class="pin" cx="-390.0" cy="-2740.0" r="4.2"/>
+<text class="plbl" x="-384.0" y="-2744.0">b3a</text>
+<circle class="pin" cx="-390.0" cy="-2720.0" r="4.2"/>
+<text class="plbl" x="-384.0" y="-2724.0">b3b</text>
+<circle class="pin" cx="-390.0" cy="-2700.0" r="4.2"/>
+<text class="plbl" x="-384.0" y="-2704.0">b4a</text>
+<circle class="pin" cx="-390.0" cy="-2680.0" r="4.2"/>
+<text class="plbl" x="-384.0" y="-2684.0">b4b</text>
+<circle class="pin" cx="-390.0" cy="-2660.0" r="4.2"/>
+<text class="plbl" x="-384.0" y="-2664.0">b5a</text>
+<circle class="pin" cx="-390.0" cy="-2640.0" r="4.2"/>
+<text class="plbl" x="-384.0" y="-2644.0">b5b</text>
+<circle class="pin" cx="-390.0" cy="-2620.0" r="4.2"/>
+<text class="plbl" x="-384.0" y="-2624.0">b6a</text>
+<circle class="pin" cx="-390.0" cy="-2600.0" r="4.2"/>
+<text class="plbl" x="-384.0" y="-2604.0">b6b</text>
+<circle class="pin" cx="840.0" cy="-2570.0" r="4.2"/>
+<text class="plbl" x="846.0" y="-2574.0">ena</text>
+<rect class="dev" x="-784.0" y="-2436.0" width="48" height="32" rx="4"/>
+<text class="lbl" x="-780.0" y="-2416.0">x7</text>
+<rect class="dev" x="-784.0" y="-2536.0" width="48" height="32" rx="4"/>
+<text class="lbl" x="-780.0" y="-2516.0">x8</text>
+<rect class="dev" x="-784.0" y="-2636.0" width="48" height="32" rx="4"/>
+<text class="lbl" x="-780.0" y="-2616.0">x9</text>
+<rect class="dev" x="-784.0" y="-2736.0" width="48" height="32" rx="4"/>
+<text class="lbl" x="-780.0" y="-2716.0">x10</text>
+<rect class="dev" x="-784.0" y="-2836.0" width="48" height="32" rx="4"/>
+<text class="lbl" x="-780.0" y="-2816.0">x11</text>
+<rect class="dev" x="-784.0" y="-2936.0" width="48" height="32" rx="4"/>
+<text class="lbl" x="-780.0" y="-2916.0">x12</text>
+<rect class="dev" x="-784.0" y="-3036.0" width="48" height="32" rx="4"/>
+<text class="lbl" x="-780.0" y="-3016.0">x13</text>
+<rect class="dev" x="-784.0" y="-3136.0" width="48" height="32" rx="4"/>
+<text class="lbl" x="-780.0" y="-3116.0">x14</text>
+<circle class="pin" cx="-530.0" cy="-3150.0" r="4.2"/>
+<text class="plbl" x="-524.0" y="-3154.0">b0a</text>
+<circle class="pin" cx="-530.0" cy="-3130.0" r="4.2"/>
+<text class="plbl" x="-524.0" y="-3134.0">b0b</text>
+<circle class="pin" cx="-390.0" cy="-2470.0" r="4.2"/>
+<text class="plbl" x="-384.0" y="-2474.0">b0a</text>
+<circle class="pin" cx="-390.0" cy="-2430.0" r="4.2"/>
+<text class="plbl" x="-384.0" y="-2434.0">b1a</text>
+<circle class="pin" cx="-390.0" cy="-2390.0" r="4.2"/>
+<text class="plbl" x="-384.0" y="-2394.0">b2a</text>
+<circle class="pin" cx="-530.0" cy="-3050.0" r="4.2"/>
+<text class="plbl" x="-524.0" y="-3054.0">b1a</text>
+<circle class="pin" cx="-530.0" cy="-3030.0" r="4.2"/>
+<text class="plbl" x="-524.0" y="-3034.0">b1b</text>
+<circle class="pin" cx="-530.0" cy="-2950.0" r="4.2"/>
+<text class="plbl" x="-524.0" y="-2954.0">b2a</text>
+<circle class="pin" cx="-530.0" cy="-2930.0" r="4.2"/>
+<text class="plbl" x="-524.0" y="-2934.0">b2b</text>
+<circle class="pin" cx="-530.0" cy="-2850.0" r="4.2"/>
+<text class="plbl" x="-524.0" y="-2854.0">b3a</text>
+<circle class="pin" cx="-530.0" cy="-2830.0" r="4.2"/>
+<text class="plbl" x="-524.0" y="-2834.0">b3b</text>
+<circle class="pin" cx="-530.0" cy="-2750.0" r="4.2"/>
+<text class="plbl" x="-524.0" y="-2754.0">b4a</text>
+<circle class="pin" cx="-530.0" cy="-2730.0" r="4.2"/>
+<text class="plbl" x="-524.0" y="-2734.0">b4b</text>
+<circle class="pin" cx="-530.0" cy="-2650.0" r="4.2"/>
+<text class="plbl" x="-524.0" y="-2654.0">b5a</text>
+<circle class="pin" cx="-530.0" cy="-2630.0" r="4.2"/>
+<text class="plbl" x="-524.0" y="-2634.0">b5b</text>
+<circle class="pin" cx="-530.0" cy="-2550.0" r="4.2"/>
+<text class="plbl" x="-524.0" y="-2554.0">b6a</text>
+<circle class="pin" cx="-530.0" cy="-2530.0" r="4.2"/>
+<text class="plbl" x="-524.0" y="-2534.0">b6b</text>
+<circle class="pin" cx="-530.0" cy="-2450.0" r="4.2"/>
+<text class="plbl" x="-524.0" y="-2454.0">b7a</text>
+<circle class="pin" cx="-530.0" cy="-2430.0" r="4.2"/>
+<text class="plbl" x="-524.0" y="-2434.0">b7b</text>
+<circle class="pin" cx="-1040.0" cy="-3110.0" r="4.2"/>
+<text class="plbl" x="-1034.0" y="-3114.0">b0</text>
+<circle class="pin" cx="-1040.0" cy="-3010.0" r="4.2"/>
+<text class="plbl" x="-1034.0" y="-3014.0">b1</text>
+<circle class="pin" cx="-1040.0" cy="-2910.0" r="4.2"/>
+<text class="plbl" x="-1034.0" y="-2914.0">b2</text>
+<circle class="pin" cx="-1040.0" cy="-2810.0" r="4.2"/>
+<text class="plbl" x="-1034.0" y="-2814.0">b3</text>
+<circle class="pin" cx="-1040.0" cy="-2710.0" r="4.2"/>
+<text class="plbl" x="-1034.0" y="-2714.0">b4</text>
+<circle class="pin" cx="-1040.0" cy="-2610.0" r="4.2"/>
+<text class="plbl" x="-1034.0" y="-2614.0">b5</text>
+<circle class="pin" cx="-1040.0" cy="-2510.0" r="4.2"/>
+<text class="plbl" x="-1034.0" y="-2514.0">b6</text>
+<circle class="pin" cx="-1040.0" cy="-2410.0" r="4.2"/>
+<text class="plbl" x="-1034.0" y="-2414.0">b7</text>
+<circle class="pin" cx="-1050.0" cy="-3150.0" r="4.2"/>
+<text class="plbl" x="-1044.0" y="-3154.0">vdd</text>
+<circle class="pin" cx="-1030.0" cy="-3250.0" r="4.2"/>
+<text class="plbl" x="-1024.0" y="-3254.0">dvdd</text>
+<circle class="pin" cx="-1030.0" cy="-3220.0" r="4.2"/>
+<text class="plbl" x="-1024.0" y="-3224.0">dvss</text>
+<circle class="pin" cx="940.0" cy="-2730.0" r="4.2"/>
+<text class="plbl" x="946.0" y="-2734.0">out_unbuf</text>
+<rect class="dev" x="666.0" y="-2486.0" width="48" height="32" rx="4"/>
+<text class="lbl" x="670.0" y="-2466.0">x15</text>
+<rect class="dev" x="126.0" y="-2106.0" width="48" height="32" rx="4"/>
+<text class="lbl" x="130.0" y="-2086.0">x18</text>
+<rect class="dev" x="126.0" y="-1986.0" width="48" height="32" rx="4"/>
+<text class="lbl" x="130.0" y="-1966.0">x5</text>
+<rect class="dev" x="126.0" y="-3016.0" width="48" height="32" rx="4"/>
+<text class="lbl" x="130.0" y="-2996.0">x4</text>
+<rect class="dev" x="126.0" y="-3116.0" width="48" height="32" rx="4"/>
+<text class="lbl" x="130.0" y="-3096.0">x16</text>
+<circle class="pin" cx="1020.0" cy="-2600.0" r="4.2"/>
+<text class="plbl" x="1026.0" y="-2604.0">dvss</text>
+<rect class="dev" x="1136.0" y="-2736.0" width="48" height="32" rx="4"/>
+<text class="lbl" x="1140.0" y="-2716.0">x6</text>
+</svg>
