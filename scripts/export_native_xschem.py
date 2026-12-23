@@ -18,6 +18,7 @@ from pathlib import Path
 PDK_DIR_MAP = {
     "sky130": "sky130A",
     "gf180mcu": "gf180mcuD",
+    "sg13g2": "ihp-sg13g2",
     "ihp_sg13g2": "ihp-sg13g2",
 }
 
@@ -103,7 +104,9 @@ def main() -> int:
 
         lib_append = "".join(f":{p}" for p in extra_paths)
         tcl_svg = f"append XSCHEM_LIBRARY_PATH {lib_append}; set dark_colorscheme 0"
-        svg_tmp = cdir / "reference.native.svg"
+        tmp_out_dir = Path("/tmp/xschem_svg_out")
+        tmp_out_dir.mkdir(parents=True, exist_ok=True)
+        svg_tmp = tmp_out_dir / f"{cid}.svg"
         svg_out = cdir / "reference.svg"
         if svg_tmp.exists():
             svg_tmp.unlink()
@@ -111,17 +114,27 @@ def main() -> int:
         cmd_svg = [xschem_bin, "-q", "-x"]
         if rcfile is not None:
             cmd_svg.extend(["--rcfile", str(rcfile)])
-        cmd_svg.extend(["--tcl", tcl_svg, "--svg", "--plotfile", str(svg_tmp.resolve()), str(sch_to_render.resolve())])
+        cmd_svg.extend(["--tcl", tcl_svg, "--svg", "--plotfile", str(svg_tmp), str(sch_to_render.resolve())])
 
         r_svg = subprocess.run(cmd_svg, env=env, cwd=str(sch_to_render.parent), capture_output=True, text=True, timeout=60)
+        if not (svg_tmp.is_file() and svg_tmp.stat().st_size > 500):
+            # Fallback: invoke xschem svg_draw via --tcl
+            tcl_draw = f"{tcl_svg}; xschem svg_draw {{{svg_tmp}}}"
+            cmd_svg2 = [xschem_bin, "-q", "-x"]
+            if rcfile is not None:
+                cmd_svg2.extend(["--rcfile", str(rcfile)])
+            cmd_svg2.extend(["--tcl", tcl_draw, str(sch_to_render.resolve())])
+            r_svg = subprocess.run(cmd_svg2, env=env, cwd=str(sch_to_render.parent), capture_output=True, text=True, timeout=60)
+
         if svg_tmp.is_file() and svg_tmp.stat().st_size > 500:
-            svg_tmp.replace(svg_out)
+            shutil.copyfile(svg_tmp, svg_out)
             e["svg_path"] = f"cmos_pdk/{cid}/reference.svg"
             e["svg_renderer"] = "xschem-native"
             svg_native += 1
             status_svg = f"SVG=native({svg_out.stat().st_size}B)"
         else:
-            status_svg = f"SVG=fallback(rc={r_svg.returncode})"
+            err_snip = (r_svg.stderr or r_svg.stdout or "").strip().replace("\n", " ")[:90]
+            status_svg = f"SVG=fallback(rc={r_svg.returncode},{err_snip})"
 
         # Also attempt native SPICE netlist export for entries missing source.sp
         spice_out = cdir / "source.sp"
